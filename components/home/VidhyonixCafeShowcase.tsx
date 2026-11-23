@@ -126,6 +126,23 @@ export default function VidhyonixCafeShowcase() {
             initial={{ opacity: 0, y: 14 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
+            className="flex justify-center mb-6"
+          >
+            <div className="relative w-40 h-28 md:w-56 md:h-36 drop-shadow-[0_0_30px_rgba(245,158,11,0.5)]">
+              <Image
+                src="/assets/cafe/vidhyonix-cafe-logo.png"
+                alt="Vidhyonix Café Official Logo"
+                fill
+                priority
+                className="object-contain"
+              />
+            </div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 14 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-sm font-medium mb-5"
           >
             <Coffee size={14} />

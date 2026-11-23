@@ -26,7 +26,12 @@ export type AnalyticsEvent =
   | 'meeting_booked'
   | 'diwali_celebration_open'
   | 'diwali_coupon_copied'
-  | 'diwali_claim_click';
+  | 'diwali_claim_click'
+  | 'demo_tab_click'
+  | 'launch_live_demo_click'
+  | 'view_demo_specs_click'
+  | 'view_all_demos_click'
+  | 'discuss_custom_build_click';
 
 export interface EventParams {
   category?: string;

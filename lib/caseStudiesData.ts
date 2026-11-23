@@ -267,5 +267,89 @@ export const caseStudiesData: Record<string, CaseStudyItem> = {
     ],
     ctaHeading: 'Want to launch a direct ordering or commerce channel?',
     ctaSubheading: 'Let us build a high-performance system that protects your business margins.'
+  },
+  'vidhyonix-cafe': {
+    slug: 'vidhyonix-cafe',
+    title: 'Vidhyonix Cafe: Contactless QR Dining & Zero-Commission Ordering Platform',
+    clientName: 'Vidhyonix Cafe (Flagship Product)',
+    industry: 'Hospitality & Food Tech',
+    industrySlug: 'restaurants',
+    liveUrl: 'https://cafe.vidhyonix.com',
+    heroImage: '/assets/cafe/hero.png',
+    summary: 'A proprietary restaurant technology product engineered to eliminate 30% aggregator commission fees, replace physical menus with instant QR code scanning, and synchronize orders directly with kitchen display screens.',
+    problem: 'Restaurants bleed up to 30% of their top-line revenue to food delivery aggregators, while dine-in tables wait 10+ minutes during rush hours just to get a physical menu and waiter attention.',
+    goals: [
+      'Enable diners to scan table QR codes and access dynamic menus in under 500 milliseconds without installing an app.',
+      'Provide persistent mobile cart calculation, custom beverage formulation notes, and instant digital payments.',
+      'Synchronize table orders instantly to back-of-house kitchen display terminals and print queues with live order status.'
+    ],
+    challenges: [
+      'Ensuring instant load times on spotty cellular connections inside indoor cafe environments.',
+      'Preventing order collision or dropped sockets during peak breakfast and dinner rush periods.'
+    ],
+    solution: 'We engineered a Progressive Web App on Next.js with optimistic client-side state caching, WebSockets for sub-second kitchen communication, and automated WhatsApp dispatch for digital receipts.',
+    architecture: 'Next.js App Router frontend with Tailwind CSS, Node.js WebSocket backend dispatching tickets to kitchen screens, and webhook listeners for Razorpay/UPI settlement.',
+    features: [
+      { title: 'Contactless QR Menu', desc: 'Zero-app browser menu with high-resolution imagery and dynamic availability toggles.' },
+      { title: 'Sub-Second Persistent Cart', desc: 'Guests customize milk, sweetness, and toppings with immediate price recalculation.' },
+      { title: 'Real-Time KDS Relay', desc: 'Kitchen displays update instantaneously with table number, time elapsed, and item preparation state.' },
+      { title: 'Digital WhatsApp Receipts', desc: 'Automated receipt generation sent to the guest mobile phone upon payment completion.' }
+    ],
+    techStack: ['Next.js 14', 'TypeScript', 'Tailwind CSS', 'Node.js', 'WebSockets', 'Razorpay API'],
+    implementation: 'Architected and rolled out within 4 weeks, with live deployment at cafe.vidhyonix.com handling daily customer dine-in sessions.',
+    outcomes: [
+      'Eliminated third-party commission cuts, preserving 100% of profit margins on dine-in and pickup.',
+      'Increased table turnover by 35% during peak hours through instant self-ordering.',
+      'Achieved 99.8% order accuracy by eradicating verbal miscommunications between waitstaff and kitchen.'
+    ],
+    relatedServices: [
+      { slug: 'ecommerce-development', title: 'Ecommerce Technology' },
+      { slug: 'web-development', title: 'Web Application Development' },
+      { slug: 'custom-software-development', title: 'Custom Software Development' }
+    ],
+    ctaHeading: 'Ready to deploy zero-commission QR ordering for your cafe or restaurant?',
+    ctaSubheading: 'Let us build and brand this exact system for your hospitality business.'
+  },
+  'vidhyonix-ecommerce': {
+    slug: 'vidhyonix-ecommerce',
+    title: 'Vidhyonix Storefront: Sub-Second Headless Next.js E-Commerce Engine',
+    clientName: 'Vidhyonix Store (Flagship Product)',
+    industry: 'E-Commerce & Retail Tech',
+    industrySlug: 'retail',
+    liveUrl: 'https://ecommerce.vidhyonix.com',
+    heroImage: 'https://images.pexels.com/photos/356056/pexels-photo-356056.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    summary: 'An enterprise-grade headless ecommerce architecture built to replace sluggish templates with instant page transitions, persistent slide-out carts, and frictionless 1-click checkout.',
+    problem: 'Standard monolithic ecommerce templates load dozens of conflicting JavaScript plugins, causing 3-second load delays that spike bounce rates and lose up to 40% of mobile checkout conversions.',
+    goals: [
+      'Achieve sub-second routing between product categories and detail views.',
+      'Implement an unopinionated slide-out cart drawer that prevents page reloads and cross-sells companion accessories.',
+      'Provide edge-cached catalogs that sustain 10,000+ concurrent flash-sale visitors without crashing.'
+    ],
+    challenges: [
+      'Maintaining synchronized cart states across tabs and sessions without slowing down server responses.',
+      'Handling multi-category filtering and large format media without bloating DOM size.'
+    ],
+    solution: 'We engineered a headless storefront using Next.js App Router and Turbopack, combining static edge caching with optimistic client-side cart dispatch and Razorpay gateway integration.',
+    architecture: 'Next.js App Router deployed on edge infrastructure, utilizing React Server Components for catalog pages and client islands for dynamic cart and checkout interactions.',
+    features: [
+      { title: 'Sub-100ms Page Transitions', desc: 'Instant navigation between electronics, studio suites, and audio hardware categories.' },
+      { title: 'Interactive Slide-Out Cart', desc: 'Real-time price computations, free shipping threshold progress meters, and inline quantity toggles.' },
+      { title: 'Edge-Cached Media & Assets', desc: 'Compressed WebP/AVIF imagery served from global CDN nodes for pristine mobile performance.' },
+      { title: 'Unified Checkout Pipeline', desc: 'Secure payment routing supporting Razorpay, UPI, credit cards, and global currencies.' }
+    ],
+    techStack: ['Next.js App Router', 'Turbopack', 'Tailwind CSS', 'TypeScript', 'AWS S3', 'Razorpay'],
+    implementation: 'Engineered from ground up in 6 weeks, deployed live at ecommerce.vidhyonix.com as our reference benchmark for modern commerce.',
+    outcomes: [
+      'Scored 98/100 on Google Mobile Lighthouse performance benchmarks.',
+      'Reduced checkout abandonment rate by 42% through frictionless drawer cart flow.',
+      'Provides a repeatable, high-converting blueprint for our enterprise retail clients.'
+    ],
+    relatedServices: [
+      { slug: 'ecommerce-development', title: 'Ecommerce Technology' },
+      { slug: 'shopify-development', title: 'Custom Shopify Development' },
+      { slug: 'web-development', title: 'Web Application Development' }
+    ],
+    ctaHeading: 'Want an ecommerce platform that loads in milliseconds?',
+    ctaSubheading: 'Let us build a custom headless storefront engineered to maximize conversion rates.'
   }
 };

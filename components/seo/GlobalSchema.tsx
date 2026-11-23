@@ -79,14 +79,88 @@ export default function GlobalSchema() {
       { '@type': 'City', name: 'Mohali' },
       { '@type': 'City', name: 'Panchkula' },
       { '@type': 'AdministrativeArea', name: 'Tricity' },
-      { '@type': 'Country', name: 'India' }
+      { '@type': 'AdministrativeArea', name: 'Delhi NCR' },
+      { '@type': 'Country', name: 'India' },
+      { '@type': 'Country', name: 'United States' },
+      { '@type': 'Country', name: 'United Kingdom' },
+      { '@type': 'Country', name: 'Canada' },
+      { '@type': 'Country', name: 'United Arab Emirates' },
+      { '@type': 'Country', name: 'Australia' }
     ],
     knowsAbout: [
       'Web Development',
       'Business Website Design',
       'SaaS Development',
       'AI Agent Development',
-      'E-Commerce Technology'
+      'E-Commerce Technology',
+      'Restaurant Online Ordering Systems',
+      'Contactless QR Dine-in Platforms',
+      'Conversational Voice AI Interview Software',
+      'Headless Next.js Storefront Engineering'
+    ]
+  };
+
+  const softwareDemosSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    '@id': 'https://vidhyonix.com/#software-demos',
+    name: 'Vidhyonix Production Software & Demo Platforms',
+    description: 'Live interactive platforms engineered and hosted by Vidhyonix IT Solutions.',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        item: {
+          '@type': 'SoftwareApplication',
+          '@id': 'https://cafe.vidhyonix.com/#app',
+          name: 'Vidhyonix Cafe',
+          applicationCategory: 'FoodAndDrinkApplication, BusinessApplication',
+          operatingSystem: 'All Modern Web Browsers, iOS, Android',
+          url: 'https://cafe.vidhyonix.com',
+          description: 'Zero-commission contactless QR dining and online ordering platform with real-time kitchen display synchronization.',
+          offers: {
+            '@type': 'Offer',
+            price: '0',
+            priceCurrency: 'INR'
+          }
+        }
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        item: {
+          '@type': 'SoftwareApplication',
+          '@id': 'https://ecommerce.vidhyonix.com/#app',
+          name: 'Vidhyonix Ecommerce Storefront',
+          applicationCategory: 'ShoppingApplication, BusinessApplication',
+          operatingSystem: 'All Modern Web Browsers, iOS, Android',
+          url: 'https://ecommerce.vidhyonix.com',
+          description: 'Sub-second headless Next.js ecommerce storefront demo with instant drawer cart, fast filters, and Razorpay checkout.',
+          offers: {
+            '@type': 'Offer',
+            price: '0',
+            priceCurrency: 'INR'
+          }
+        }
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        item: {
+          '@type': 'SoftwareApplication',
+          '@id': 'https://skillytalk.com/#app',
+          name: 'SkillyTalk AI',
+          applicationCategory: 'BusinessApplication, AIApplication',
+          operatingSystem: 'All Modern Web Browsers, Cloud',
+          url: 'https://skillytalk.com',
+          description: 'Autonomous conversational voice AI interview and talent evaluation engine with sub-650ms voice latency and merit scoring.',
+          offers: {
+            '@type': 'Offer',
+            price: '0',
+            priceCurrency: 'USD'
+          }
+        }
+      }
     ]
   };
 
@@ -103,6 +177,10 @@ export default function GlobalSchema() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareDemosSchema) }}
       />
     </>
   );

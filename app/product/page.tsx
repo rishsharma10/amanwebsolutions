@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import { motion } from 'framer-motion';
@@ -59,6 +60,24 @@ export default function ProductPage() {
               >
                 <Bot size={12} />
                 <span>Product 01 · SkillyTalk AI Interview</span>
+              </motion.div>
+
+              {/* Official SkillyTalk Logo */}
+              <motion.div
+                initial="hidden"
+                animate="visible"
+                variants={fadeInUp}
+                className="flex justify-center mb-6"
+              >
+                <div className="relative w-28 h-28 md:w-36 md:h-36 drop-shadow-[0_0_35px_rgba(217,70,239,0.7)]">
+                  <Image
+                    src="/assets/skillytalk-logo.png"
+                    alt="SkillyTalk Official Logo"
+                    fill
+                    priority
+                    className="object-contain"
+                  />
+                </div>
               </motion.div>
 
               <motion.h1 

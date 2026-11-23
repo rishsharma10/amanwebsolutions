@@ -9,6 +9,7 @@ import DiwaliSectionDivider from '@/components/shared/DiwaliSectionDivider';
 // 15 Sections in exact sequential order
 import Hero from '@/components/home/Hero';
 import Trust from '@/components/home/Trust';
+import LiveDemosSection from '@/components/home/LiveDemosSection';
 import WhatWeBuild from '@/components/home/WhatWeBuild';
 import BusinessProblems from '@/components/home/BusinessProblems';
 import AICapabilities from '@/components/home/AICapabilities';
@@ -69,6 +70,51 @@ export default function Home() {
         'publisher': {
           '@id': 'https://vidhyonix.com/#organization'
         }
+      },
+      {
+        '@type': 'SoftwareApplication',
+        '@id': 'https://cafe.vidhyonix.com/#software',
+        'name': 'Vidhyonix Cafe Ordering System',
+        'applicationCategory': 'BusinessApplication, FoodAndDrinkApplication',
+        'operatingSystem': 'Web, iOS, Android',
+        'url': 'https://cafe.vidhyonix.com',
+        'description': 'Zero-commission contactless QR dining and online ordering platform with real-time kitchen display synchronization.',
+        'offers': {
+          '@type': 'Offer',
+          'price': '0',
+          'priceCurrency': 'INR',
+          'availability': 'https://schema.org/OnlineOnly'
+        }
+      },
+      {
+        '@type': 'SoftwareApplication',
+        '@id': 'https://ecommerce.vidhyonix.com/#software',
+        'name': 'Vidhyonix Headless Storefront Experience',
+        'applicationCategory': 'BusinessApplication, ShoppingApplication',
+        'operatingSystem': 'Web, iOS, Android',
+        'url': 'https://ecommerce.vidhyonix.com',
+        'description': 'Ultra-fast headless ecommerce platform built with Next.js App Router, dynamic drawer cart, sub-second product routing, and Razorpay/Stripe checkout.',
+        'offers': {
+          '@type': 'Offer',
+          'price': '0',
+          'priceCurrency': 'INR',
+          'availability': 'https://schema.org/OnlineOnly'
+        }
+      },
+      {
+        '@type': 'SoftwareApplication',
+        '@id': 'https://skillytalk.com/#software',
+        'name': 'SkillyTalk AI Candidate Evaluation Platform',
+        'applicationCategory': 'BusinessApplication, AIApplication',
+        'operatingSystem': 'Web, Cloud',
+        'url': 'https://skillytalk.com',
+        'description': 'Autonomous conversational voice AI interview and talent merit evaluation platform with live code sandbox and proctoring.',
+        'offers': {
+          '@type': 'Offer',
+          'price': '0',
+          'priceCurrency': 'USD',
+          'availability': 'https://schema.org/OnlineOnly'
+        }
       }
     ]
   };
@@ -89,6 +135,8 @@ export default function Home() {
         <DiwaliSectionDivider variant="diya" label="Illuminating Enterprise Technology" />
         {/* Section 2: Trust / Credibility */}
         <Trust />
+        {/* Section 2.5: Live Production Demos (Cafe, Ecommerce, SkillyTalk AI) */}
+        <LiveDemosSection />
         {/* Section 3: What Can We Build For You? */}
         <WhatWeBuild />
         {/* Diwali Divider 2: Firecracker */}

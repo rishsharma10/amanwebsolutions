@@ -186,6 +186,20 @@ export default function Header({ bannerPresent = false }: { bannerPresent?: bool
           </div>
 
           <Link
+            href="/demos"
+            className={cn(
+              "px-3 py-1.5 rounded-full text-xs xl:text-sm font-semibold transition-all flex items-center gap-1.5",
+              pathname?.startsWith('/demos') ? "text-emerald-300 bg-emerald-500/15 border border-emerald-500/40" : "text-emerald-400 hover:text-white"
+            )}
+          >
+            <span className="relative flex h-2 w-2">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+            </span>
+            <span>Live Demos</span>
+          </Link>
+
+          <Link
             href="/industries"
             className={cn(
               "px-3 py-1.5 rounded-full text-xs xl:text-sm font-medium transition-all",
@@ -289,6 +303,14 @@ export default function Header({ bannerPresent = false }: { bannerPresent?: bool
                 <Link href="/services/saas-development" className="block text-xs text-slate-300">SaaS Development</Link>
                 <Link href="/services/ecommerce-development" className="block text-xs text-slate-300">Ecommerce Technology</Link>
               </div>
+
+              <Link href="/demos" className="flex items-center justify-between text-base font-bold text-emerald-400 py-2 border-b border-white/5">
+                <span className="flex items-center gap-2">
+                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                  <span>Live Product Demos</span>
+                </span>
+                <span className="text-[10px] font-mono uppercase bg-emerald-500/20 px-2 py-0.5 rounded text-emerald-300 border border-emerald-500/30">3 Platforms</span>
+              </Link>
 
               <Link href="/industries" className="block text-base font-bold text-white py-2 border-b border-white/5">
                 Industries

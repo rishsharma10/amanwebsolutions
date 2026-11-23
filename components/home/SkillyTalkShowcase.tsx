@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Sparkles, Mic, Video, BarChart3, MessageSquare, Zap, TrendingUp, Cpu } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function SkillyTalkShowcase() {
     return (
@@ -31,6 +32,14 @@ export default function SkillyTalkShowcase() {
                         </motion.div>
 
                         <div className="space-y-6">
+                            <div className="relative w-16 h-16 md:w-20 md:h-20 drop-shadow-[0_0_25px_rgba(217,70,239,0.7)]">
+                                <Image
+                                    src="/assets/skillytalk-logo.png"
+                                    alt="SkillyTalk Official Logo"
+                                    fill
+                                    className="object-contain"
+                                />
+                            </div>
                             <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-white leading-tight">
                                 <span className="ai-gradient-text">SkillyTalk</span> Interview
                             </h2>

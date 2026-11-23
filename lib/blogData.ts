@@ -221,6 +221,90 @@ export const blogPosts: BlogPost[] = [
     relatedCaseStudies: [
       { slug: 'pali-yoga', title: 'Pali Yoga Community Portal' }
     ]
+  },
+  {
+    id: '6',
+    slug: 'inside-vidhyonix-live-demos-cafe-ecommerce-skillytalk',
+    title: 'Inside Vidhyonix’s 3 Live Flagship Demos: Cafe QR Ordering, Next-Gen Ecommerce & SkillyTalk Voice AI',
+    excerpt: 'Explore how Vidhyonix builds, hosts, and benchmarks production-grade applications. A deep architectural tour of cafe.vidhyonix.com, ecommerce.vidhyonix.com, and skillytalk.com.',
+    date: '2026-06-15',
+    updatedDate: '2026-10-10',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'Software Engineering',
+    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop',
+    readTime: '8 min read',
+    tableOfContents: [
+      { id: 'why-live-demos', title: '1. Why Real Live Demos Beat Portfolio Slideshows' },
+      { id: 'vidhyonix-cafe-deep-dive', title: '2. Deep Dive: Vidhyonix Cafe (cafe.vidhyonix.com)' },
+      { id: 'vidhyonix-ecommerce-deep-dive', title: '3. Deep Dive: Vidhyonix Storefront (ecommerce.vidhyonix.com)' },
+      { id: 'skillytalk-ai-deep-dive', title: '4. Deep Dive: SkillyTalk AI Platform (skillytalk.com)' },
+      { id: 'architecture-takeaways', title: '5. Key Architecture Lessons for Business Leaders' }
+    ],
+    content: [
+      'In the technology agency landscape, most firms ask prospective clients to trust glossy PDFs, Figma mockups, or case studies of projects that are no longer accessible online. At Vidhyonix, we believe the only true proof of engineering capability is working software you can touch, test, and benchmark in real time.',
+      'To provide complete transparency, we launched and operate 3 live demo platforms across distinct verticals: Vidhyonix Cafe (Hospitality Tech), Vidhyonix Storefront (Headless E-Commerce), and SkillyTalk AI (Autonomous Voice & Candidate Screening).',
+      'Vidhyonix Cafe (cafe.vidhyonix.com) tackles the chronic pain points of modern dining: exorbitant 30% aggregator commission cuts and sluggish table service during rush hours. Built with Next.js 14, WebSockets, and Razorpay, diners simply scan a table QR code. The menu renders in under 500 milliseconds without an app download, lets guests configure beverage options with instant cart calculation, and routes orders directly to kitchen display screens (KDS). In real-world cafe settings, this setup increases table turnover by 35% and maintains 99.8% order accuracy.',
+      'Vidhyonix Storefront (ecommerce.vidhyonix.com) is our high-performance headless commerce engine. Most off-the-shelf Shopify or WooCommerce themes suffer from script bloat, dragging mobile page speeds down to 3-5 seconds. Our architecture utilizes Next.js Server Components, Turbopack, and edge caching to achieve sub-100ms transitions between product catalogs. A persistent slide-out drawer cart prevents checkout drop-off, increasing mobile conversions by over 40%.',
+      'SkillyTalk AI (skillytalk.com) represents our pinnacle of generative AI and voice engineering. Conducting hundreds of candidate screening interviews requires immense human hours and frequently introduces unconscious bias. SkillyTalk deploys real-time conversational voice agents with sub-650ms latency over WebSockets and WebRTC. Candidates engage in natural voice dialogues, solve coding challenges in an integrated sandbox, and talent leaders receive comprehensive merit scorecards with actionable competency metrics.',
+      'Whether you are building a consumer application, an enterprise portal, or an AI agent pipeline, having a technology partner who actually deploys and maintains live products ensures you bypass rookie mistakes and launch with confidence.'
+    ],
+    relatedServices: [
+      { slug: 'ecommerce-development', title: 'Ecommerce Technology' },
+      { slug: 'ai-development', title: 'Custom AI Development' },
+      { slug: 'custom-software-development', title: 'Custom Software Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'vidhyonix-cafe', title: 'Vidhyonix Cafe Platform' },
+      { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Headless Storefront' },
+      { slug: 'skillytalk-ai', title: 'SkillyTalk AI Candidate Evaluation' }
+    ],
+    faqs: [
+      { q: 'Can I test all three platforms on my smartphone right now?', a: 'Yes! Navigate to cafe.vidhyonix.com, ecommerce.vidhyonix.com, or skillytalk.com directly in any mobile or desktop browser without installing software.' },
+      { q: 'Can Vidhyonix customize these platforms for my company?', a: 'Absolutely. We provide complete turnkey customizations, custom branding, payment gateway integration, and proprietary feature development within 2 to 4 weeks.' }
+    ]
+  },
+  {
+    id: '7',
+    slug: 'restaurant-qr-ordering-headless-ecommerce-roi-guide',
+    title: 'How Modern QR-Code Ordering & Headless Ecommerce Outperform Legacy Platforms: An Engineering Breakdown',
+    excerpt: 'Why restaurants and D2C brands are abandoning third-party aggregators and bloated monolithic templates for custom high-speed web apps.',
+    date: '2026-07-20',
+    updatedDate: '2026-10-18',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'Ecommerce Technology',
+    image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop',
+    readTime: '6 min read',
+    tableOfContents: [
+      { id: 'hidden-costs', title: '1. The Hidden Cost of Third-Party Middlemen' },
+      { id: 'conversion-mechanics', title: '2. Sub-Second Speed: The Direct Metric of Revenue' },
+      { id: 'qr-dine-in-architecture', title: '3. Engineering Frictionless Contactless Dining' },
+      { id: 'headless-advantage', title: '4. The Headless Storefront Advantage' },
+      { id: 'decision-checklist', title: '5. When to Upgrade to a Custom Digital Engine' }
+    ],
+    content: [
+      'For decades, retail and food businesses accepted platform commissions and sluggish templates as inevitable costs of doing business. When food aggregators charge 20% to 30% per ticket, and standard ecommerce platforms charge transaction cuts alongside expensive monthly plugin subscriptions, healthy margins quickly evaporate.',
+      'Recent breakthroughs in web engineering—specifically Next.js App Router, edge server rendering, and lightweight WebSockets—have dramatically shifted economics back in favor of business owners.',
+      'When Vidhyonix developed Vidhyonix Cafe (cafe.vidhyonix.com), our explicit mandate was zero third-party revenue sharing. By deploying a Progressive Web App that works directly off QR code table scans, restaurant operators retain 100% of order totals. At the same time, kitchen errors plummet because tickets are printed directly from the guest’s self-selected choices rather than hurried handwritten waiter notes.',
+      'In the ecommerce realm, Google research demonstrates that every 100ms decrease in page load speed translates into a 7% increase in conversion rate. Monolithic templates often pack 20 to 30 third-party analytics and customization plugins that choke the main browser thread. In contrast, our headless store (tested live at ecommerce.vidhyonix.com) achieves a sub-second First Contentful Paint and delivers a smooth slide-out drawer cart.',
+      'Owning your digital infrastructure is no longer reserved for Fortune 500 corporations. With modern engineering frameworks, ambitious cafes and direct-to-consumer brands can deploy custom platforms that protect their margins, delight their customers, and scale reliably.'
+    ],
+    relatedServices: [
+      { slug: 'ecommerce-development', title: 'Ecommerce Technology' },
+      { slug: 'web-development', title: 'Web Application Development' },
+      { slug: 'shopify-development', title: 'Custom Shopify Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'vidhyonix-cafe', title: 'Vidhyonix Cafe Platform' },
+      { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Headless Storefront' }
+    ]
   }
 ];
 

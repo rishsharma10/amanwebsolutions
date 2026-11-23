@@ -30,6 +30,36 @@ import aether from '@/app/assets/3d/aether.png';
 
 const projects = [
   {
+    id: 101,
+    title: 'Vidhyonix Cafe (Live Demo)',
+    description: 'Zero-commission contactless QR dining and online ordering platform with real-time kitchen display synchronization.',
+    tech: ['Next.js', 'Tailwind CSS', 'WebSockets', 'Node.js', 'Razorpay'],
+    category: 'web',
+    image: '/assets/cafe/hero.png',
+    link: 'https://cafe.vidhyonix.com',
+    isLiveDemo: true,
+  },
+  {
+    id: 102,
+    title: 'Vidhyonix Ecommerce (Live Demo)',
+    description: 'Sub-second headless Next.js ecommerce storefront demo with instant drawer cart, fast filters, and Razorpay checkout.',
+    tech: ['Next.js App Router', 'Turbopack', 'Tailwind CSS', 'Razorpay'],
+    category: 'web',
+    image: '/assets/ecommerce/vidhyonix-ecommerce-logo-darkmode.png',
+    link: 'https://ecommerce.vidhyonix.com',
+    isLiveDemo: true,
+  },
+  {
+    id: 103,
+    title: 'SkillyTalk AI (Live Platform)',
+    description: 'Autonomous conversational voice AI interview and talent evaluation engine with sub-650ms voice latency and merit scoring.',
+    tech: ['WebRTC', 'OpenAI Realtime', 'Next.js', 'NestJS'],
+    category: 'web',
+    image: '/assets/skillytalk-logo.png',
+    link: 'https://skillytalk.com',
+    isLiveDemo: true,
+  },
+  {
     id: 1,
     title: 'Madam Jan',
     description: 'A design-forward homeware brand focused on beauty and function.',
@@ -349,6 +379,12 @@ export default function Portfolio() {
                 >
                   <div className="relative aspect-square rounded-2xl overflow-hidden mb-6 border border-white/5">
                     <Image src={p.image} alt={p.title} fill className="object-cover grayscale brightness-50 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-700" />
+                    {'isLiveDemo' in p && p.isLiveDemo && (
+                      <div className="absolute top-3 left-3 px-3 py-1 rounded-full bg-emerald-500/90 text-white text-xs font-mono font-bold flex items-center gap-1.5 shadow-lg backdrop-blur-md">
+                        <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
+                        <span>Live Demo</span>
+                      </div>
+                    )}
                   </div>
 
                   <div className="space-y-4">

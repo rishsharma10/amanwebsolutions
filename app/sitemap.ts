@@ -14,6 +14,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 1. Core Static Pages
   const staticRoutes = [
     '',
+    '/demos',
+    '/demos/cafe',
+    '/demos/ecommerce',
+    '/demos/skillytalk',
     '/about',
     '/services',
     '/industries',
@@ -33,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${route}`,
     lastModified: now,
     changeFrequency: 'weekly' as const,
-    priority: route === '' ? 1.0 : 0.8,
+    priority: route === '' ? 1.0 : route.startsWith('/demos') ? 0.95 : 0.8,
   }));
 
   // Location Routes (High Priority Local Search Landing Pages)

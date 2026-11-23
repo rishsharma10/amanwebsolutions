@@ -154,14 +154,15 @@ export default function Footer() {
 
           {/* Resources & Free Tools */}
           <div className="lg:col-span-2 space-y-4">
-            <p className="text-white font-heading font-bold uppercase tracking-widest text-xs">Resources</p>
+            <p className="text-white font-heading font-bold uppercase tracking-widest text-xs">Live Demos &amp; Tech</p>
             <ul className="space-y-2 text-xs">
+              <li><Link href="/demos" className="text-emerald-400 font-bold hover:underline flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />Live Demo Portal</Link></li>
+              <li><a href="https://cafe.vidhyonix.com" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-brand-cyan transition-colors">☕ Vidhyonix Cafe ↗</a></li>
+              <li><a href="https://ecommerce.vidhyonix.com" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-brand-cyan transition-colors">🛍️ Vidhyonix Store ↗</a></li>
+              <li><a href="https://skillytalk.com" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-brand-cyan transition-colors">🎙️ SkillyTalk Voice AI ↗</a></li>
               <li><Link href="/case-studies" className="text-slate-400 hover:text-white transition-colors">Case Studies</Link></li>
               <li><Link href="/technologies" className="text-slate-400 hover:text-white transition-colors">Technology Guides</Link></li>
               <li><Link href="/free-tools" className="text-slate-400 hover:text-white transition-colors">Free Assessment Tools</Link></li>
-              <li><Link href="/free-tools/ai-readiness-assessment" className="text-slate-400 hover:text-white transition-colors">AI Readiness Test</Link></li>
-              <li><Link href="/free-tools/ai-automation-roi-calculator" className="text-slate-400 hover:text-white transition-colors">Automation ROI Tool</Link></li>
-              <li><Link href="/free-tools/saas-mvp-cost-calculator" className="text-slate-400 hover:text-white transition-colors">MVP Cost Calculator</Link></li>
               <li><Link href="/blog" className="text-slate-400 hover:text-white transition-colors">Engineering Blog</Link></li>
             </ul>
           </div>
