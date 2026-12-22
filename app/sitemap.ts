@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 1. Core Static Pages
   const staticRoutes = [
     '',
+    '/get-quote',
     '/demos',
     '/demos/cafe',
     '/demos/ecommerce',

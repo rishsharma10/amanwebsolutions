@@ -3,8 +3,8 @@ import React from 'react';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import ProjectQualificationForm from '@/components/shared/ProjectQualificationForm';
-import DiwaliFeaturedBanner from '@/components/shared/DiwaliFeaturedBanner';
-import { Mail, Phone, MapPin, MessagesSquare, ShieldCheck, Clock, CheckCircle2 } from 'lucide-react';
+import QuoteForm from '@/components/shared/QuoteForm';
+import { Mail, Phone, MapPin, MessagesSquare, ShieldCheck, CheckCircle2 } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Contact Us & Book a Consultation | Vidhyonix',
@@ -42,15 +42,10 @@ export default function ContactPage() {
         {/* Main Content Area */}
         <section className="py-12 sm:py-16">
           <div className="container mx-auto px-4">
-            {/* Eye-Catching Diwali Special Offer Banner */}
-            <div className="max-w-6xl mx-auto mb-10">
-              <DiwaliFeaturedBanner targetHref="#contact-form" />
-            </div>
-
             <div id="contact-form" className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start max-w-6xl mx-auto scroll-mt-28">
               {/* Form Column */}
               <div className="lg:col-span-8">
-                <ProjectQualificationForm />
+                <QuoteForm source="contact_page" />
               </div>
 
               {/* Direct Info Column */}
@@ -62,13 +57,13 @@ export default function ContactPage() {
 
                   <div className="space-y-4 text-xs">
                     <a
-                      href="mailto:vidhyonixitsolutions@gmail.com"
+                      href="mailto:hello@vidhyonix.com"
                       className="p-4 rounded-xl bg-brand-dark border border-white/5 hover:border-brand-cyan/40 block space-y-1 transition-all group"
                     >
-                      <span className="text-slate-400 font-mono block">Direct Engineering Email</span>
+                      <span className="text-slate-400 font-mono block">Email</span>
                       <div className="flex items-center gap-2 font-bold text-white group-hover:text-brand-cyan transition-colors">
                         <Mail size={15} className="text-brand-cyan" />
-                        <span>vidhyonixitsolutions@gmail.com</span>
+                        <span>hello@vidhyonix.com</span>
                       </div>
                     </a>
 
