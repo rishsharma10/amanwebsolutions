@@ -15,6 +15,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     '',
     '/get-quote',
+    '/website-development-mohali',
+    '/website-development-chandigarh',
+    '/ecommerce-website-development-mohali',
+    '/website-development-panchkula',
+    '/small-business-website-mohali',
+    '/ai-software-development-company',
     '/demos',
     '/demos/cafe',
     '/demos/ecommerce',

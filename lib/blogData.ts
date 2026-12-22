@@ -305,6 +305,215 @@ export const blogPosts: BlogPost[] = [
       { slug: 'vidhyonix-cafe', title: 'Vidhyonix Cafe Platform' },
       { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Headless Storefront' }
     ]
+  },
+  {
+    id: '8',
+    slug: 'website-cost-in-mohali',
+    title: 'Website Cost in Mohali 2026 — Honest Price Guide',
+    excerpt: 'How much does a website cost in Mohali in 2026? Honest price ranges for business websites and online stores, what affects the cost, and hidden charges to watch for.',
+    date: '2026-12-23',
+    updatedDate: '2026-12-23',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'Software Engineering',
+    image: '/images/work/wickervibes.jpg',
+    readTime: '5 min read',
+    tableOfContents: [
+      { id: 'mohali-website-pricing', title: '1. Real Website Prices in Mohali (2026)' },
+      { id: 'starter-vs-growth', title: '2. Starter (₹9,999) vs Growth (₹16,999)' },
+      { id: 'hidden-costs', title: '3. Domain, Hosting & Hidden Costs to Avoid' },
+      { id: 'get-quote', title: '4. How to Get a Written Quote in 24 Hours' }
+    ],
+    content: [
+      'If you ask five agencies in Mohali how much a business website costs, you will hear everything from ₹3,000 to ₹1,50,000. That wide gap makes it hard for local business owners to budget honestly.',
+      'In 2026, a clean, mobile-first 5-page business website in Mohali (Home, About, Services, Gallery, Contact) with WhatsApp chat, Google Maps, and basic SEO costs ₹9,999 and takes 5–7 days. A Growth website (up to 10 service-wise SEO pages, Google Business Profile setup, speed optimization, and 30 days free support) costs ₹16,999.',
+      'If you want to sell products online with cart, UPI/card checkout, and initial product uploads, a Starter Store costs ₹14,999 (up to 30 products) and a Growth Store costs ₹24,999 (up to 100 products, coupons, and WhatsApp reminders).',
+      'Always insist on buying your domain and hosting in your own name at actuals—never let an agency lock your domain under their account. Ready to start? Explore our Mohali website development packages at /website-development-mohali or request an exact written quote at /get-quote.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Website Development Mohali' },
+      { slug: 'ecommerce-development', title: 'eCommerce Store Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Headless Storefront' }
+    ],
+    faqs: [
+      { q: 'What is the starting price for a business website in Mohali?', a: 'At Vidhyonix (Sector 119, Mohali), Starter business websites start at ₹9,999 and Growth SEO-ready websites are ₹16,999. Get a written quote at /get-quote.' }
+    ]
+  },
+  {
+    id: '9',
+    slug: 'best-website-development-company-in-mohali',
+    title: 'Best Website Development Company in Mohali — How to Choose (2026)',
+    excerpt: 'Searching for the best website development company in Mohali? Here is how to choose: real portfolio, clear pricing, ownership, support — and questions to ask before you pay.',
+    date: '2026-12-23',
+    updatedDate: '2026-12-23',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'Software Engineering',
+    image: '/images/work/nirakt.jpg',
+    readTime: '5 min read',
+    tableOfContents: [
+      { id: 'live-links', title: '1. Check Live Client Websites (Not Mockups)' },
+      { id: 'talk-to-builder', title: '2. Talk Directly to the Person Building It' },
+      { id: 'ownership', title: '3. Insist on 100% Domain & Code Ownership' },
+      { id: 'next-steps', title: '4. Compare Packages in Mohali' }
+    ],
+    content: [
+      'Choosing a website development company in Mohali comes down to proof, not promises. Many agencies show Dribbble mockups or templates they never actually launched.',
+      'First, ask for 2–3 live client URLs you can open on your phone right now—like wickervibes.com or nirakt.com. Test how fast they load on mobile data and whether WhatsApp/call buttons are easy to tap.',
+      'Second, make sure you talk directly to the builder, not a salesperson who disappears after taking your advance. Third, verify payment terms (50% advance, 50% on launch) and confirm your domain is registered in your own name.',
+      'Want to see our Mohali packages and live work? Visit /website-development-mohali or request a free 24-hour quote at /get-quote.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Website Development Mohali' },
+      { slug: 'seo', title: 'Local SEO Mohali' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'madam-jan', title: 'Madam Jan Custom Store' }
+    ]
+  },
+  {
+    id: '10',
+    slug: 'website-cost-in-chandigarh-2026',
+    title: 'Website Cost in Chandigarh 2026',
+    excerpt: 'Complete 2026 pricing guide for Chandigarh businesses: Starter websites (₹9,999), Growth SEO websites (₹16,999), and online stores (₹14,999–₹24,999).',
+    date: '2026-12-23',
+    updatedDate: '2026-12-23',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'Software Engineering',
+    image: '/images/work/wickervibes-mobile.jpg',
+    readTime: '4 min read',
+    tableOfContents: [
+      { id: 'chandigarh-pricing', title: '1. Website Pricing Breakdown for Chandigarh' },
+      { id: 'timelines', title: '2. Realistic Delivery Timelines (5–14 Days)' },
+      { id: 'get-started', title: '3. Get Your Chandigarh Website Quote' }
+    ],
+    content: [
+      'For clinics, boutiques, coaching institutes, and service firms in Chandigarh (Sectors 17, 22, 34, IT Park), website pricing in 2026 depends on pages and lead-capture features.',
+      'A Starter 5-page business website costs ₹9,999 and launches in 5–7 days. A Growth 10-page website with service-wise Google SEO pages and Google Business Profile optimization costs ₹16,999 (7–10 days).',
+      'Online stores with UPI/card checkout start at ₹14,999 for up to 30 products and ₹24,999 for up to 100 products with coupons and WhatsApp cart reminders.',
+      'See full Chandigarh package details at /website-development-chandigarh or get a free written quote within 24 hours at /get-quote.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Website Development Chandigarh' },
+      { slug: 'digital-marketing', title: 'Digital Marketing Chandigarh' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Storefront' }
+    ]
+  },
+  {
+    id: '11',
+    slug: 'ecommerce-website-cost-india-2026',
+    title: 'How Much Does an eCommerce Website Cost in India 2026',
+    excerpt: 'Compare Starter Store (₹14,999), Growth Store (₹24,999), and custom headless/Shopify builds in India—plus payment gateway and product upload details.',
+    date: '2026-12-23',
+    updatedDate: '2026-12-23',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'Ecommerce Technology',
+    image: '/images/work/nirakt-mobile.jpg',
+    readTime: '6 min read',
+    tableOfContents: [
+      { id: 'india-ecommerce-tiers', title: '1. eCommerce Website Cost Tiers in India' },
+      { id: 'upi-and-whatsapp', title: '2. UPI Checkout & WhatsApp Orders' },
+      { id: 'launch-your-store', title: '3. Launch Your Store in 7–14 Days' }
+    ],
+    content: [
+      'Selling on Instagram DMs or paying 20–30% marketplace commissions quickly eats into your profit margins. Launching your own eCommerce website in India in 2026 is faster and more affordable than most founders think.',
+      'Our Starter Store package is ₹14,999 (7–10 days): we upload up to 30 products, set up categories, search, cart, UPI/card checkout, WhatsApp order enquiries, and train you to add products yourself.',
+      'Our Growth Store package is ₹24,999 (10–14 days): includes up to 100 products, discount coupons, abandoned-cart WhatsApp reminders, Instagram selling setup, product SEO, and 30 days free support.',
+      'Check live store examples like nirakt.com, explore /ecommerce-website-development-mohali, or request a free quote at /get-quote.'
+    ],
+    relatedServices: [
+      { slug: 'ecommerce-development', title: 'eCommerce Engineering' },
+      { slug: 'shopify-development', title: 'Shopify Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'madam-jan', title: 'Madam Jan Custom Shopify Store' },
+      { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Headless Storefront' }
+    ]
+  },
+  {
+    id: '12',
+    slug: 'reasons-mohali-businesses-lose-customers-without-website',
+    title: '5 Reasons Mohali Businesses Lose Customers Without a Website',
+    excerpt: 'Why relying only on walk-ins or Instagram costs Mohali shops, clinics, salons, and institutes daily leads—and how a ₹9,999 website fixes it.',
+    date: '2026-12-23',
+    updatedDate: '2026-12-23',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'AI & Automation',
+    image: '/images/work/wickervibes.jpg',
+    readTime: '4 min read',
+    tableOfContents: [
+      { id: 'google-searches', title: '1. Customers Search Google Before Visiting' },
+      { id: 'trust-and-whatsapp', title: '2. Trust & Instant WhatsApp Enquiry' },
+      { id: 'affordable-fix', title: '3. Fix It in 5–7 Days for ₹9,999' }
+    ],
+    content: [
+      'Every day in Mohali, thousands of customers search Google for clinics, salons, gyms, boutiques, and coaching institutes near them. Without a website, your business is invisible in those searches.',
+      'Here are the 5 biggest reasons businesses lose leads: (1) Google ranks competitors with websites above Instagram-only pages, (2) customers cannot quickly verify prices or services, (3) there is no one-tap WhatsApp or call button from Google Maps, (4) ad campaigns have nowhere high-converting to land, and (5) first-time buyers hesitate to pay without an official site.',
+      'A fast 5-page small business website fixes all five in 5–7 days for ₹9,999. See /small-business-website-mohali or request your free quote at /get-quote.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Small Business Websites' },
+      { slug: 'lead-generation', title: 'Lead Generation Funnels' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'vidhyonix-cafe', title: 'Vidhyonix Cafe Ordering' }
+    ]
+  },
+  {
+    id: '13',
+    slug: 'instagram-vs-website-chandigarh-local-businesses',
+    title: 'Instagram vs Website: What Local Businesses in Chandigarh Actually Need',
+    excerpt: 'Instagram builds discovery, but a website closes Google searches and WhatsApp enquiries. Here is how Chandigarh businesses combine both.',
+    date: '2026-12-23',
+    updatedDate: '2026-12-23',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'Ecommerce Technology',
+    image: '/images/work/nirakt.jpg',
+    readTime: '5 min read',
+    tableOfContents: [
+      { id: 'instagram-limits', title: '1. Where Instagram Alone Falls Short' },
+      { id: 'website-plus-instagram', title: '2. Why Combining Both Doubles Enquiries' },
+      { id: 'chandigarh-action-plan', title: '3. Launch Your Website in 7 Days' }
+    ],
+    content: [
+      'Many Chandigarh boutiques, salons, and cafés ask: "We already get DMs on Instagram—do we really need a website?"',
+      'Instagram is great for reels and discovery, but it has two major limits: posts disappear within 48 hours, and Instagram profiles almost never rank when someone searches Google for "best salon in Chandigarh" or "buy outdoor furniture Chandigarh".',
+      'When you link your Instagram bio and Meta ads to a fast, mobile-first website or store (from ₹9,999 for websites and ₹14,999 for stores), customers browse your full catalogue, trust your brand, and message you on WhatsApp or pay via UPI immediately.',
+      'Explore our Chandigarh packages at /website-development-chandigarh or get a free quote in 24 hours at /get-quote.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Website Development Chandigarh' },
+      { slug: 'digital-marketing', title: 'Meta Ads & Digital Marketing' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Storefront' }
+    ]
   }
 ];
 

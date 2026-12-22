@@ -289,14 +289,20 @@ export default function ServiceDetail({ service }: { service: ServiceItem }) {
           <p className="text-slate-300 text-base max-w-2xl mx-auto leading-relaxed">
             Let’s review your architectural requirements and map out an execution plan.
           </p>
-          <div>
+          <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
-              href="/contact"
+              href="/get-quote"
               onClick={() => trackEvent('book_consultation_click', { service_name: service.title, location: 'service_bottom_cta' })}
               className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-brand-cyan to-brand-violet text-brand-dark rounded-xl font-heading font-bold text-sm uppercase tracking-wider shadow-[0_0_30px_rgba(34,211,238,0.3)] hover:shadow-[0_0_40px_rgba(34,211,238,0.5)] transition-all"
             >
               <span>{service.ctaText}</span>
               <ArrowRight size={16} />
+            </Link>
+            <Link
+              href="/website-development-mohali"
+              className="inline-flex items-center gap-2 px-6 py-4 rounded-xl border border-white/15 bg-white/5 text-white font-heading font-semibold text-sm hover:bg-white/10 transition-all"
+            >
+              <span>Mohali &amp; Chandigarh Packages</span>
             </Link>
           </div>
         </div>

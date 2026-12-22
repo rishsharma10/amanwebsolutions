@@ -8,7 +8,7 @@ export default function GlobalSchema() {
     name: 'Vidhyonix IT Solutions',
     alternateName: 'Vidhyonix',
     url: 'https://vidhyonix.com',
-    email: 'hello@vidhyonix.com',
+    email: 'vidhyonixitsolutions@gmail.com',
     telephone: '+91 8770283188',
     description: 'AI, Software & Product Engineering Partner designing and building intelligent software products, AI systems, SaaS platforms, automation workflows, and modern ecommerce experiences.',
     address: {
@@ -59,7 +59,7 @@ export default function GlobalSchema() {
     url: 'https://vidhyonix.com',
     image: 'https://vidhyonix.com/favicon.png',
     telephone: '+91 8770283188',
-    email: 'hello@vidhyonix.com',
+    email: 'vidhyonixitsolutions@gmail.com',
     priceRange: '₹₹ - ₹₹₹',
     address: {
       '@type': 'PostalAddress',

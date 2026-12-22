@@ -49,12 +49,12 @@ export default function Footer() {
                   <span>Phone/WhatsApp: +91 87702 83188</span>
                 </a>
                 <a
-                  href="mailto:hello@vidhyonix.com"
+                  href="mailto:vidhyonixitsolutions@gmail.com"
                   onClick={() => trackEvent('email_click', { location: 'footer' })}
                   className="flex items-center gap-2 hover:text-brand-cyan transition-colors"
                 >
                   <Mail size={15} className="text-brand-cyan" />
-                  <span>hello@vidhyonix.com</span>
+                  <span>vidhyonixitsolutions@gmail.com</span>
                 </a>
               </div>
               <p className="text-[11px] text-slate-500">
@@ -91,6 +91,21 @@ export default function Footer() {
                 Privacy Policy
               </Link>
             </nav>
+
+            <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-slate-400">
+              <Link href="/website-development-mohali" className="hover:text-brand-cyan transition-colors">
+                Website Development Mohali
+              </Link>
+              <Link href="/website-development-chandigarh" className="hover:text-brand-cyan transition-colors">
+                Website Development Chandigarh
+              </Link>
+              <Link href="/ecommerce-website-development-mohali" className="hover:text-brand-cyan transition-colors">
+                eCommerce Mohali
+              </Link>
+              <Link href="/ai-software-development-company" className="hover:text-brand-cyan transition-colors">
+                US &amp; AI Software
+              </Link>
+            </div>
 
             <p className="text-xs text-slate-500">
               © {currentYear} Vidhyonix IT Solutions. All rights reserved.

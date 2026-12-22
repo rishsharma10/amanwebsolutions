@@ -185,17 +185,28 @@ export default function AdLandingClient() {
               </ul>
             </div>
 
-            {/* Proof Screenshot */}
+            {/* Proof Screenshot (Desktop + Mobile) */}
             <div className="lg:col-span-6">
               <div className="p-4 rounded-3xl bg-white/[0.04] border border-white/15 space-y-3">
-                <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-slate-900">
-                  <Image
-                    src={isEcommerce ? '/images/work/nirakt.jpg' : '/images/work/wickervibes.jpg'}
-                    alt={isEcommerce ? 'Recent client store — nirakt.com' : 'Recent client work — wickervibes.com'}
-                    fill
-                    priority
-                    className="object-cover"
-                  />
+                <div className="grid grid-cols-12 gap-3 items-center">
+                  <div className="col-span-8 relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-slate-900 border border-white/10">
+                    <Image
+                      src={isEcommerce ? '/images/work/nirakt.jpg' : '/images/work/wickervibes.jpg'}
+                      alt={isEcommerce ? 'Recent client store — nirakt.com' : 'Recent client work — wickervibes.com'}
+                      fill
+                      priority
+                      className="object-cover object-top"
+                    />
+                  </div>
+                  <div className="col-span-4 relative aspect-[9/17] w-full rounded-2xl overflow-hidden bg-white border-[3px] border-slate-800 shadow-xl">
+                    <Image
+                      src={isEcommerce ? '/images/work/nirakt-mobile.jpg' : '/images/work/wickervibes-mobile.jpg'}
+                      alt={isEcommerce ? 'Nirakt mobile store' : 'Wicker Vibes mobile view'}
+                      fill
+                      priority
+                      className="object-cover object-top"
+                    />
+                  </div>
                 </div>
                 <p className="text-center text-xs font-mono text-slate-400">
                   {isEcommerce ? 'Recent client store — nirakt.com' : 'Recent client work — wickervibes.com'}

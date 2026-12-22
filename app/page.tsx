@@ -4,6 +4,7 @@ import TopBanner from '@/components/home/TopBanner';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Hero from '@/components/home/Hero';
+import DesktopMobileShowcase from '@/components/home/DesktopMobileShowcase';
 import WorkProofStrip from '@/components/home/WorkProofStrip';
 import WhoWeHelp from '@/components/home/WhoWeHelp';
 import HeroServices from '@/components/home/HeroServices';
@@ -91,6 +92,7 @@ export default function Home() {
       <TopBanner />
       <Header bannerPresent={true} />
       <Hero />
+      <DesktopMobileShowcase />
       <WorkProofStrip />
       <WhoWeHelp />
       <HeroServices />

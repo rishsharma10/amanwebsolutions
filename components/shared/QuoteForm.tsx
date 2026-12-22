@@ -133,26 +133,24 @@ export default function QuoteForm({
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        {!compact && (
-          <div className="space-y-1.5">
-            <label htmlFor="quote-interest" className="text-xs font-semibold text-slate-300 block">
-              I want *
-            </label>
-            <select
-              id="quote-interest"
-              value={interest}
-              onChange={(e) => setInterest(e.target.value)}
-              className="w-full px-4 py-3 rounded-xl bg-brand-dark/90 border border-white/15 text-white text-sm focus:outline-none focus:border-brand-cyan transition-colors"
-            >
-              <option value="Business Website">Business Website (from ₹9,999)</option>
-              <option value="Online Store">Online Store (from ₹14,999)</option>
-              <option value="Custom Software or AI">Custom Software or AI</option>
-              <option value="Not sure">Not sure — help me decide</option>
-            </select>
-          </div>
-        )}
+        <div className="space-y-1.5">
+          <label htmlFor="quote-interest" className="text-xs font-semibold text-slate-300 block">
+            {compact ? 'Business type / I want *' : 'I want *'}
+          </label>
+          <select
+            id="quote-interest"
+            value={interest}
+            onChange={(e) => setInterest(e.target.value)}
+            className="w-full px-4 py-3 rounded-xl bg-brand-dark/90 border border-white/15 text-white text-sm focus:outline-none focus:border-brand-cyan transition-colors"
+          >
+            <option value="Business Website">Business Website (from ₹9,999)</option>
+            <option value="Online Store">Online Store (from ₹14,999)</option>
+            <option value="Custom Software or AI">Custom Software or AI</option>
+            <option value="Not sure">Not sure — help me decide</option>
+          </select>
+        </div>
 
-        <div className={`space-y-1.5 ${compact ? 'sm:col-span-2' : ''}`}>
+        <div className="space-y-1.5">
           <label htmlFor="quote-city" className="text-xs font-semibold text-slate-300 block">
             City *
           </label>

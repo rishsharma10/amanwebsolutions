@@ -872,5 +872,161 @@ export const servicesData: Record<string, ServiceItem> = {
     ],
     ctaText: 'Automate Commerce Operations',
     relatedServices: ['ecommerce-development', 'ai-automation', 'shopify-development']
+  },
+
+  'website-development': {
+    slug: 'website-development',
+    pillar: 'Software & Product Engineering',
+    title: 'Website Development Company in Mohali & Chandigarh',
+    h1: 'Website Development in Mohali & Chandigarh — Business Websites from ₹9,999',
+    heroSubtitle: 'Fast, mobile-first business websites and online stores built in Mohali with WhatsApp enquiry, Google-ready pages, and online payments. Delivered in 5–14 days.',
+    problemStatement: 'Slow, template-heavy websites lose mobile visitors before they even call or message you. Growing businesses in Mohali, Chandigarh, and across India need fast, credible websites engineered to bring daily enquiries.',
+    benefits: [
+      { title: 'Built to Get Enquiries', desc: 'Every website includes WhatsApp chat buttons, click-to-call, Google Maps, and fast mobile loading.' },
+      { title: 'Clear Fixed Packages', desc: 'Business websites start at ₹9,999 (5–7 days) and online stores at ₹14,999 (7–14 days) with zero hidden fees.' },
+      { title: '100% Ownership', desc: 'Your domain, website files, and customer data remain completely in your name.' }
+    ],
+    capabilities: [
+      'Business Website Design (Starter ₹9,999 / Growth ₹16,999)',
+      'eCommerce Online Store Development (from ₹14,999)',
+      'Google Business Profile & Local Tricity SEO Setup',
+      'WhatsApp & UPI Payment Gateway Integration',
+      'Custom Next.js & React Web Applications',
+      'Speed Optimization & Mobile-First UI'
+    ],
+    techStack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Razorpay'],
+    process: [
+      { step: '01', title: 'Free Quote (Day 0–1)', desc: 'Message us on WhatsApp or fill the quote form — get an exact written quote within 24 hours.' },
+      { step: '02', title: 'Design Preview', desc: 'Review your homepage layout before full development begins.' },
+      { step: '03', title: 'Build & Content', desc: 'We build your pages, upload photos/products, and connect WhatsApp & payments.' },
+      { step: '04', title: 'Launch & Training', desc: 'Your site goes live in 5–14 days and we train you to manage it yourself.' }
+    ],
+    useCases: [
+      { title: 'Wicker Vibes (wickervibes.com)', desc: 'Premium outdoor furniture catalogue website with WhatsApp enquiry and mobile-first browsing.' },
+      { title: 'Nirakt (nirakt.com)', desc: 'High-speed eCommerce storefront with category navigation and smooth UPI/card checkout.' }
+    ],
+    industries: ['Retail', 'Healthcare', 'Restaurants', 'Real Estate', 'Education'],
+    faqs: [
+      { q: 'How much does website development cost in Mohali & Chandigarh?', a: 'Business websites start at ₹9,999 (Starter, up to 5 pages) and ₹16,999 (Growth, up to 10 pages + Google Business Profile setup). Online stores start at ₹14,999.' },
+      { q: 'How long does it take to launch?', a: 'Starter websites take 5–7 days, Growth websites 7–10 days, and eCommerce stores 7–14 days from content receipt.' },
+      { q: 'Where can I get a free quote?', a: 'Visit /get-quote or WhatsApp us on +91 87702 83188 for a written quote within 24 hours.' }
+    ],
+    ctaText: 'Get My Free Quote',
+    relatedServices: ['web-development', 'ecommerce-development', 'seo']
+  },
+
+  'seo': {
+    slug: 'seo',
+    pillar: 'Software & Product Engineering',
+    title: 'Local SEO & Google Ranking Services in Mohali & Chandigarh',
+    h1: 'SEO Services in Mohali & Chandigarh — Rank on Google & Get Local Enquiries',
+    heroSubtitle: 'Technical SEO, Google Business Profile optimization, and local Tricity landing pages that turn Google searches into WhatsApp messages and phone calls.',
+    problemStatement: 'Having a website without local SEO means customers searching for your service in Mohali or Chandigarh only see your competitors on Page 1 and Google Maps.',
+    benefits: [
+      { title: 'Local Map-Pack Visibility', desc: 'Optimize your Google Business Profile, categories, services, and reviews for Mohali & Chandigarh searches.' },
+      { title: 'High-Intent Service Pages', desc: 'Build fast, schema-marked pages targeting exact buyer keywords rather than empty blog fluff.' },
+      { title: 'Technical Core Web Vitals', desc: 'Clean Next.js rendering, sitemaps, FAQPage schema, and mobile speed that Google rewards.' }
+    ],
+    capabilities: [
+      'Google Business Profile Setup & Optimization',
+      'Mohali, Chandigarh & Panchkula Local SEO',
+      'Technical SEO & Schema Markup (FAQPage, LocalBusiness)',
+      'Search Console Indexing & CTR Optimization',
+      'On-Page Keyword & Internal Linking Architecture',
+      'Conversion-Focused Landing Page Copy'
+    ],
+    techStack: ['Google Search Console', 'Google Analytics 4', 'Schema.org JSON-LD', 'Next.js SEO'],
+    process: [
+      { step: '01', title: 'Audit & Keyword Map', desc: 'Identify high-intent local search terms in Mohali, Chandigarh, and your target markets.' },
+      { step: '02', title: 'Technical & Schema Fixes', desc: 'Fix indexing, titles, meta descriptions, speed, and LocalBusiness/FAQ schema.' },
+      { step: '03', title: 'Money Pages & GBP', desc: 'Publish targeted city/service pages and optimize your Google Business Profile.' },
+      { step: '04', title: 'Tracking & Iteration', desc: 'Monitor Search Console impressions, clicks, and WhatsApp/form conversions weekly.' }
+    ],
+    useCases: [
+      { title: 'Local Service & Clinic Growth', desc: 'Helping Tricity clinics, salons, and B2B services rank for city-specific searches and convert map visitors.' }
+    ],
+    industries: ['Healthcare', 'Retail', 'Real Estate', 'Education'],
+    faqs: [
+      { q: 'Is basic SEO included in your website packages?', a: 'Yes! Starter (₹9,999) includes basic on-page SEO, and Growth (₹16,999) includes service-wise SEO pages plus Google Business Profile setup.' },
+      { q: 'How can I request a free website & SEO audit?', a: 'WhatsApp us on +91 87702 83188 or submit your details on /get-quote for a free audit within 24 hours.' }
+    ],
+    ctaText: 'Get Free SEO Audit & Quote',
+    relatedServices: ['website-development', 'digital-marketing', 'lead-generation']
+  },
+
+  'digital-marketing': {
+    slug: 'digital-marketing',
+    pillar: 'Software & Product Engineering',
+    title: 'Digital Marketing & Meta Ads Agency in Mohali & Chandigarh',
+    h1: 'Digital Marketing & Performance Ads in Mohali — Built for Real Leads',
+    heroSubtitle: 'High-converting Meta Ads, Google Search campaigns, and dedicated landing pages built to deliver WhatsApp enquiries and qualified leads for Tricity businesses.',
+    problemStatement: 'Boosting random Instagram posts wastes ad budget because visitors land on slow pages with no clear offer or WhatsApp CTA.',
+    benefits: [
+      { title: 'Ad + Landing Page Together', desc: 'We pair Meta/Google ads with fast, distraction-free /get-quote landing pages that match your ad headline.' },
+      { title: 'Proper Pixel & GA4 Tracking', desc: 'Every WhatsApp click, phone call, and form submission is tracked accurately so you know your exact cost per lead.' },
+      { title: 'Local Mohali & Tricity Targeting', desc: 'Precision targeting for shops, clinics, salons, real estate, and D2C brands in Chandigarh & India.' }
+    ],
+    capabilities: [
+      'Meta (Facebook & Instagram) Lead Generation Ads',
+      'Google Search & Local Business Ads',
+      'Dedicated High-Converting Ad Landing Pages',
+      'Meta Pixel & Google Analytics 4 Conversion Setup',
+      'WhatsApp Lead Routing & Follow-up Flows',
+      'Local SEO & Social Content Strategy'
+    ],
+    techStack: ['Meta Ads Manager', 'Google Ads', 'GA4', 'Meta Pixel', 'Next.js Landing Pages'],
+    process: [
+      { step: '01', title: 'Offer & Audience Setup', desc: 'Define a clear offer (price, audit, or consultation) and target Tricity/India buyer demographics.' },
+      { step: '02', title: 'Landing Page & Tracking', desc: 'Launch a fast ad landing page with Pixel + GA4 Lead events wired to WhatsApp and form submit.' },
+      { step: '03', title: 'Campaign Launch', desc: 'Start with controlled daily budgets (e.g. ₹500/day test) and monitor cost per enquiry.' },
+      { step: '04', title: 'Scale Winners', desc: 'Pause underperforming creatives and scale the ad sets generating real WhatsApp leads.' }
+    ],
+    useCases: [
+      { title: 'Local Business Lead Funnels', desc: 'Direct-to-WhatsApp and short-form ad funnels built for Mohali & Chandigarh service businesses.' }
+    ],
+    industries: ['Retail', 'Healthcare', 'Real Estate', 'Education', 'Restaurants'],
+    faqs: [
+      { q: 'Do I need a website before running Meta or Google Ads?', a: 'A dedicated fast landing page (like our /get-quote page) dramatically lowers your cost per lead compared to sending ad traffic to a generic homepage or Instagram profile.' },
+      { q: 'Can you set up both my website and ads?', a: 'Yes! Visit /get-quote or WhatsApp +91 87702 83188 to discuss a combined website + ad launch plan.' }
+    ],
+    ctaText: 'Launch My Lead Campaign',
+    relatedServices: ['lead-generation', 'seo', 'website-development']
+  },
+
+  'lead-generation': {
+    slug: 'lead-generation',
+    pillar: 'Software & Product Engineering',
+    title: 'Lead Generation Systems & Websites in Mohali | Vidhyonix',
+    h1: 'Lead Generation Websites & Funnels — Turn Visitors into WhatsApp Enquiries',
+    heroSubtitle: 'Conversion-focused websites, short quote forms, and automated WhatsApp lead capture systems for service businesses in Mohali, Chandigarh, and global B2B teams.',
+    problemStatement: 'Most agency websites look pretty but have buried contact forms, zero tracking, and no WhatsApp flow—losing 90%+ of interested visitors.',
+    benefits: [
+      { title: 'Frictionless 4-Field Quote Forms', desc: 'Short, mobile-first forms that capture Name, WhatsApp, Need, and City in under 20 seconds.' },
+      { title: 'Instant WhatsApp Handoff', desc: 'Every form submission immediately notifies your team and opens a pre-filled WhatsApp chat.' },
+      { title: 'Full Analytics Visibility', desc: 'Track form_submit, whatsapp_click, and phone_click as GA4 key events and Meta Pixel Leads.' }
+    ],
+    capabilities: [
+      'High-Converting Lead Capture Landing Pages',
+      'Sticky Mobile Call / WhatsApp / Quote Bars',
+      'GA4 Key Event & Meta Pixel Lead Tracking',
+      'Automated Email & WhatsApp Lead Notifications',
+      'Local Mohali/Chandigarh & International B2B Funnels'
+    ],
+    techStack: ['Next.js', 'GA4', 'Meta Pixel', 'WhatsApp Business API', 'Nodemailer'],
+    process: [
+      { step: '01', title: 'Conversion Audit', desc: 'Find where visitors drop off on your current site or ad funnel.' },
+      { step: '02', title: 'Offer & Funnel Design', desc: 'Structure above-the-fold proof, transparent pricing, and a 4-field quote form.' },
+      { step: '03', title: 'Tracking & Instant Alerts', desc: 'Wire GA4, Pixel, and instant email/WhatsApp lead alerts.' },
+      { step: '04', title: 'Optimize Cost Per Lead', desc: 'Review weekly Analytics and Search Console data to improve conversion rate.' }
+    ],
+    useCases: [
+      { title: 'Service Business Enquiry Engines', desc: 'Replacing slow multi-step contact pages with instant WhatsApp + 4-field quote capture.' }
+    ],
+    industries: ['Real Estate', 'Healthcare', 'Education', 'Retail'],
+    faqs: [
+      { q: 'How fast can you build a lead-generation landing page?', a: 'Within 5–7 days, including mobile optimization, WhatsApp integration, and GA4/Pixel tracking.' }
+    ],
+    ctaText: 'Build My Lead Funnel',
+    relatedServices: ['digital-marketing', 'website-development', 'seo']
   }
 };

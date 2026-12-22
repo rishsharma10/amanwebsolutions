@@ -57,13 +57,13 @@ export default function ContactPage() {
 
                   <div className="space-y-4 text-xs">
                     <a
-                      href="mailto:hello@vidhyonix.com"
+                      href="mailto:vidhyonixitsolutions@gmail.com"
                       className="p-4 rounded-xl bg-brand-dark border border-white/5 hover:border-brand-cyan/40 block space-y-1 transition-all group"
                     >
                       <span className="text-slate-400 font-mono block">Email</span>
                       <div className="flex items-center gap-2 font-bold text-white group-hover:text-brand-cyan transition-colors">
                         <Mail size={15} className="text-brand-cyan" />
-                        <span>hello@vidhyonix.com</span>
+                        <span>vidhyonixitsolutions@gmail.com</span>
                       </div>
                     </a>
 

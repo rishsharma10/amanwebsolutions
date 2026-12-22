@@ -1,9 +1,10 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 import Image from 'next/image';
-import { ExternalLink } from 'lucide-react';
+import { ExternalLink, Eye } from 'lucide-react';
 import { trackEvent } from '@/lib/analytics';
+import LiveSitePreviewModal, { PreviewSite } from '@/components/shared/LiveSitePreviewModal';
 
 const clientWork = [
   {
@@ -12,6 +13,7 @@ const clientWork = [
     url: 'https://wickervibes.com',
     domain: 'wickervibes.com',
     image: '/images/work/wickervibes.jpg',
+    canEmbed: true,
   },
   {
     name: 'Nirakt',
@@ -19,6 +21,7 @@ const clientWork = [
     url: 'https://nirakt.com',
     domain: 'nirakt.com',
     image: '/images/work/nirakt.jpg',
+    canEmbed: true,
   },
   {
     name: 'Madam Jan',
@@ -26,6 +29,7 @@ const clientWork = [
     url: 'https://madamjanindia.com',
     domain: 'madamjanindia.com',
     image: '/images/work/madamjan.jpg',
+    canEmbed: false,
   },
   {
     name: 'SkillyTalk',
@@ -33,10 +37,16 @@ const clientWork = [
     url: 'https://skillytalk.com',
     domain: 'skillytalk.com',
     image: '/images/work/skillytalk.jpg',
+    canEmbed: true,
   },
 ];
 
 export default function WorkProofStrip() {
+  const [previewSite, setPreviewSite] = useState<PreviewSite | null>(null);
+  const embeddableSites: PreviewSite[] = clientWork
+    .filter((c) => c.canEmbed)
+    .map(({ name, url, domain, desc }) => ({ name, url, domain, desc }));
+
   return (
     <section id="work" className="py-20 bg-brand-dark border-t border-white/10 scroll-mt-24">
       <div className="container mx-auto px-4">
@@ -70,15 +80,33 @@ export default function WorkProofStrip() {
                 </div>
               </div>
 
-              <div className="px-5 pb-5">
+              <div className="px-5 pb-5 flex flex-wrap items-center gap-2">
+                {item.canEmbed && (
+                  <button
+                    onClick={() => {
+                      trackEvent('cta_click', { location: 'work_strip_preview', label: item.name });
+                      setPreviewSite({
+                        name: item.name,
+                        url: item.url,
+                        domain: item.domain,
+                        desc: item.desc,
+                      });
+                    }}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-brand-cyan/15 hover:bg-brand-cyan text-brand-cyan hover:text-brand-dark text-xs font-heading font-bold transition-colors"
+                  >
+                    <Eye size={13} />
+                    <span>Live Preview</span>
+                  </button>
+                )}
+
                 <a
                   href={item.url}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent('cta_click', { location: 'work_strip', label: item.name })}
-                  className="inline-flex items-center gap-1.5 text-xs font-heading font-bold text-brand-cyan hover:text-white transition-colors"
+                  className="inline-flex items-center gap-1.5 text-xs font-heading font-bold text-slate-300 hover:text-white transition-colors px-2 py-1.5"
                 >
-                  <span>Visit Live Site ({item.domain})</span>
+                  <span>Visit Live Site</span>
                   <ExternalLink size={13} />
                 </a>
               </div>
@@ -86,6 +114,13 @@ export default function WorkProofStrip() {
           ))}
         </div>
       </div>
+
+      <LiveSitePreviewModal
+        site={previewSite}
+        sites={embeddableSites}
+        onSelectSite={setPreviewSite}
+        onClose={() => setPreviewSite(null)}
+      />
     </section>
   );
 }

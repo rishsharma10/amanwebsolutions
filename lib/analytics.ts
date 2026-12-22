@@ -7,6 +7,7 @@ export type AnalyticsEvent =
   | 'scroll_90'
   | 'cta_click'
   | 'book_consultation_click'
+  | 'book_call_click'
   | 'estimate_click'
   | 'whatsapp_click'
   | 'phone_click'

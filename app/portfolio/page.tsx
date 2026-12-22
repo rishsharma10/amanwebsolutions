@@ -30,6 +30,26 @@ import aether from '@/app/assets/3d/aether.png';
 
 const projects = [
   {
+    id: 104,
+    title: 'Wicker Vibes (Live Client Site)',
+    description: 'Premium outdoor furniture catalogue website (New Delhi) with mobile-first category browsing, video reels, and instant WhatsApp enquiry.',
+    tech: ['Next.js', 'Tailwind CSS', 'WhatsApp CTA', 'Mobile-First'],
+    category: 'web',
+    image: '/images/work/wickervibes.jpg',
+    link: 'https://wickervibes.com',
+    isLiveDemo: true,
+  },
+  {
+    id: 105,
+    title: 'Nirakt (Live Client Store)',
+    description: 'Mobile-friendly eCommerce store for studio, AV & IT gear with category filters, fast cart, and smooth UPI/card checkout.',
+    tech: ['Next.js', 'Node.js', 'Razorpay', 'Tailwind CSS'],
+    category: 'web',
+    image: '/images/work/nirakt.jpg',
+    link: 'https://nirakt.com',
+    isLiveDemo: true,
+  },
+  {
     id: 101,
     title: 'Vidhyonix Cafe (Live Demo)',
     description: 'Zero-commission contactless QR dining and online ordering platform with real-time kitchen display synchronization.',
