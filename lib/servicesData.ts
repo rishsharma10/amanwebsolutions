@@ -2,6 +2,8 @@ export interface ServiceItem {
   slug: string;
   pillar: 'AI & Automation' | 'Software & Product Engineering' | 'SaaS & Startup Development' | 'Ecommerce Technology';
   title: string;
+  seoTitle?: string;
+  seoDescription?: string;
   h1: string;
   heroSubtitle: string;
   problemStatement: string;
@@ -878,7 +880,9 @@ export const servicesData: Record<string, ServiceItem> = {
     slug: 'website-development',
     pillar: 'Software & Product Engineering',
     title: 'Website Development Company in Mohali & Chandigarh',
-    h1: 'Website Development in Mohali & Chandigarh — Business Websites from ₹9,999',
+    seoTitle: 'Website Development Company in Mohali from ₹9,999 | Vidhyonix',
+    seoDescription: 'Professional business websites in Mohali and Chandigarh from ₹9,999: mobile-friendly, WhatsApp enquiries, Google Maps, basic SEO. See real work and get a free quote.',
+    h1: 'Website Development in Mohali & Chandigarh',
     heroSubtitle: 'Fast, mobile-first business websites and online stores built in Mohali with WhatsApp enquiry, Google-ready pages, and online payments. Delivered in 5–14 days.',
     problemStatement: 'Slow, template-heavy websites lose mobile visitors before they even call or message you. Growing businesses in Mohali, Chandigarh, and across India need fast, credible websites engineered to bring daily enquiries.',
     benefits: [
@@ -919,7 +923,9 @@ export const servicesData: Record<string, ServiceItem> = {
     slug: 'seo',
     pillar: 'Software & Product Engineering',
     title: 'Local SEO & Google Ranking Services in Mohali & Chandigarh',
-    h1: 'SEO Services in Mohali & Chandigarh — Rank on Google & Get Local Enquiries',
+    seoTitle: 'SEO Services in Mohali & Chandigarh | Rank on Google | Vidhyonix',
+    seoDescription: 'Local SEO for Mohali and Chandigarh businesses: Google Business Profile, service pages, blogs, and technical fixes that bring calls and WhatsApp enquiries. Free SEO check.',
+    h1: 'SEO Services That Bring Calls, Not Just Rankings',
     heroSubtitle: 'Technical SEO, Google Business Profile optimization, and local Tricity landing pages that turn Google searches into WhatsApp messages and phone calls.',
     problemStatement: 'Having a website without local SEO means customers searching for your service in Mohali or Chandigarh only see your competitors on Page 1 and Google Maps.',
     benefits: [
@@ -958,7 +964,9 @@ export const servicesData: Record<string, ServiceItem> = {
     slug: 'digital-marketing',
     pillar: 'Software & Product Engineering',
     title: 'Digital Marketing & Meta Ads Agency in Mohali & Chandigarh',
-    h1: 'Digital Marketing & Performance Ads in Mohali — Built for Real Leads',
+    seoTitle: 'Digital Marketing Company in Mohali & Chandigarh | Vidhyonix',
+    seoDescription: 'Vidhyonix helps Mohali and Chandigarh businesses get customers with Google, Meta ads, and local SEO. Real campaigns, clear reporting, free quote on WhatsApp.',
+    h1: 'Digital Marketing That Brings Local Customers',
     heroSubtitle: 'High-converting Meta Ads, Google Search campaigns, and dedicated landing pages built to deliver WhatsApp enquiries and qualified leads for Tricity businesses.',
     problemStatement: 'Boosting random Instagram posts wastes ad budget because visitors land on slow pages with no clear offer or WhatsApp CTA.',
     benefits: [
@@ -997,7 +1005,9 @@ export const servicesData: Record<string, ServiceItem> = {
     slug: 'lead-generation',
     pillar: 'Software & Product Engineering',
     title: 'Lead Generation Systems & Websites in Mohali | Vidhyonix',
-    h1: 'Lead Generation Websites & Funnels — Turn Visitors into WhatsApp Enquiries',
+    seoTitle: 'Lead Generation Services in Mohali | Websites, Ads & WhatsApp Funnels | Vidhyonix',
+    seoDescription: 'Generate qualified leads in Mohali, Chandigarh, and Panchkula with landing pages, Meta/Google ads, and WhatsApp follow-up. Get a free lead plan from Vidhyonix.',
+    h1: 'Lead Generation for Local Businesses',
     heroSubtitle: 'Conversion-focused websites, short quote forms, and automated WhatsApp lead capture systems for service businesses in Mohali, Chandigarh, and global B2B teams.',
     problemStatement: 'Most agency websites look pretty but have buried contact forms, zero tracking, and no WhatsApp flow—losing 90%+ of interested visitors.',
     benefits: [

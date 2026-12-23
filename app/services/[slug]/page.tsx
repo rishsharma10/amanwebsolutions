@@ -41,12 +41,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const canonicalUrl = `https://vidhyonix.com/services/${service.slug}`;
 
+  const pageTitle = service.seoTitle || `${service.title} | Vidhyonix`;
+  const pageDesc = service.seoDescription || service.heroSubtitle;
+
   return {
-    title: `${service.title} | Vidhyonix`,
-    description: service.heroSubtitle,
+    title: pageTitle,
+    description: pageDesc,
     openGraph: {
-      title: `${service.title} | Vidhyonix IT Solutions`,
-      description: service.heroSubtitle,
+      title: pageTitle,
+      description: pageDesc,
       type: 'website',
       url: canonicalUrl,
       images: [

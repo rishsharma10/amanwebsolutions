@@ -86,8 +86,8 @@ export default function StickyMobileCTA() {
         }}
         className={`pointer-events-auto overflow-hidden transition-colors duration-300 ${
           isScrolled
-            ? 'bg-slate-900/55 backdrop-blur-2xl border border-white/25 shadow-[0_12px_40px_rgba(0,0,0,0.65),inset_0_1px_0_rgba(255,255,255,0.2)]'
-            : 'bg-brand-dark/90 backdrop-blur-xl border-t border-white/15 shadow-[0_-8px_30px_rgba(0,0,0,0.5)]'
+            ? 'bg-slate-950/80 backdrop-blur-2xl border border-white/25 shadow-[0_12px_40px_rgba(0,0,0,0.65),inset_0_1px_0_rgba(255,255,255,0.2)]'
+            : 'bg-brand-dark/95 backdrop-blur-xl border-t border-white/15 shadow-[0_-8px_30px_rgba(0,0,0,0.5)]'
         }`}
       >
         {/* Subtle Top Glass Specular Highlight */}
@@ -131,8 +131,8 @@ export default function StickyMobileCTA() {
                         ? 'text-brand-cyan'
                         : 'text-white'
                       : tab.highlight
-                        ? 'text-brand-cyan/90'
-                        : 'text-slate-400'
+                        ? 'text-brand-cyan'
+                        : 'text-slate-200'
                   }`}
                 />
                 <span
@@ -142,8 +142,8 @@ export default function StickyMobileCTA() {
                         ? 'text-brand-cyan font-bold'
                         : 'text-white font-bold'
                       : tab.highlight
-                        ? 'text-brand-cyan/90 font-semibold'
-                        : 'text-slate-400'
+                        ? 'text-brand-cyan font-semibold'
+                        : 'text-slate-200'
                   }`}
                 >
                   {tab.label}

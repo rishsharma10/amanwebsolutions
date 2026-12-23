@@ -32,7 +32,11 @@ export type AnalyticsEvent =
   | 'launch_live_demo_click'
   | 'view_demo_specs_click'
   | 'view_all_demos_click'
-  | 'discuss_custom_build_click';
+  | 'discuss_custom_build_click'
+  | 'chat_open'
+  | 'chat_qualified'
+  | 'quote_shown'
+  | 'whatsapp_handoff';
 
 export interface EventParams {
   category?: string;

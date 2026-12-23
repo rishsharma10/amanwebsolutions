@@ -32,7 +32,7 @@ export default function Hero() {
     activeTab === 'wickervibes' ? '/images/work/wickervibes.jpg' : '/images/work/nirakt.jpg';
 
   return (
-    <section className="relative pt-12 pb-20 md:pt-16 md:pb-24 overflow-hidden bg-brand-dark">
+    <section className="relative pt-4 pb-16 sm:pt-6 md:pt-8 md:pb-20 overflow-hidden bg-brand-dark">
       {/* Subtle Ambient Grid & Glows */}
       <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-ai-grid bg-repeat" />
       <div className="absolute -top-24 left-1/4 w-[520px] h-[520px] bg-brand-cyan/12 rounded-full blur-[150px] pointer-events-none" />
@@ -41,10 +41,10 @@ export default function Hero() {
       <div className="container mx-auto px-4 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
           {/* Left Copy Column */}
-          <div className="lg:col-span-6 space-y-6 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-cyan/10 border border-brand-cyan/30 text-brand-cyan text-xs sm:text-sm font-mono font-semibold">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>Mohali · Chandigarh · Serving businesses across India</span>
+          <div className="lg:col-span-6 space-y-4 sm:space-y-5 text-center lg:text-left">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-brand-cyan/10 border border-brand-cyan/30 text-brand-cyan text-xs sm:text-sm font-mono font-semibold">
+              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0" />
+              <span>Mohali · Chandigarh · Tricity</span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-[3.25rem] font-heading font-extrabold text-white tracking-tight leading-[1.1]">
@@ -52,13 +52,13 @@ export default function Hero() {
               <span className="bg-gradient-to-r from-brand-cyan via-cyan-300 to-brand-violet bg-clip-text text-transparent">
                 Real Customers
               </span>
-              <span className="block text-lg sm:text-2xl lg:text-[1.65rem] font-bold text-slate-300 mt-2.5">
-                Built in Mohali &amp; Chandigarh
+              <span className="block text-base sm:text-xl lg:text-2xl font-bold text-slate-300 mt-2.5">
+                Built in Mohali &amp; Chandigarh · Serving Businesses Across India
               </span>
             </h1>
 
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              We build fast, mobile-first websites and eCommerce stores for growing businesses — with WhatsApp enquiry, Google-ready pages and online payments built in.{' '}
+              We build fast, mobile-first websites and eCommerce stores for growing businesses  with WhatsApp enquiry, Google-ready pages and online payments built in.{' '}
               <span className="text-white font-bold">
                 Get a free, exact quote within 24 hours.
               </span>

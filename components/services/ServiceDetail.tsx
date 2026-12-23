@@ -45,20 +45,23 @@ export default function ServiceDetail({ service }: { service: ServiceItem }) {
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
             <Link
-              href="/contact"
+              href="/get-quote"
               onClick={() => trackEvent('book_consultation_click', { service_name: service.title, location: 'service_hero' })}
               className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-brand-cyan to-brand-violet hover:from-cyan-400 hover:to-violet-500 text-brand-dark rounded-xl font-heading font-bold text-sm uppercase tracking-wider shadow-[0_0_30px_rgba(34,211,238,0.3)] hover:shadow-[0_0_40px_rgba(34,211,238,0.5)] transition-all flex items-center justify-center gap-2 group"
             >
-              <span>{service.ctaText}</span>
+              <span>Get Free Quote</span>
               <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
             </Link>
 
-            <Link
-              href="/free-tools/ai-readiness-assessment"
-              className="w-full sm:w-auto px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 text-white rounded-xl font-heading font-bold text-sm uppercase tracking-wider hover:border-white/20 transition-all text-center"
+            <a
+              href="https://wa.me/918770283188?text=Hi%20Vidhyonix%2C%20I%20want%20a%20free%20quote%20for%20my%20business."
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackEvent('whatsapp_click', { service_name: service.title, location: 'service_hero' })}
+              className="w-full sm:w-auto px-8 py-4 bg-[#25D366]/15 hover:bg-[#25D366]/25 border border-[#25D366]/45 text-white rounded-xl font-heading font-bold text-sm uppercase tracking-wider transition-all text-center"
             >
-              Take Free Assessment
-            </Link>
+              Chat on WhatsApp
+            </a>
           </div>
         </div>
       </section>

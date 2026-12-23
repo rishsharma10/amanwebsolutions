@@ -85,7 +85,7 @@ export default function HeroServices() {
           })}
         </div>
 
-        <div className="text-center mt-10">
+        <div className="text-center mt-10 space-y-4">
           <Link
             href="/services"
             className="text-sm text-slate-400 hover:text-brand-cyan transition-colors inline-flex items-center gap-1"
@@ -93,6 +93,25 @@ export default function HeroServices() {
             <span>Looking for mobile apps, Shopify, or automation?</span>
             <span className="font-bold text-brand-cyan underline">See all services →</span>
           </Link>
+
+          <div className="flex flex-wrap items-center justify-center gap-3 pt-2 text-xs font-mono">
+            <span className="text-slate-500">Local pages:</span>
+            <Link href="/website-development-mohali" className="text-slate-300 hover:text-brand-cyan underline">
+              Website Development in Mohali
+            </Link>
+            <span className="text-slate-600">·</span>
+            <Link href="/website-development-chandigarh" className="text-slate-300 hover:text-brand-cyan underline">
+              Website Development in Chandigarh
+            </Link>
+            <span className="text-slate-600">·</span>
+            <Link href="/ecommerce-website-development-mohali" className="text-slate-300 hover:text-brand-cyan underline">
+              eCommerce Development in Mohali
+            </Link>
+            <span className="text-slate-600">·</span>
+            <Link href="/website-development-panchkula" className="text-slate-300 hover:text-brand-cyan underline">
+              Website Development in Panchkula
+            </Link>
+          </div>
         </div>
       </div>
     </section>

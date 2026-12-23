@@ -92,12 +92,34 @@ export default function BlogPostPage({ params }: Props) {
     }
   };
 
+  const faqSchema =
+    post.faqs && post.faqs.length > 0
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: post.faqs.map((f) => ({
+            '@type': 'Question',
+            name: f.q,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: f.a,
+            },
+          })),
+        }
+      : null;
+
   return (
     <main className="relative min-h-screen bg-brand-dark overflow-hidden text-white">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <Header />
 
       {/* Hero */}
@@ -220,18 +242,30 @@ export default function BlogPostPage({ params }: Props) {
               {/* In-article CTA */}
               <div className="p-8 rounded-3xl bg-gradient-to-r from-brand-cyan/10 via-brand-violet/10 to-transparent border border-white/10 text-center space-y-4">
                 <h3 className="text-xl font-heading font-bold text-white">
-                  Looking to implement this architecture in your business?
+                  Need a website or online store for your business?
                 </h3>
                 <p className="text-slate-400 text-xs md:text-sm max-w-lg mx-auto">
-                  Schedule a confidential 30-minute discovery consultation with our lead product architects.
+                  Get a free, exact written quote within 24 hours — or explore our Mohali &amp; Tricity packages.
                 </p>
-                <div>
+                <div className="flex flex-wrap items-center justify-center gap-3">
                   <Link
-                    href="/contact"
+                    href="/get-quote"
                     className="inline-flex items-center gap-2 px-6 py-3 bg-brand-cyan text-brand-dark rounded-xl font-heading font-bold text-xs uppercase tracking-wider hover:bg-white transition-all"
                   >
-                    <span>Book Discovery Call</span>
+                    <span>Get Free Quote</span>
                     <ArrowRight size={14} />
+                  </Link>
+                  <Link
+                    href="/website-development-mohali"
+                    className="inline-flex items-center gap-2 px-5 py-3 bg-white/5 border border-white/15 text-white rounded-xl font-heading font-semibold text-xs hover:bg-white/10 transition-all"
+                  >
+                    <span>Website Development Mohali</span>
+                  </Link>
+                  <Link
+                    href="/ecommerce-website-development-mohali"
+                    className="inline-flex items-center gap-2 px-5 py-3 bg-white/5 border border-white/15 text-white rounded-xl font-heading font-semibold text-xs hover:bg-white/10 transition-all"
+                  >
+                    <span>eCommerce Store Mohali</span>
                   </Link>
                 </div>
               </div>

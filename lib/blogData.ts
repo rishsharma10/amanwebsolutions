@@ -514,6 +514,181 @@ export const blogPosts: BlogPost[] = [
     relatedCaseStudies: [
       { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Storefront' }
     ]
+  },
+  {
+    id: '14',
+    slug: 'saas-mvp-cost-2026-us-founder-guide',
+    title: 'How Much Does It Cost to Build a SaaS MVP in 2026? (US Founder Guide)',
+    excerpt: 'Real SaaS MVP cost ranges for US founders in 2026: lean MVP ($5k-$15k), AI SaaS ($10k-$30k), and marketplace builds ($20k-$50k+), what drives price, timeline, and how to cut scope without cutting the product.',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    date: '2026-12-23',
+    updatedDate: '2026-12-23',
+    category: 'SaaS & Startups',
+    image: '/images/work/skillytalk.jpg',
+    readTime: '6 min read',
+    tableOfContents: [
+      { id: 'cost-ranges', title: '1. Cost Ranges by MVP Type' },
+      { id: 'cost-drivers', title: '2. What Actually Drives Cost' },
+      { id: 'cut-cost', title: '3. How to Cut Cost Without Killing the Product' },
+      { id: 'timeline-running', title: '4. Timeline & Running Costs' },
+      { id: 'faq', title: '5. FAQs' }
+    ],
+    content: [
+      'Most focused SaaS MVPs land between $5,000 and $50,000, and the spread is almost entirely scope, not hourly rates. A single-workflow tool with auth, billing, and a dashboard sits at the low end. AI features, multi-role permissions, and third-party integrations push it up.',
+      'Lean MVPs run $5,000-$15,000 (4-8 weeks), AI SaaS MVPs $10,000-$30,000 (6-12 weeks), and multi-sided marketplaces $20,000-$50,000+ (10-16 weeks).',
+      'To keep budget tight, sell one core workflow end-to-end, use managed auth and Stripe billing, limit v1 to one integration, and ship with fixed scope and weekly demos.',
+      'Book a call for a fixed MVP estimate at /book-a-call or explore our live demos at /demos.'
+    ],
+    relatedServices: [
+      { slug: 'saas-development', title: 'SaaS Development' },
+      { slug: 'mvp-development', title: 'MVP Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'skillytalk', title: 'SkillyTalk AI Platform' }
+    ]
+  },
+  {
+    id: '15',
+    slug: 'ai-agents-for-business-cost-use-cases-roi',
+    title: 'AI Agents for Business in 2026: Costs, Use Cases, and Real ROI',
+    excerpt: 'What AI agents actually cost in 2026, where they pay back fastest (support, sales, hiring, operations), and how US businesses pilot one in 2-4 weeks without rebuilding their stack.',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    date: '2026-12-23',
+    updatedDate: '2026-12-23',
+    category: 'AI & Automation',
+    image: '/images/work/skillytalk.jpg',
+    readTime: '6 min read',
+    tableOfContents: [
+      { id: 'chatbot-vs-agent', title: '1. Chatbot vs AI Agent' },
+      { id: 'payback-use-cases', title: '2. Where AI Agents Pay Back Fastest' },
+      { id: 'costs-2026', title: '3. What It Costs in 2026' },
+      { id: 'pilot-plan', title: '4. How to Pilot in 2-4 Weeks' },
+      { id: 'faq', title: '5. FAQs' }
+    ],
+    content: [
+      'Most US businesses do not need "AI transformation." They need one repetitive workflow handled reliably: answering support questions, qualifying inbound leads, screening job applicants, chasing invoices, or updating a CRM.',
+      'A pilot for one workflow typically costs $1,500-$5,000 to build, while production agents with CRM, helpdesk, or ATS integrations run $5,000-$15,000 plus usage-based API costs.',
+      'Pick one measurable metric before building—tickets deflected, speed-to-lead under 5 minutes, or recruiter hours saved—and pilot in 2-4 weeks with human fallback.',
+      'Book a call to scope one workflow at /book-a-call or try our live demos at /demos.'
+    ],
+    relatedServices: [
+      { slug: 'ai-agents', title: 'AI Agents' },
+      { slug: 'voice-ai', title: 'Voice AI' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'skillytalk', title: 'SkillyTalk AI Platform' }
+    ]
+  },
+  {
+    id: '16',
+    slug: 'voice-ai-interviews-staffing-firms',
+    title: 'Voice AI Interviews for Staffing Firms: Cut First-Round Screening Without Cutting Quality',
+    excerpt: 'How staffing firms use voice AI interviews to screen candidates 24/7, get scorecards and transcripts, reduce no-shows, and shortlist faster without adding recruiters.',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    date: '2026-12-23',
+    updatedDate: '2026-12-23',
+    category: 'AI & Automation',
+    image: '/images/work/skillytalk.jpg',
+    readTime: '5 min read',
+    tableOfContents: [
+      { id: 'how-it-works', title: '1. How Voice AI Screening Works' },
+      { id: 'roi-staffing', title: '2. Where Staffing Firms See ROI First' },
+      { id: 'guardrails', title: '3. Quality & Fairness Guardrails' },
+      { id: 'pilot-skillytalk', title: '4. What to Pilot First with SkillyTalk' },
+      { id: 'faq', title: '5. FAQs' }
+    ],
+    content: [
+      'Every staffing firm knows the bottleneck: hundreds of applicants, a handful of recruiters, and first-round screening calls that eat the week. Voice AI interviews let candidates complete a structured voice interview from a browser link at any hour.',
+      'Recruiters receive merit scorecards, transcripts, recordings, and anti-cheat proctoring signals in minutes—so they spend time only on shortlist-worthy candidates.',
+      'SkillyTalk is built for hiring teams and staffing firms with sub-second voice latency and browser-only access. Start a free pilot for one live role at https://skillytalk.com or try the live demo at /demos/skillytalk.'
+    ],
+    relatedServices: [
+      { slug: 'voice-ai', title: 'Voice AI' },
+      { slug: 'ai-agents', title: 'AI Agents' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'skillytalk-ai', title: 'SkillyTalk AI Platform' }
+    ]
+  },
+  {
+    id: '17',
+    slug: 'ai-automation-roi-calculator',
+    title: 'How to Calculate AI Automation ROI (Formula + Examples)',
+    excerpt: 'Calculate AI automation ROI in minutes: hours saved, cost per task, payback period. Free framework with examples for support, sales, hiring, and operations.',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    date: '2026-12-23',
+    updatedDate: '2026-12-23',
+    category: 'AI & Automation',
+    image: '/images/work/skillytalk.jpg',
+    readTime: '5 min read',
+    tableOfContents: [
+      { id: 'roi-formula', title: '1. The Simple ROI Formula' },
+      { id: 'workflow-roi', title: '2. ROI by Workflow' },
+      { id: 'inputs-needed', title: '3. Inputs You Need (5 Minutes)' },
+      { id: 'faq', title: '4. FAQs' }
+    ],
+    content: [
+      'Before buying AI tools, run the numbers. AI automation ROI comes down to three inputs: how many hours a task takes today, what those hours cost, and what percentage AI can reliably handle.',
+      'Monthly savings = (hours per month on task × loaded hourly cost × automation %) − AI running cost. Payback period = build cost ÷ monthly savings.',
+      'Use 30% automation for your conservative base case, then validate with a 2-4 week pilot on one workflow. Try our free calculators at /free-tools or book a call at /book-a-call.'
+    ],
+    relatedServices: [
+      { slug: 'ai-automation', title: 'AI Automation' },
+      { slug: 'ai-agents', title: 'AI Agents' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'skillytalk-ai', title: 'SkillyTalk AI Platform' }
+    ]
+  },
+  {
+    id: '18',
+    slug: 'ai-readiness-assessment-checklist',
+    title: 'AI Readiness Assessment Checklist: How to Score Your Business',
+    excerpt: 'Take this AI readiness check: data, processes, team, budget, and risk. Score your business in 10 minutes and see which AI pilot to run first.',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    date: '2026-12-23',
+    updatedDate: '2026-12-23',
+    category: 'AI & Automation',
+    image: '/images/work/skillytalk.jpg',
+    readTime: '5 min read',
+    tableOfContents: [
+      { id: 'five-areas', title: '1. The 5 Readiness Areas' },
+      { id: 'score-yourself', title: '2. Score Yourself (1-5 Each)' },
+      { id: 'first-pilot', title: '3. Which Pilot to Run First' },
+      { id: 'faq', title: '4. FAQs' }
+    ],
+    content: [
+      'Most AI projects fail before the model matters. They fail on data access, unclear ownership, or picking a workflow nobody measures. This readiness check scores five areas in 10 minutes.',
+      'Score data, process, systems, team, and budget/risk from 1-5 each. Scores of 20-25 are ready for a 2-4 week pilot; 13-19 need the lowest area fixed first.',
+      'Explore our free tools at /free-tools or book a free guided readiness assessment at /book-a-call.'
+    ],
+    relatedServices: [
+      { slug: 'ai-development', title: 'AI Development' },
+      { slug: 'ai-automation', title: 'AI Automation' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'skillytalk-ai', title: 'SkillyTalk AI Platform' }
+    ]
   }
 ];
 

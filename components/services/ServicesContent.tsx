@@ -100,6 +100,28 @@ export default function ServiceContent() {
             </motion.div>
           ))}
         </div>
+
+        {/* Explore Industries, Technologies & Local Pages */}
+        <div className="mt-16 pt-10 border-t border-white/10 flex flex-wrap items-center justify-center gap-4 text-sm">
+          <Link
+            href="/industries"
+            className="px-5 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white font-heading font-semibold transition-colors"
+          >
+            Explore Industries We Serve →
+          </Link>
+          <Link
+            href="/technologies"
+            className="px-5 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white font-heading font-semibold transition-colors"
+          >
+            Our Technology Stack →
+          </Link>
+          <Link
+            href="/get-quote"
+            className="px-5 py-2.5 rounded-xl bg-brand-cyan text-brand-dark font-heading font-extrabold transition-colors"
+          >
+            Get a Free Quote →
+          </Link>
+        </div>
       </div>
     </section>
   );

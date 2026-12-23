@@ -78,16 +78,16 @@ export default function DesktopMobileShowcase() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           {/* Desktop Frame (8 cols) */}
           <div className="lg:col-span-8">
-            <div className="flex items-center justify-between mb-3 px-1">
-              <span className="inline-flex items-center gap-2 text-xs font-mono text-slate-300">
-                <Monitor size={14} className="text-brand-cyan" />
-                <span>Desktop View · {active.domain}</span>
+            <div className="flex items-center justify-between gap-2 mb-3 px-1">
+              <span className="inline-flex items-center gap-2 text-xs font-mono text-slate-300 min-w-0 truncate">
+                <Monitor size={14} className="text-brand-cyan shrink-0" />
+                <span className="truncate">Desktop View · {active.domain}</span>
               </span>
               <a
                 href={active.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-xs font-mono text-brand-cyan hover:underline"
+                className="inline-flex items-center gap-1 text-xs font-mono text-brand-cyan hover:underline shrink-0 whitespace-nowrap"
               >
                 <span>Open site</span>
                 <ExternalLink size={12} />
@@ -107,15 +107,15 @@ export default function DesktopMobileShowcase() {
               }
               className="cursor-pointer rounded-2xl overflow-hidden border border-white/15 hover:border-brand-cyan/60 bg-slate-950 shadow-2xl group transition-all"
             >
-              <div className="flex items-center justify-between px-4 py-2.5 bg-slate-900 border-b border-white/10 text-xs font-mono">
-                <div className="flex items-center gap-1.5">
-                  <span className="w-2.5 h-2.5 rounded-full bg-rose-500/80" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
-                  <span className="ml-2 text-slate-300">{active.domain}</span>
+              <div className="flex items-center justify-between gap-2 px-3 sm:px-4 py-2 sm:py-2.5 bg-slate-900 border-b border-white/10 text-xs font-mono">
+                <div className="flex items-center gap-1.5 min-w-0">
+                  <span className="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-rose-500/80 shrink-0" />
+                  <span className="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-amber-500/80 shrink-0" />
+                  <span className="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-emerald-500/80 shrink-0" />
+                  <span className="ml-1.5 sm:ml-2 text-slate-300 truncate">{active.domain}</span>
                 </div>
-                <span className="inline-flex items-center gap-1.5 text-brand-cyan font-bold bg-brand-cyan/10 px-2.5 py-1 rounded-md border border-brand-cyan/20 group-hover:bg-brand-cyan group-hover:text-brand-dark transition-colors">
-                  <Eye size={12} />
+                <span className="inline-flex items-center gap-1 sm:gap-1.5 text-brand-cyan font-bold bg-brand-cyan/10 px-2 sm:px-2.5 py-1 rounded-md border border-brand-cyan/20 group-hover:bg-brand-cyan group-hover:text-brand-dark transition-colors whitespace-nowrap shrink-0 text-[10px] sm:text-xs">
+                  <Eye size={12} className="shrink-0" />
                   <span>Scroll Live Site</span>
                 </span>
               </div>
