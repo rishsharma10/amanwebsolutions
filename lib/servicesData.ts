@@ -880,19 +880,19 @@ export const servicesData: Record<string, ServiceItem> = {
     slug: 'website-development',
     pillar: 'Software & Product Engineering',
     title: 'Website Development Company in Mohali & Chandigarh',
-    seoTitle: 'Website Development Company in Mohali from ₹9,999 | Vidhyonix',
-    seoDescription: 'Professional business websites in Mohali and Chandigarh from ₹9,999: mobile-friendly, WhatsApp enquiries, Google Maps, basic SEO. See real work and get a free quote.',
+    seoTitle: 'Website Development Company in Mohali | Free Quote | Vidhyonix',
+    seoDescription: 'Professional business websites and online stores in Mohali and Chandigarh: mobile-friendly, WhatsApp enquiries, Google Maps, basic SEO. See real work and get a free quote.',
     h1: 'Website Development in Mohali & Chandigarh',
     heroSubtitle: 'Fast, mobile-first business websites and online stores built in Mohali with WhatsApp enquiry, Google-ready pages, and online payments. Delivered in 5–14 days.',
     problemStatement: 'Slow, template-heavy websites lose mobile visitors before they even call or message you. Growing businesses in Mohali, Chandigarh, and across India need fast, credible websites engineered to bring daily enquiries.',
     benefits: [
       { title: 'Built to Get Enquiries', desc: 'Every website includes WhatsApp chat buttons, click-to-call, Google Maps, and fast mobile loading.' },
-      { title: 'Clear Fixed Packages', desc: 'Business websites start at ₹9,999 (5–7 days) and online stores at ₹14,999 (7–14 days) with zero hidden fees.' },
+      { title: 'Clear Custom Quotes', desc: 'Business websites (5–7 days) and online stores (7–14 days) quoted transparently after understanding your exact needs.' },
       { title: '100% Ownership', desc: 'Your domain, website files, and customer data remain completely in your name.' }
     ],
     capabilities: [
-      'Business Website Design (Starter ₹9,999 / Growth ₹16,999)',
-      'eCommerce Online Store Development (from ₹14,999)',
+      'Business Website Design (Starter & Growth Packages)',
+      'eCommerce Online Store Development (UPI & Card Checkout)',
       'Google Business Profile & Local Tricity SEO Setup',
       'WhatsApp & UPI Payment Gateway Integration',
       'Custom Next.js & React Web Applications',
@@ -911,7 +911,7 @@ export const servicesData: Record<string, ServiceItem> = {
     ],
     industries: ['Retail', 'Healthcare', 'Restaurants', 'Real Estate', 'Education'],
     faqs: [
-      { q: 'How much does website development cost in Mohali & Chandigarh?', a: 'Business websites start at ₹9,999 (Starter, up to 5 pages) and ₹16,999 (Growth, up to 10 pages + Google Business Profile setup). Online stores start at ₹14,999.' },
+      { q: 'How much does website development cost in Mohali & Chandigarh?', a: 'Pricing depends on pages, product count, and features like booking or online payments. Share your requirement on /get-quote or WhatsApp for a free written quote within 24 hours.' },
       { q: 'How long does it take to launch?', a: 'Starter websites take 5–7 days, Growth websites 7–10 days, and eCommerce stores 7–14 days from content receipt.' },
       { q: 'Where can I get a free quote?', a: 'Visit /get-quote or WhatsApp us on +91 87702 83188 for a written quote within 24 hours.' }
     ],
@@ -953,7 +953,7 @@ export const servicesData: Record<string, ServiceItem> = {
     ],
     industries: ['Healthcare', 'Retail', 'Real Estate', 'Education'],
     faqs: [
-      { q: 'Is basic SEO included in your website packages?', a: 'Yes! Starter (₹9,999) includes basic on-page SEO, and Growth (₹16,999) includes service-wise SEO pages plus Google Business Profile setup.' },
+      { q: 'Is basic SEO included in your website packages?', a: 'Yes! Starter packages include basic on-page SEO, and Growth packages include service-wise SEO pages plus Google Business Profile setup.' },
       { q: 'How can I request a free website & SEO audit?', a: 'WhatsApp us on +91 87702 83188 or submit your details on /get-quote for a free audit within 24 hours.' }
     ],
     ctaText: 'Get Free SEO Audit & Quote',

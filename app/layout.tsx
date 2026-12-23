@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     default: 'Website & eCommerce Development Company in Mohali | Vidhyonix',
     template: '%s | Vidhyonix'
   },
-  description: 'Vidhyonix builds business websites from ₹9,999 and online stores from ₹14,999 for businesses in Mohali, Chandigarh & across India. WhatsApp-ready, mobile-first, delivered in 7–14 days.',
+  description: 'Vidhyonix builds fast, mobile-first business websites and online stores for businesses in Mohali, Chandigarh & across India. WhatsApp-ready, delivered in 7–14 days. Get a free quote.',
   keywords: [
     'Website Development Company in Mohali', 'Website Design Chandigarh', 'eCommerce Website Mohali',
     'AI Development Company', 'Software Engineering Partner', 'Next.js Development Company',

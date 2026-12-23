@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 const usFaqs = [
   {
     q: 'What does a project cost?',
-    a: 'Focused builds start from $1,500. Most MVPs land between $3,000–$10,000 depending on scope. You get a fixed quote after a free intro call.',
+    a: 'Every project is scoped to your exact features and timeline. Book a free 20-minute intro call and we will send a written scope and fixed quote within 2 business days.',
   },
   {
     q: 'Which time zones do you cover?',
@@ -118,7 +118,7 @@ export default function InternationalLandingPage() {
           </div>
 
           <p className="text-xs sm:text-sm text-slate-400 pt-1">
-            Overlap with US working hours · Clear weekly updates · Projects from $1,500
+            Overlap with US working hours · Clear weekly updates · Fixed-scope quote after intro call
           </p>
         </div>
       </section>

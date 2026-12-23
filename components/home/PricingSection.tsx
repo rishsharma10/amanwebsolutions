@@ -8,7 +8,7 @@ import { trackEvent } from '@/lib/analytics';
 const packages = [
   {
     name: 'Starter Website',
-    price: '₹9,999',
+    price: 'Custom Quote',
     badge: null,
     delivery: 'Delivery: 5–7 days from content received',
     features: [
@@ -18,13 +18,13 @@ const packages = [
       'Google Maps, contact form and social links',
       'Basic SEO setup',
     ],
-    cta: 'Start with Starter',
-    waText: 'Hi Vidhyonix, I want the Starter Website ₹9,999 package.',
+    cta: 'Get Free Quote',
+    waText: 'Hi Vidhyonix, I want a free quote for the Starter Website package.',
     highlight: false,
   },
   {
     name: 'Growth Website',
-    price: '₹16,999',
+    price: 'Custom Quote',
     badge: 'Most Popular',
     delivery: 'Delivery: 7–10 days',
     features: [
@@ -35,13 +35,13 @@ const packages = [
       'Speed optimisation + Google Analytics',
       '30 days free support after launch',
     ],
-    cta: 'Start with Growth',
-    waText: 'Hi Vidhyonix, I want the Growth Website ₹16,999 package.',
+    cta: 'Get Free Quote',
+    waText: 'Hi Vidhyonix, I want a free quote for the Growth Website package.',
     highlight: true,
   },
   {
     name: 'Starter Store',
-    price: '₹14,999',
+    price: 'Custom Quote',
     badge: null,
     delivery: 'Delivery: 7–10 days',
     features: [
@@ -51,13 +51,13 @@ const packages = [
       'WhatsApp order enquiry button',
       'Training to add products yourself',
     ],
-    cta: 'Start My Store',
-    waText: 'Hi Vidhyonix, I want the Starter Store ₹14,999 package.',
+    cta: 'Get Free Quote',
+    waText: 'Hi Vidhyonix, I want a free quote for the Starter Store package.',
     highlight: false,
   },
   {
     name: 'Growth Store',
-    price: '₹24,999',
+    price: 'Custom Quote',
     badge: 'Best for Sellers',
     delivery: 'Delivery: 10–14 days',
     features: [
@@ -68,8 +68,8 @@ const packages = [
       'Order, invoice and delivery-status setup',
       '30 days free support after launch',
     ],
-    cta: 'Grow My Store',
-    waText: 'Hi Vidhyonix, I want the Growth Store ₹24,999 package.',
+    cta: 'Get Free Quote',
+    waText: 'Hi Vidhyonix, I want a free quote for the Growth Store package.',
     highlight: true,
   },
 ];
@@ -80,13 +80,13 @@ export default function PricingSection() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-14 space-y-3">
           <span className="text-brand-cyan text-xs font-mono uppercase tracking-widest font-bold block">
-            Transparent Pricing
+            Custom Quote Packages
           </span>
           <h2 className="text-3xl md:text-5xl font-heading font-extrabold text-white tracking-tight">
-            Clear packages. No hidden surprises.
+            Clear packages. Exact quote after your query.
           </h2>
           <p className="text-sm sm:text-base text-slate-300">
-            Domain and hosting are extra at actuals and bought in your name. 50% advance to start, 50% on launch.
+            Tell us your requirements and get a clear written quote within 24 hours. Domain and hosting are bought in your name.
           </p>
         </div>
 
@@ -125,25 +125,20 @@ export default function PricingSection() {
                   </ul>
                 </div>
 
-                <a
-                  href={waUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href="/get-quote"
                   onClick={() => {
-                    trackEvent('whatsapp_click', { location: 'pricing', package: pkg.name });
-                    if (typeof window !== 'undefined' && typeof (window as any).fbq === 'function') {
-                      (window as any).fbq('track', 'Lead', { content_name: pkg.name });
-                    }
+                    trackEvent('cta_click', { location: 'pricing_get_quote', package: pkg.name });
                   }}
                   className={`w-full py-3.5 px-4 rounded-xl font-heading font-bold text-sm flex items-center justify-center gap-2 transition-all ${
                     pkg.highlight
                       ? 'bg-brand-cyan hover:bg-cyan-300 text-brand-dark'
-                      : 'bg-white/10 hover:bg-[#25D366] text-white'
+                      : 'bg-white/10 hover:bg-brand-cyan hover:text-brand-dark text-white'
                   }`}
                 >
                   <MessageCircle size={16} />
                   <span>{pkg.cta}</span>
-                </a>
+                </Link>
               </div>
             );
           })}

@@ -55,7 +55,7 @@ export default function MoneyPageTemplate({ config }: { config: MoneyPageConfig 
     url: `https://vidhyonix.com/${config.slug}`,
     telephone: '+91 87702 83188',
     email: 'hello@vidhyonix.com',
-    priceRange: '₹9,999 - ₹24,999',
+    priceRange: 'Quote on Request',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Sector 119, Balongi',

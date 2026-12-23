@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import MoneyPageTemplate, { MoneyPageConfig } from '@/components/locations/MoneyPageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Small Business Website Design in Mohali | ₹9,999 Complete Package | Vidhyonix',
+  title: 'Small Business Website Design in Mohali | Free Quote | Vidhyonix',
   description:
-    'Affordable small business website in Mohali for shops, clinics, salons, gyms & coaching institutes at ₹9,999. Mobile-friendly, WhatsApp-ready, live in 5–7 days.',
+    'Affordable small business website in Mohali for shops, clinics, salons, gyms & coaching institutes. Mobile-friendly, WhatsApp-ready, live in 5–7 days. Get a free quote.',
   alternates: {
     canonical: 'https://vidhyonix.com/small-business-website-mohali',
   },
@@ -16,12 +16,12 @@ const config: MoneyPageConfig = {
   eyebrow: 'For Local Shops, Clinics, Salons, Gyms & Coaching Institutes',
   h1: 'Small Business Website Design in Mohali',
   subhead:
-    'Stop losing customers who search Google and only find your competitors. Get a clean, mobile-friendly website for your Mohali business starting at ₹9,999 — live in 5–7 days with WhatsApp & Google Maps.',
+    'Stop losing customers who search Google and only find your competitors. Get a clean, mobile-friendly website for your Mohali business — live in 5–7 days with WhatsApp & Google Maps. Get a free quote today.',
   defaultInterest: 'Business Website',
   packages: [
     {
       name: 'Starter Website',
-      price: '₹9,999',
+      price: 'Free Quote',
       badge: 'Best for Local Businesses',
       delivery: 'Delivery: 5–7 days from content received',
       features: [
@@ -31,11 +31,11 @@ const config: MoneyPageConfig = {
         'Google Maps, contact form and social links',
         'Basic SEO setup',
       ],
-      waText: 'Hi Vidhyonix, I want the ₹9,999 Small Business Website package in Mohali.',
+      waText: 'Hi Vidhyonix, I want a free quote for the Small Business Starter Website in Mohali.',
     },
     {
       name: 'Growth Website',
-      price: '₹16,999',
+      price: 'Free Quote',
       delivery: 'Delivery: 7–10 days',
       features: [
         'Everything in Starter, up to 10 pages',
@@ -44,7 +44,7 @@ const config: MoneyPageConfig = {
         'Google Business Profile setup/optimisation',
         'Speed optimisation + Google Analytics + 30 days support',
       ],
-      waText: 'Hi Vidhyonix, I want the ₹16,999 Growth Website package for my business.',
+      waText: 'Hi Vidhyonix, I want a free quote for the Growth Website package for my business.',
     },
   ],
   whyBullets: [
@@ -58,7 +58,7 @@ const config: MoneyPageConfig = {
   faqs: [
     {
       q: 'I already have an Instagram page — why do I need a website?',
-      a: 'Instagram posts disappear in feeds and do not rank on Google Search. A ₹9,999 website gives your business credibility, shows up when Mohali customers search Google, and lets people see your services, prices, and location in one place.',
+      a: 'Instagram posts disappear in feeds and do not rank on Google Search. A fast business website gives your business credibility, shows up when Mohali customers search Google, and lets people see your services and location in one place. Request a free quote to get started.',
     },
     {
       q: 'What if I don’t have professional photos or written text?',

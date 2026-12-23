@@ -47,7 +47,7 @@ interface QualData {
 }
 
 const QUICK_REPLIES = [
-  'Website price',
+  'Get Free Quote',
   'Online store',
   'See demos',
   'Book a call',
@@ -132,14 +132,14 @@ function computeQuote(data: QualData): QuoteEstimate {
     lowerBiz.includes('app')
   ) {
     return {
-      packageName: 'Custom Software & AI Pilot',
-      price: 'From $1,500',
+      packageName: 'Custom Software & AI Solution',
+      price: 'Free Custom Quote',
       inclusions: [
         'Custom React/Next.js or AI agent workflow',
         'API integrations & human fallback',
         'Full code & IP ownership',
       ],
-      timelineNote: 'Typical pilot: 2–4 weeks (confirmed on call).',
+      timelineNote: 'Exact pricing & timeline shared after reviewing your query.',
       demoLabel: demoLabel || 'Try SkillyTalk Demo',
       demoHref: demoHref || '/demos/skillytalk',
     };
@@ -148,13 +148,13 @@ function computeQuote(data: QualData): QuoteEstimate {
   if (lowerNeed.includes('store') && lowerNeed.includes('website')) {
     return {
       packageName: 'Growth Store (Best for Sellers)',
-      price: '₹24,999',
+      price: 'Free Custom Quote',
       inclusions: [
         'Up to 100 products uploaded + categories & search',
         'UPI + card payments, coupons & WhatsApp reminders',
         'Google Business Profile + 30 days free support',
       ],
-      timelineNote: '50% advance, 50% on launch · Domain/hosting extra · Confirmed on call.',
+      timelineNote: 'Pricing discussed after your query · Exact quote in 24 hrs.',
       demoLabel: demoLabel || 'Try Store Demo',
       demoHref: demoHref || '/demos/ecommerce',
     };
@@ -163,13 +163,13 @@ function computeQuote(data: QualData): QuoteEstimate {
   if (lowerNeed.includes('store')) {
     return {
       packageName: 'Starter Store (eCommerce)',
-      price: '₹14,999',
+      price: 'Free Custom Quote',
       inclusions: [
         'Up to 30 products uploaded + cart & checkout',
         'UPI + card payments & WhatsApp order button',
         'Training to add & manage products yourself',
       ],
-      timelineNote: '50% advance, 50% on launch · Domain/hosting extra · Confirmed on call.',
+      timelineNote: 'Pricing discussed after your query · Exact quote in 24 hrs.',
       demoLabel: demoLabel || 'Try Store Demo',
       demoHref: demoHref || '/demos/ecommerce',
     };
@@ -178,13 +178,13 @@ function computeQuote(data: QualData): QuoteEstimate {
   if (lowerNeed.includes('growth') || lowerBiz.includes('clinic') || lowerBiz.includes('salon') || lowerBiz.includes('coaching')) {
     return {
       packageName: 'Growth Website (Most Popular)',
-      price: '₹16,999',
+      price: 'Free Custom Quote',
       inclusions: [
         'Up to 10 pages + service-wise SEO pages',
         'Booking/enquiry form with WhatsApp & email alerts',
         'Google Business Profile setup + 30 days free support',
       ],
-      timelineNote: '50% advance, 50% on launch · Domain/hosting extra · Confirmed on call.',
+      timelineNote: 'Pricing discussed after your query · Exact quote in 24 hrs.',
       demoLabel,
       demoHref,
     };
@@ -192,13 +192,13 @@ function computeQuote(data: QualData): QuoteEstimate {
 
   return {
     packageName: 'Starter Website',
-    price: '₹9,999',
+    price: 'Free Custom Quote',
     inclusions: [
       'Up to 5 pages (Home, About, Services, Gallery, Contact)',
       'Mobile-first design + WhatsApp & click-to-call',
       'Google Maps, enquiry form & basic SEO',
     ],
-    timelineNote: '50% advance, 50% on launch · Domain/hosting extra · Confirmed on call.',
+    timelineNote: 'Pricing discussed after your query · Exact quote in 24 hrs.',
     demoLabel,
     demoHref,
   };
@@ -484,7 +484,7 @@ export default function AIChatbot() {
     }
 
     const lower = text.toLowerCase();
-    if (lower === 'website price') {
+    if (lower === 'get free quote' || lower === 'website price') {
       setMessages((prev) => [...prev, { role: 'user', content: text }]);
       startQualification('Business Website');
       return;

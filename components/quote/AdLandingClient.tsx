@@ -13,7 +13,7 @@ const WHATSAPP_URL =
 const shortFaqs = [
   {
     q: 'How much does it cost?',
-    a: 'Business websites start at ₹9,999 (Starter) and ₹16,999 (Growth). Online stores start at ₹14,999 (Starter Store) and ₹24,999 (Growth Store). Domain & hosting are extra at actuals in your name.',
+    a: 'Every project is quoted based on pages, product count, and features. Share your requirement and we will send an exact written quote within 24 hours — no obligation. Domain & hosting are extra at actuals in your name.',
   },
   {
     q: 'How long will it take?',
@@ -46,7 +46,7 @@ export default function AdLandingClient() {
     ? [
         {
           name: 'Starter Store',
-          price: '₹14,999',
+          price: 'Free Quote',
           delivery: 'Delivery: 7–10 days',
           features: [
             'Online store with up to 30 products uploaded',
@@ -55,12 +55,12 @@ export default function AdLandingClient() {
             'WhatsApp order enquiry button',
             'Training to add products yourself',
           ],
-          cta: 'Start My Store',
-          waText: 'Hi Vidhyonix, I want the Starter Store ₹14,999 package.',
+          cta: 'Get Free Quote',
+          waText: 'Hi Vidhyonix, I want a free quote for the Starter Store package.',
         },
         {
           name: 'Growth Store',
-          price: '₹24,999',
+          price: 'Free Quote',
           badge: 'Best for Sellers',
           delivery: 'Delivery: 10–14 days',
           features: [
@@ -71,14 +71,14 @@ export default function AdLandingClient() {
             'Order, invoice and delivery-status setup',
             '30 days free support after launch',
           ],
-          cta: 'Grow My Store',
-          waText: 'Hi Vidhyonix, I want the Growth Store ₹24,999 package.',
+          cta: 'Get Free Quote',
+          waText: 'Hi Vidhyonix, I want a free quote for the Growth Store package.',
         },
       ]
     : [
         {
           name: 'Starter Website',
-          price: '₹9,999',
+          price: 'Free Quote',
           delivery: 'Delivery: 5–7 days from content received',
           features: [
             'Up to 5 pages (Home, About, Services, Gallery, Contact)',
@@ -87,12 +87,12 @@ export default function AdLandingClient() {
             'Google Maps, contact form and social links',
             'Basic SEO setup',
           ],
-          cta: 'Start with Starter',
-          waText: 'Hi Vidhyonix, I want the Starter Website ₹9,999 package.',
+          cta: 'Get Free Quote',
+          waText: 'Hi Vidhyonix, I want a free quote for the Starter Website package.',
         },
         {
           name: 'Growth Website',
-          price: '₹16,999',
+          price: 'Free Quote',
           badge: 'Most Popular',
           delivery: 'Delivery: 7–10 days',
           features: [
@@ -103,8 +103,8 @@ export default function AdLandingClient() {
             'Speed optimisation + Google Analytics',
             '30 days free support after launch',
           ],
-          cta: 'Start with Growth',
-          waText: 'Hi Vidhyonix, I want the Growth Website ₹16,999 package.',
+          cta: 'Get Free Quote',
+          waText: 'Hi Vidhyonix, I want a free quote for the Growth Website package.',
         },
       ];
 
@@ -161,8 +161,8 @@ export default function AdLandingClient() {
 
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
                 {isEcommerce
-                  ? 'Your own online store from ₹14,999 — products, cart, UPI/card payments and WhatsApp orders. Live in 7–10 days.'
-                  : 'Professional business website from ₹9,999 — mobile-friendly, WhatsApp-ready, live in 5–7 days. Serving Mohali, Chandigarh & Panchkula.'}
+                  ? 'Your own online store — products, cart, UPI/card payments and WhatsApp orders. Live in 7–10 days. Get a free quote today.'
+                  : 'Professional business website — mobile-friendly, WhatsApp-ready, live in 5–7 days. Serving Mohali, Chandigarh & Panchkula.'}
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3 pt-2 justify-center lg:justify-start">

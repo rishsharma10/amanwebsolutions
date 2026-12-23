@@ -6,7 +6,7 @@ import AdLandingClient from '@/components/quote/AdLandingClient';
 export const metadata: Metadata = {
   title: 'Get a Free Website or Online Store Quote | Vidhyonix',
   description:
-    'Professional business websites from ₹9,999 and online stores from ₹14,999. Mobile-first, WhatsApp-ready, delivered in 5–14 days across Mohali, Chandigarh & India.',
+    'Get a free, exact quote for your business website or online store. Mobile-first, WhatsApp-ready, delivered in 5–14 days across Mohali, Chandigarh & India.',
   alternates: {
     canonical: 'https://vidhyonix.com/get-quote',
   },

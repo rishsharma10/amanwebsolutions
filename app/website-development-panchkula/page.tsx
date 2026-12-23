@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import MoneyPageTemplate, { MoneyPageConfig } from '@/components/locations/MoneyPageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Website Development Company in Panchkula | From ₹9,999 | Vidhyonix',
+  title: 'Website Development Company in Panchkula | Free Quote | Vidhyonix',
   description:
-    'Mobile-first website development in Panchkula from ₹9,999 and online stores from ₹14,999. Serving Sector 5, 11, 20, Pinjore & Tricity businesses in 5–14 days.',
+    'Mobile-first website development and online stores in Panchkula. Serving Sector 5, 11, 20, Pinjore & Tricity businesses in 5–14 days. Get a free quote.',
   alternates: {
     canonical: 'https://vidhyonix.com/website-development-panchkula',
   },
@@ -16,12 +16,12 @@ const config: MoneyPageConfig = {
   eyebrow: 'Serving Panchkula · Sector 5, 11, 20, MDC & Tricity',
   h1: 'Website Development Company in Panchkula',
   subhead:
-    'Professional business websites from ₹9,999 and online stores from ₹14,999 for Panchkula businesses — built to generate WhatsApp enquiries, Google Maps calls, and online orders in 5–14 days.',
+    'Professional business websites and online stores for Panchkula businesses — built to generate WhatsApp enquiries, Google Maps calls, and online orders in 5–14 days. Request a free quote.',
   defaultInterest: 'Business Website',
   packages: [
     {
       name: 'Starter Website',
-      price: '₹9,999',
+      price: 'Free Quote',
       delivery: 'Delivery: 5–7 days from content received',
       features: [
         'Up to 5 pages (Home, About, Services, Gallery, Contact)',
@@ -30,11 +30,11 @@ const config: MoneyPageConfig = {
         'Google Maps, contact form and social links',
         'Basic SEO setup',
       ],
-      waText: 'Hi Vidhyonix, I want the Starter Website ₹9,999 package in Panchkula.',
+      waText: 'Hi Vidhyonix, I want a free quote for the Starter Website package in Panchkula.',
     },
     {
       name: 'Growth Website',
-      price: '₹16,999',
+      price: 'Free Quote',
       badge: 'Most Popular',
       delivery: 'Delivery: 7–10 days',
       features: [
@@ -44,7 +44,7 @@ const config: MoneyPageConfig = {
         'Google Business Profile setup/optimisation',
         'Speed optimisation + Google Analytics + 30 days support',
       ],
-      waText: 'Hi Vidhyonix, I want the Growth Website ₹16,999 package in Panchkula.',
+      waText: 'Hi Vidhyonix, I want a free quote for the Growth Website package in Panchkula.',
     },
   ],
   whyBullets: [
@@ -58,7 +58,7 @@ const config: MoneyPageConfig = {
   faqs: [
     {
       q: 'How much does a business website cost in Panchkula?',
-      a: 'Starter 5-page websites are ₹9,999 and Growth 10-page SEO-ready websites are ₹16,999. eCommerce stores start at ₹14,999.',
+      a: 'It depends on the number of pages and features like online payments or booking. Tell us what you need and we will send a free, exact written quote within 24 hours.',
     },
     {
       q: 'Do you cover Zirakpur, Pinjore, and Kalka as well?',

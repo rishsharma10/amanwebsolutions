@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: 'How much does a good website cost in Mohali?',
-    a: 'Professional small-business websites start around ₹9,999; online stores around ₹14,999. See our detailed price guide at /blog/website-cost-in-mohali.',
+    a: 'Every website is quoted based on pages, features, and product count. Tell us what you need and we will send a free, exact written quote within 24 hours.',
   },
   {
     q: 'Should I hire a freelancer or a company?',
@@ -321,7 +321,11 @@ export default function BestWebsiteCompanyMohaliBlogPage() {
                   <p className="text-sm text-slate-300 leading-relaxed">
                     {f.q === 'How much does a good website cost in Mohali?' ? (
                       <>
-                        Professional small-business websites start around ₹9,999; online stores around ₹14,999. See our detailed{' '}
+                        Every website is quoted based on your pages, features, and product count. Request your exact written estimate on{' '}
+                        <Link href="/get-quote" className="text-brand-cyan hover:underline">
+                          /get-quote
+                        </Link>{' '}
+                        or read our{' '}
                         <Link href="/blog/website-cost-in-mohali" className="text-brand-cyan underline">
                           price guide
                         </Link>

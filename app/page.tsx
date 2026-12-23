@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Website & eCommerce Development Company in Mohali | Vidhyonix',
     description:
-      'Vidhyonix builds business websites from ₹9,999 and online stores from ₹14,999 for businesses in Mohali, Chandigarh & across India.',
+      'Vidhyonix builds fast, mobile-first business websites and online stores for businesses in Mohali, Chandigarh & across India. Get a free quote in 24 hours.',
     url: 'https://vidhyonix.com',
     type: 'website',
     images: [

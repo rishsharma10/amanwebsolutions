@@ -29,7 +29,7 @@ const WHATSAPP_URL =
 const faqs = [
   {
     q: 'What is the cheapest way to get a website in Mohali?',
-    a: 'A basic 5-page business website with WhatsApp and Google Maps starts around ₹9,999 with a professional team. Cheaper options exist but usually skip support, training and ownership.',
+    a: 'A basic 5-page business website with WhatsApp and Google Maps is our most affordable package. Request a free exact quote on /get-quote based on your pages and features.',
   },
   {
     q: 'Do I need to pay monthly for a website?',
@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: 'Can I sell products on my website?',
-    a: 'Yes. An online store with UPI/card payments starts around ₹14,999 for up to 30 products, with zero commission on your sales.',
+    a: 'Yes. We build online stores with UPI/card payments and zero commission on your sales. Share your product count on /get-quote for a free exact quote.',
   },
   {
     q: 'Will my website appear on Google?',
@@ -153,19 +153,19 @@ export default function WebsiteCostInMohaliBlogPage() {
             </h2>
             <ul className="space-y-3 p-6 rounded-2xl bg-white/[0.03] border border-white/10">
               <li>
-                <strong className="text-white">Basic business website (5 pages):</strong> ₹9,999 – ₹15,000
+                <strong className="text-white">Basic business website (5 pages):</strong> Custom quote based on content &amp; design
               </li>
               <li>
-                <strong className="text-white">Growth business website (up to 10 pages, booking/enquiry forms, Google setup):</strong> ₹16,999 – ₹25,000
+                <strong className="text-white">Growth business website (up to 10 pages, booking/enquiry forms, Google setup):</strong> Custom quote based on service pages
               </li>
               <li>
-                <strong className="text-white">Online store (up to 30 products, payments):</strong> ₹14,999 – ₹20,000
+                <strong className="text-white">Online store (up to 30 products, payments):</strong> Custom quote based on product count
               </li>
               <li>
-                <strong className="text-white">Growth online store (up to 100 products, coupons, reminders):</strong> ₹24,999 – ₹40,000
+                <strong className="text-white">Growth online store (up to 100 products, coupons, reminders):</strong> Custom quote with growth automations
               </li>
               <li>
-                <strong className="text-white">Custom web application / SaaS:</strong> ₹75,000+ depending on scope
+                <strong className="text-white">Custom web application / SaaS:</strong> Scoped &amp; quoted after a free discovery call
               </li>
             </ul>
             <p>

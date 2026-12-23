@@ -17,16 +17,16 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Website Development Company in Chandigarh from ₹9,999 | Vidhyonix',
+  title: 'Website Development Company in Chandigarh | Free Quote | Vidhyonix',
   description:
-    'Vidhyonix builds websites and online stores for Chandigarh businesses from ₹9,999. Mobile-friendly, WhatsApp enquiries, Google Maps, real local work. Get a free quote today.',
+    'Vidhyonix builds websites and online stores for Chandigarh businesses. Mobile-friendly, WhatsApp enquiries, Google Maps, real local work. Get a free quote today.',
   alternates: {
     canonical: 'https://vidhyonix.com/locations/chandigarh',
   },
   openGraph: {
-    title: 'Website Development Company in Chandigarh from ₹9,999 | Vidhyonix',
+    title: 'Website Development Company in Chandigarh | Free Quote | Vidhyonix',
     description:
-      'Vidhyonix builds websites and online stores for Chandigarh businesses from ₹9,999. Mobile-friendly, WhatsApp enquiries, Google Maps, real local work. Get a free quote today.',
+      'Vidhyonix builds websites and online stores for Chandigarh businesses. Mobile-friendly, WhatsApp enquiries, Google Maps, real local work. Get a free quote today.',
     url: 'https://vidhyonix.com/locations/chandigarh',
     type: 'website',
     images: [
@@ -98,7 +98,7 @@ const realWork = [
 const pricingPackages = [
   {
     name: 'Starter Website',
-    price: '₹9,999',
+    price: 'Free Quote',
     timeline: '5–7 days',
     features: [
       'Up to 5 pages (Home, About, Services, Gallery, Contact)',
@@ -109,7 +109,7 @@ const pricingPackages = [
   },
   {
     name: 'Growth Website',
-    price: '₹16,999',
+    price: 'Free Quote',
     timeline: '7–10 days',
     popular: true,
     features: [
@@ -121,7 +121,7 @@ const pricingPackages = [
   },
   {
     name: 'Starter Store',
-    price: '₹14,999',
+    price: 'Free Quote',
     timeline: '7–10 days',
     features: [
       'Online store with up to 30 products uploaded',
@@ -132,7 +132,7 @@ const pricingPackages = [
   },
   {
     name: 'Growth Store',
-    price: '₹24,999',
+    price: 'Free Quote',
     timeline: '10–14 days',
     features: [
       'Everything in Starter Store, up to 100 products',
@@ -158,7 +158,7 @@ const areasServed = [
 const faqs = [
   {
     q: 'How much does a website cost in Chandigarh?',
-    a: 'Business websites start at ₹9,999 (Starter, up to 5 pages) and ₹16,999 (Growth, up to 10 pages). Online stores start at ₹14,999 (Starter Store, up to 30 products) and ₹24,999 (Growth Store, up to 100 products). Terms are 50% advance, 50% on launch, with domain and hosting extra at actuals in your name.',
+    a: 'It depends on the number of pages/products and features like online payments or booking. Tell us what you need and we will send a free, exact written quote within 24 hours — no obligation.',
   },
   {
     q: 'How long does it take to build a website?',
@@ -187,11 +187,11 @@ export default function ChandigarhLocationPage() {
         '@id': 'https://vidhyonix.com/locations/chandigarh/#localbusiness',
         name: 'Vidhyonix IT Solutions - Chandigarh',
         description:
-          'Vidhyonix builds websites and online stores for Chandigarh businesses from ₹9,999. Mobile-friendly, WhatsApp enquiries, Google Maps, real local work.',
+          'Vidhyonix builds websites and online stores for Chandigarh businesses. Mobile-friendly, WhatsApp enquiries, Google Maps, real local work.',
         url: 'https://vidhyonix.com/locations/chandigarh',
         telephone: '+91 8770283188',
         email: 'vidhyonixitsolutions@gmail.com',
-        priceRange: '₹9,999 - ₹24,999+',
+        priceRange: 'Quote on Request',
         address: {
           '@type': 'PostalAddress',
           streetAddress: 'Sector 119, Balongi',
@@ -249,7 +249,7 @@ export default function ChandigarhLocationPage() {
           </h1>
 
           <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-            Looking for a website development company in Chandigarh that understands local customers? Vidhyonix, based in Mohali, builds fast, mobile-friendly websites and online stores for Chandigarh boutiques, salons, clinics, gyms, coaching institutes, and retailers — starting at <strong className="text-white">₹9,999</strong>, with WhatsApp enquiries built in.
+            Looking for a website development company in Chandigarh that understands local customers? Vidhyonix, based in Mohali, builds fast, mobile-friendly websites and online stores for Chandigarh boutiques, salons, clinics, gyms, coaching institutes, and retailers — with WhatsApp enquiries built in. Get a free quote today.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-3 pt-2">
@@ -395,7 +395,7 @@ export default function ChandigarhLocationPage() {
                   href="/get-quote"
                   className="w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/15 text-white text-xs font-heading font-bold text-center transition-colors"
                 >
-                  Get Quote
+                  Get Free Quote
                 </Link>
               </div>
             ))}
