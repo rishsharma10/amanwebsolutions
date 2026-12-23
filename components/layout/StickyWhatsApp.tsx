@@ -17,17 +17,17 @@ export default function StickyWhatsApp() {
 
   return (
     <>
-      {/* Desktop: Bottom-Right Floating Pill */}
+      {/* Desktop: Bottom-Right Icon-Only Circle */}
       <a
         href={WHATSAPP_URL}
         target="_blank"
         rel="noopener noreferrer"
         onClick={handleClick}
         aria-label="Chat with Vidhyonix on WhatsApp"
-        className="hidden md:flex fixed bottom-6 right-6 z-50 items-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-heading font-bold text-sm px-4 py-3.5 rounded-full shadow-[0_8px_30px_rgba(37,211,102,0.45)] hover:scale-105 transition-all duration-200"
+        title="WhatsApp Us"
+        className="hidden md:flex fixed bottom-6 right-6 z-50 w-14 h-14 items-center justify-center bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-full shadow-[0_8px_30px_rgba(37,211,102,0.45)] hover:scale-105 transition-all duration-200"
       >
-        <MessageCircle size={22} className="fill-white/20" />
-        <span>WhatsApp Us</span>
+        <MessageCircle size={24} className="fill-white/20" />
       </a>
 
       {/* Mobile: Slim Side Edge Icon Dock (never blocks content or bottom navbar) */}
