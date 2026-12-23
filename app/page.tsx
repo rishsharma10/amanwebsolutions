@@ -8,13 +8,12 @@ import DesktopMobileShowcase from '@/components/home/DesktopMobileShowcase';
 import WorkProofStrip from '@/components/home/WorkProofStrip';
 import WhoWeHelp from '@/components/home/WhoWeHelp';
 import HeroServices from '@/components/home/HeroServices';
-import PricingSection from '@/components/home/PricingSection';
 import WhyProcessTestimonialsFAQ from '@/components/home/WhyProcessTestimonialsFAQ';
 
 export const metadata: Metadata = {
   title: 'Website & eCommerce Development Company in Mohali | Vidhyonix',
   description:
-    'Vidhyonix builds business websites from ₹9,999 and online stores from ₹14,999 for businesses in Mohali, Chandigarh & across India. WhatsApp-ready, mobile-first, delivered in 7–14 days. Get a free quote in 24 hours.',
+    'Vidhyonix builds fast, mobile-first business websites and online stores for businesses in Mohali, Chandigarh & across India. WhatsApp-ready, delivered in 5–14 days. Get a free quote in 24 hours.',
   alternates: {
     canonical: 'https://vidhyonix.com',
   },
@@ -45,7 +44,7 @@ export default function Home() {
         name: 'How much does a website cost in Mohali/Chandigarh?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Our business websites start at ₹9,999 and online stores at ₹14,999. Final price depends on pages/products and features — you get an exact written quote before paying anything beyond the 50% advance.',
+          text: 'It depends on the number of pages/products and features like online payments or booking. Tell us what you need and we will send a free, exact written quote within 24 hours — no obligation.',
         },
       },
       {
@@ -104,7 +103,6 @@ export default function Home() {
       <WorkProofStrip />
       <WhoWeHelp />
       <HeroServices />
-      <PricingSection />
       <WhyProcessTestimonialsFAQ />
       <Footer />
     </main>

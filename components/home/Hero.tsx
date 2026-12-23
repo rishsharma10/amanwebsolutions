@@ -47,17 +47,20 @@ export default function Hero() {
               <span>Mohali · Chandigarh · Serving businesses across India</span>
             </div>
 
-            <h1 className="text-4xl sm:text-5xl lg:text-[3.35rem] font-heading font-extrabold text-white tracking-tight leading-[1.08]">
-              Websites &amp; Online Stores in Mohali &amp; Chandigarh That Bring You{' '}
+            <h1 className="text-3xl sm:text-5xl lg:text-[3.25rem] font-heading font-extrabold text-white tracking-tight leading-[1.1]">
+              Websites &amp; Stores That Bring{' '}
               <span className="bg-gradient-to-r from-brand-cyan via-cyan-300 to-brand-violet bg-clip-text text-transparent">
-                Customers
+                Real Customers
+              </span>
+              <span className="block text-lg sm:text-2xl lg:text-[1.65rem] font-bold text-slate-300 mt-2.5">
+                Built in Mohali &amp; Chandigarh
               </span>
             </h1>
 
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
               We build fast, mobile-first websites and eCommerce stores for growing businesses — with WhatsApp enquiry, Google-ready pages and online payments built in.{' '}
               <span className="text-white font-bold">
-                Business websites from ₹9,999. Online stores from ₹14,999.
+                Get a free, exact quote within 24 hours.
               </span>
             </p>
 

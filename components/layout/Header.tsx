@@ -43,7 +43,7 @@ export default function Header({ bannerPresent = false }: { bannerPresent?: bool
   const navItems = [
     { label: 'Work', href: isHome ? '#work' : '/#work' },
     { label: 'Services', href: isHome ? '#services' : '/services' },
-    { label: 'Pricing', href: isHome ? '#pricing' : '/#pricing' },
+    { label: 'Get Quote', href: isHome ? '#quote-form' : '/get-quote' },
     { label: 'About', href: '/about' },
     { label: 'Contact', href: isHome ? '#quote-form' : '/contact' },
   ];

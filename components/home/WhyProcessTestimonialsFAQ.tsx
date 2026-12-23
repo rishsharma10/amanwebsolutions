@@ -57,7 +57,7 @@ const steps = [
 const faqs = [
   {
     q: 'How much does a website cost in Mohali/Chandigarh?',
-    a: 'Our business websites start at ₹9,999 and online stores at ₹14,999. Final price depends on pages/products and features — you get an exact written quote before paying anything beyond the 50% advance.',
+    a: 'It depends on the number of pages/products and features like online payments or booking. Tell us what you need and we will send a free, exact written quote within 24 hours — no obligation.',
   },
   {
     q: 'How long will my website take?',

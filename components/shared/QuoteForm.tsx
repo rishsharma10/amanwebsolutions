@@ -155,8 +155,8 @@ export default function QuoteForm({
             onChange={(e) => setInterest(e.target.value)}
             className="w-full px-4 py-3 rounded-xl bg-brand-dark/90 border border-white/15 text-white text-sm focus:outline-none focus:border-brand-cyan transition-colors"
           >
-            <option value="Business Website">Business Website (from ₹9,999)</option>
-            <option value="Online Store">Online Store (from ₹14,999)</option>
+            <option value="Business Website">Business Website</option>
+            <option value="Online Store">Online Store (eCommerce)</option>
             <option value="Custom Software or AI">Custom Software or AI</option>
             <option value="Not sure">Not sure — help me decide</option>
           </select>

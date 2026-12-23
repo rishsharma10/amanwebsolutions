@@ -78,8 +78,8 @@ export default function Footer() {
               <Link href="/services" className="hover:text-brand-cyan transition-colors">
                 Services
               </Link>
-              <Link href="/#pricing" className="hover:text-brand-cyan transition-colors">
-                Pricing
+              <Link href="/get-quote" className="hover:text-brand-cyan transition-colors">
+                Get Quote
               </Link>
               <Link href="/about" className="hover:text-brand-cyan transition-colors">
                 About

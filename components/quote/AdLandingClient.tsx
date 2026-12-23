@@ -132,8 +132,31 @@ export default function AdLandingClient() {
         <div className="container mx-auto px-4 max-w-5xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-5 text-center lg:text-left">
-              <h1 className="text-4xl sm:text-5xl font-heading font-extrabold text-white leading-tight">
-                {isEcommerce ? 'Start Selling Online' : 'Your Business Deserves a Website'}
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-cyan/10 border border-brand-cyan/30 text-brand-cyan text-xs font-mono font-semibold">
+                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                <span>
+                  {isEcommerce
+                    ? 'Your Own Online Store · Zero Commission'
+                    : 'Mohali · Chandigarh · Panchkula'}
+                </span>
+              </div>
+
+              <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-white leading-[1.1] tracking-tight">
+                {isEcommerce ? (
+                  <>
+                    Start Selling{' '}
+                    <span className="bg-gradient-to-r from-brand-cyan via-cyan-300 to-brand-violet bg-clip-text text-transparent">
+                      Online
+                    </span>
+                  </>
+                ) : (
+                  <>
+                    Your Business Deserves a{' '}
+                    <span className="bg-gradient-to-r from-brand-cyan via-cyan-300 to-brand-violet bg-clip-text text-transparent">
+                      Website
+                    </span>
+                  </>
+                )}
               </h1>
 
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
