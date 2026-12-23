@@ -24,6 +24,14 @@ export const metadata: Metadata = {
       'Vidhyonix builds business websites from ₹9,999 and online stores from ₹14,999 for businesses in Mohali, Chandigarh & across India.',
     url: 'https://vidhyonix.com',
     type: 'website',
+    images: [
+      {
+        url: '/og-vidhyonix.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Vidhyonix Logo',
+      },
+    ],
   },
 };
 

@@ -3,51 +3,91 @@
 import React from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Phone, MessageCircle, FileText } from 'lucide-react';
+import { Home, Briefcase, Layers, Tag, FileText } from 'lucide-react';
 import { trackEvent } from '@/lib/analytics';
-
-const WHATSAPP_URL =
-  'https://wa.me/918770283188?text=Hi%20Vidhyonix%2C%20I%20want%20a%20free%20quote%20for%20my%20business%20website%2Fstore.';
 
 export default function StickyMobileCTA() {
   const pathname = usePathname();
-  const quoteHref = pathname === '/' || pathname === '/get-quote' ? '#quote-form' : '/#quote-form';
+  const isHome = pathname === '/';
 
-  const handleWhatsApp = () => {
-    trackEvent('whatsapp_click', { location: 'sticky_mobile_cta' });
-    if (typeof window !== 'undefined' && typeof (window as any).fbq === 'function') {
-      (window as any).fbq('track', 'Lead', { content_name: 'Sticky Mobile Bar WhatsApp' });
-    }
-  };
+  // Hide bottom app nav on distraction-free /get-quote ad landing page
+  if (pathname === '/get-quote') {
+    return null;
+  }
+
+  const tabs = [
+    {
+      label: 'Home',
+      href: '/',
+      icon: Home,
+      active: pathname === '/',
+    },
+    {
+      label: 'Work',
+      href: isHome ? '#work' : '/portfolio',
+      icon: Briefcase,
+      active: pathname === '/portfolio',
+    },
+    {
+      label: 'Services',
+      href: '/services',
+      icon: Layers,
+      active: pathname?.startsWith('/services'),
+    },
+    {
+      label: 'Pricing',
+      href: isHome ? '#pricing' : '/#pricing',
+      icon: Tag,
+      active: false,
+    },
+    {
+      label: 'Quote',
+      href: isHome ? '#quote-form' : '/get-quote',
+      icon: FileText,
+      active: pathname === '/contact',
+      highlight: true,
+    },
+  ];
 
   return (
-    <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 p-2.5 bg-neutral-950/95 border-t border-white/15 backdrop-blur-xl flex items-center gap-2 shadow-2xl">
-      <a
-        href="tel:+918770283188"
-        onClick={() => trackEvent('phone_click', { location: 'sticky_mobile_cta' })}
-        className="flex-1 py-2.5 px-2 rounded-xl bg-white/10 border border-white/10 text-white font-bold text-xs flex items-center justify-center gap-1.5 hover:bg-white/20 transition-all"
-      >
-        <Phone className="w-3.5 h-3.5 text-brand-cyan" />
-        <span>Call Now</span>
-      </a>
-      <a
-        href={WHATSAPP_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        onClick={handleWhatsApp}
-        className="flex-1 py-2.5 px-2 rounded-xl bg-[#25D366] text-white font-bold text-xs flex items-center justify-center gap-1.5 hover:bg-[#20bd5a] transition-all"
-      >
-        <MessageCircle className="w-3.5 h-3.5" />
-        <span>WhatsApp</span>
-      </a>
-      <Link
-        href={quoteHref}
-        onClick={() => trackEvent('cta_click', { location: 'sticky_mobile_cta', label: 'Free Quote' })}
-        className="flex-1 py-2.5 px-2 rounded-xl bg-gradient-to-r from-brand-cyan to-brand-violet text-brand-dark font-bold text-xs flex items-center justify-center gap-1.5 hover:opacity-95 transition-all"
-      >
-        <FileText className="w-3.5 h-3.5" />
-        <span>Free Quote</span>
-      </Link>
-    </div>
+    <nav
+      aria-label="Mobile bottom navigation"
+      className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-brand-dark/95 border-t border-white/15 backdrop-blur-xl shadow-[0_-8px_30px_rgba(0,0,0,0.5)] pb-[env(safe-area-inset-bottom)]"
+    >
+      <div className="grid grid-cols-5 items-center h-16 px-1">
+        {tabs.map((tab) => {
+          const Icon = tab.icon;
+          return (
+            <Link
+              key={tab.label}
+              href={tab.href}
+              onClick={() =>
+                trackEvent('cta_click', { location: 'mobile_bottom_nav', label: tab.label })
+              }
+              className={`flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl transition-colors ${
+                tab.highlight
+                  ? 'text-brand-cyan font-bold'
+                  : tab.active
+                    ? 'text-white font-semibold'
+                    : 'text-slate-400 hover:text-slate-200'
+              }`}
+            >
+              <div
+                className={`p-1.5 rounded-xl transition-colors ${
+                  tab.highlight
+                    ? 'bg-brand-cyan/15 border border-brand-cyan/30 text-brand-cyan'
+                    : tab.active
+                      ? 'bg-white/10 text-white'
+                      : ''
+                }`}
+              >
+                <Icon size={18} />
+              </div>
+              <span className="text-[10px] leading-none tracking-tight">{tab.label}</span>
+            </Link>
+          );
+        })}
+      </div>
+    </nav>
   );
 }

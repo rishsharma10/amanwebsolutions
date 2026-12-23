@@ -7,7 +7,7 @@ import { usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import { cn } from '@/lib/utils';
 import logo from '@/app/assets/logo/logobgtransparent.png';
-import { Menu, X, ArrowRight } from 'lucide-react';
+import { Menu, X, ArrowRight, Phone, MessageCircle } from 'lucide-react';
 import { trackEvent } from '@/lib/analytics';
 
 export const APP_NAME = 'Vidhyonix';
@@ -103,14 +103,34 @@ export default function Header({ bannerPresent = false }: { bannerPresent?: bool
           </Link>
         </div>
 
-        {/* Mobile Menu Button */}
-        <button
-          onClick={() => setIsOpen(!isOpen)}
-          aria-label={isOpen ? 'Close menu' : 'Open navigation menu'}
-          className="lg:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 text-white"
-        >
-          {isOpen ? <X size={22} /> : <Menu size={22} />}
-        </button>
+        {/* Mobile Top CTA Icons + Menu Button */}
+        <div className="lg:hidden flex items-center gap-2">
+          <a
+            href="tel:+918770283188"
+            aria-label="Call Vidhyonix"
+            onClick={() => trackEvent('phone_click', { location: 'mobile_header' })}
+            className="p-2.5 rounded-xl bg-white/5 border border-white/10 text-brand-cyan hover:bg-white/10 transition-colors"
+          >
+            <Phone size={18} />
+          </a>
+          <a
+            href="https://wa.me/918770283188?text=Hi%20Vidhyonix%2C%20I%20want%20a%20free%20quote%20for%20my%20business%20website%2Fstore."
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Chat on WhatsApp"
+            onClick={() => trackEvent('whatsapp_click', { location: 'mobile_header' })}
+            className="p-2.5 rounded-xl bg-[#25D366]/20 border border-[#25D366]/40 text-[#25D366] hover:bg-[#25D366]/30 transition-colors"
+          >
+            <MessageCircle size={18} />
+          </a>
+          <button
+            onClick={() => setIsOpen(!isOpen)}
+            aria-label={isOpen ? 'Close menu' : 'Open navigation menu'}
+            className="p-2.5 rounded-xl bg-white/5 border border-white/10 text-white"
+          >
+            {isOpen ? <X size={20} /> : <Menu size={20} />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Drawer */}

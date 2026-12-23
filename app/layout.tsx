@@ -32,40 +32,40 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Vidhyonix | AI, Software & Product Engineering Partner',
+    default: 'Website & eCommerce Development Company in Mohali | Vidhyonix',
     template: '%s | Vidhyonix'
   },
-  description: 'We design and build intelligent software products, AI systems, SaaS platforms, automation workflows, ecommerce experiences, and custom digital solutions for ambitious businesses.',
+  description: 'Vidhyonix builds business websites from ₹9,999 and online stores from ₹14,999 for businesses in Mohali, Chandigarh & across India. WhatsApp-ready, mobile-first, delivered in 7–14 days.',
   keywords: [
-    'AI Development Company', 'AI Agent Development', 'Software Engineering Partner',
-    'Custom SaaS Development', 'Next.js Development Company', 'Headless Ecommerce Technology',
-    'Workflow Automation', 'Cloud Architecture', 'Mobile App Development', 'Product Engineering'
+    'Website Development Company in Mohali', 'Website Design Chandigarh', 'eCommerce Website Mohali',
+    'AI Development Company', 'Software Engineering Partner', 'Next.js Development Company',
+    'Custom SaaS Development', 'Headless Ecommerce Technology'
   ],
   authors: [{ name: 'Vidhyonix Engineering Team' }],
   creator: 'Vidhyonix IT Solutions',
   publisher: 'Vidhyonix IT Solutions',
   metadataBase: new URL('https://vidhyonix.com'),
   openGraph: {
-    title: 'Vidhyonix | AI, Software & Product Engineering Partner',
-    description: 'We design and build intelligent software products, AI systems, SaaS platforms, automation workflows, ecommerce experiences, and custom digital solutions.',
+    title: 'Website & eCommerce Development Company in Mohali | Vidhyonix',
+    description: 'Vidhyonix builds fast, mobile-first business websites and online stores for growing businesses in Mohali, Chandigarh & across India.',
     url: 'https://vidhyonix.com',
     siteName: 'Vidhyonix IT Solutions',
     images: [
       {
-        url: '/og-image.jpg',
+        url: '/og-vidhyonix.jpg',
         width: 1200,
         height: 630,
-        alt: 'Vidhyonix - AI, Software & Product Engineering'
+        alt: 'Vidhyonix Logo — Website & eCommerce Development'
       }
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Vidhyonix | AI, Software & Product Engineering Partner',
-    description: 'Intelligent software products, AI systems, SaaS platforms, and modern ecommerce experiences.',
-    images: ['/og-image.jpg'],
+    title: 'Website & eCommerce Development Company in Mohali | Vidhyonix',
+    description: 'Fast, mobile-first websites and online stores for growing businesses.',
+    images: ['/og-vidhyonix.jpg'],
   },
   alternates: {
     canonical: 'https://vidhyonix.com',

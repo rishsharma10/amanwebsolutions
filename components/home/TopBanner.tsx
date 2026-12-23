@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import { ArrowRight } from 'lucide-react';
 import { trackEvent } from '@/lib/analytics';
 
 const WHATSAPP_URL =
@@ -10,18 +9,17 @@ const WHATSAPP_URL =
 export default function TopBanner() {
   return (
     <div className="w-full bg-gradient-to-r from-brand-cyan/15 via-brand-violet/15 to-brand-cyan/15 border-b border-white/10 backdrop-blur-md relative z-50">
-      <div className="container mx-auto px-4 py-2 text-center">
+      <div className="container mx-auto px-3 py-2 text-center">
         <a
           href={WHATSAPP_URL}
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => trackEvent('whatsapp_click', { location: 'top_bar' })}
-          className="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-medium text-slate-200 hover:text-brand-cyan transition-colors"
+          className="inline-flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5 text-[11px] sm:text-sm font-medium text-slate-200 hover:text-brand-cyan transition-colors leading-snug"
         >
-          <span>Free website audit + exact quote within 24 hours</span>
-          <span className="inline-flex items-center gap-1 font-bold text-brand-cyan">
-            <span>→ WhatsApp us</span>
-            <ArrowRight size={13} />
+          <span>Free website audit + exact quote in 24 hrs</span>
+          <span className="font-bold text-brand-cyan whitespace-nowrap">
+            → WhatsApp us
           </span>
         </a>
       </div>

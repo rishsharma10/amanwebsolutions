@@ -16,16 +16,31 @@ export default function StickyWhatsApp() {
   };
 
   return (
-    <a
-      href={WHATSAPP_URL}
-      target="_blank"
-      rel="noopener noreferrer"
-      onClick={handleClick}
-      aria-label="Chat with Vidhyonix on WhatsApp"
-      className="fixed bottom-20 md:bottom-6 right-4 md:right-6 z-50 flex items-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-heading font-bold text-sm px-4 py-3.5 rounded-full shadow-[0_8px_30px_rgba(37,211,102,0.45)] hover:scale-105 transition-all duration-200"
-    >
-      <MessageCircle size={22} className="fill-white/20" />
-      <span className="hidden sm:inline">WhatsApp Us</span>
-    </a>
+    <>
+      {/* Desktop: Bottom-Right Floating Pill */}
+      <a
+        href={WHATSAPP_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={handleClick}
+        aria-label="Chat with Vidhyonix on WhatsApp"
+        className="hidden md:flex fixed bottom-6 right-6 z-50 items-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-heading font-bold text-sm px-4 py-3.5 rounded-full shadow-[0_8px_30px_rgba(37,211,102,0.45)] hover:scale-105 transition-all duration-200"
+      >
+        <MessageCircle size={22} className="fill-white/20" />
+        <span>WhatsApp Us</span>
+      </a>
+
+      {/* Mobile: Slim Side Edge Icon Dock (never blocks content or bottom navbar) */}
+      <a
+        href={WHATSAPP_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={handleClick}
+        aria-label="Chat with Vidhyonix on WhatsApp"
+        className="md:hidden fixed right-0 top-[42%] -translate-y-1/2 z-40 flex items-center justify-center bg-[#25D366]/95 text-white p-2.5 rounded-l-xl shadow-[0_4px_20px_rgba(37,211,102,0.4)] border-y border-l border-white/20"
+      >
+        <MessageCircle size={20} />
+      </a>
+    </>
   );
 }

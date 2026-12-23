@@ -16,6 +16,7 @@ export default function QuoteForm({
   compact = false,
 }: QuoteFormProps) {
   const [name, setName] = useState('');
+  const [email, setEmail] = useState('');
   const [whatsapp, setWhatsapp] = useState('');
   const [interest, setInterest] = useState(defaultInterest);
   const [city, setCity] = useState('');
@@ -35,7 +36,7 @@ export default function QuoteForm({
       const res = await fetch('/api/quote', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, whatsapp, interest, city, notes, source }),
+        body: JSON.stringify({ name, email, whatsapp, interest, city, notes, source }),
       });
 
       const data = await res.json();
@@ -53,11 +54,6 @@ export default function QuoteForm({
           city,
         });
       }
-
-      // Build WhatsApp prefilled message and open in new tab
-      const msg = `Hi Vidhyonix, my name is ${name} from ${city}. I want a free quote for: ${interest}.${notes ? ` Details: ${notes}` : ''}`;
-      const waUrl = `https://wa.me/918770283188?text=${encodeURIComponent(msg)}`;
-      window.open(waUrl, '_blank', 'noopener,noreferrer');
     } catch (err: any) {
       setError(err.message || 'Something went wrong. Please message us on WhatsApp.');
       trackEvent('form_error', { location: source });
@@ -73,10 +69,10 @@ export default function QuoteForm({
           <CheckCircle2 size={30} />
         </div>
         <h3 className="text-2xl font-heading font-bold text-white">
-          Thanks! We&apos;ll reply on WhatsApp within a few working hours.
+          Thanks! Your quote request has been sent.
         </h3>
         <p className="text-sm text-slate-300 max-w-md mx-auto">
-          Your request has been saved. If WhatsApp didn&apos;t open automatically, tap the button below to start your chat right now.
+          We&apos;ve received your details on email and will reply within a few working hours.
         </p>
         <div className="pt-2">
           <a
@@ -85,10 +81,11 @@ export default function QuoteForm({
             )}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-heading font-bold text-sm transition-all"
+            onClick={() => trackEvent('whatsapp_click', { location: `${source}_post_submit` })}
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#25D366]/15 hover:bg-[#25D366]/25 border border-[#25D366]/40 text-white font-heading font-bold text-xs transition-all"
           >
-            <MessageCircle size={18} />
-            <span>Open WhatsApp Chat Now</span>
+            <MessageCircle size={16} className="text-[#25D366]" />
+            <span>Prefer WhatsApp? Chat with us separately</span>
           </a>
         </div>
       </div>
@@ -117,8 +114,23 @@ export default function QuoteForm({
         </div>
 
         <div className="space-y-1.5">
+          <label htmlFor="quote-email" className="text-xs font-semibold text-slate-300 block">
+            Email address *
+          </label>
+          <input
+            id="quote-email"
+            type="email"
+            required
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            placeholder="e.g. you@business.com"
+            className="w-full px-4 py-3 rounded-xl bg-brand-dark/90 border border-white/15 text-white placeholder:text-slate-500 text-sm focus:outline-none focus:border-brand-cyan transition-colors"
+          />
+        </div>
+
+        <div className="space-y-1.5">
           <label htmlFor="quote-whatsapp" className="text-xs font-semibold text-slate-300 block">
-            WhatsApp number *
+            WhatsApp / Phone *
           </label>
           <input
             id="quote-whatsapp"

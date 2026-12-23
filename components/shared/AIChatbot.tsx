@@ -147,7 +147,7 @@ export default function AIChatbot() {
   };
 
   return (
-    <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-[60] flex flex-col items-end font-sans">
+    <div className="fixed bottom-20 right-3 md:bottom-24 md:right-6 z-[60] flex flex-col items-end font-sans">
       <AnimatePresence>
         {isOpen && (
           <motion.div
@@ -261,9 +261,9 @@ export default function AIChatbot() {
           setIsOpen(!isOpen);
         }}
         aria-label={isOpen ? "Close AI chat assistant" : "Open AI chat assistant"}
-        className="w-14 h-14 bg-gradient-to-r from-brand-cyan via-brand-violet to-brand-fuchsia rounded-full flex items-center justify-center text-white shadow-[0_0_20px_rgba(124,58,237,0.4)] hover:shadow-[0_0_30px_rgba(34,211,238,0.6)] hover:scale-105 transition-all duration-300 z-50 relative group"
+        className="w-10 h-10 md:w-12 md:h-12 bg-gradient-to-r from-brand-cyan via-brand-violet to-brand-fuchsia rounded-full flex items-center justify-center text-white shadow-[0_0_15px_rgba(124,58,237,0.4)] hover:shadow-[0_0_25px_rgba(34,211,238,0.6)] hover:scale-105 transition-all duration-300 z-50 relative group"
       >
-        {isOpen ? <X size={24} /> : <MessageSquare size={24} />}
+        {isOpen ? <X className="w-4 h-4 md:w-5 md:h-5" /> : <MessageSquare className="w-4 h-4 md:w-5 md:h-5" />}
         {leadCaptured && (
           <span className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-green-500 text-white font-bold text-[10px] flex items-center justify-center border-2 border-[#0a0a0f]">
             <Check size={10} />
