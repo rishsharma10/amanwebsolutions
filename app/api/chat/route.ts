@@ -1,9 +1,20 @@
 import { NextResponse } from 'next/server';
+import { isAllowedOrigin, isRateLimited } from '@/lib/apiSecurity';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(req: Request) {
   try {
+    if (!isAllowedOrigin(req)) {
+      return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+    }
+    if (isRateLimited(req, 20, 10 * 60 * 1000)) {
+      return NextResponse.json(
+        { error: 'Too many requests. Please try again shortly.' },
+        { status: 429 }
+      );
+    }
+
     const { messages } = await req.json();
 
     const systemPrompt = `You are "Vidyut", the official AI consultation assistant for Vidhyonix, a premium software engineering and AI automation agency. 

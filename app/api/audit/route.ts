@@ -1,6 +1,14 @@
 import { NextResponse } from 'next/server';
+import { isAllowedOrigin, isRateLimited } from '@/lib/apiSecurity';
 
 export async function GET(request: Request) {
+  if (!isAllowedOrigin(request)) {
+    return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+  }
+  if (isRateLimited(request, 10, 10 * 60 * 1000)) {
+    return NextResponse.json({ error: 'Too many requests' }, { status: 429 });
+  }
+
   const { searchParams } = new URL(request.url);
   const targetUrl = searchParams.get('url');
 

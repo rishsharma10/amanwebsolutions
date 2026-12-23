@@ -1,16 +1,59 @@
 import { NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
+import {
+  isAllowedOrigin,
+  isRateLimited,
+  isValidEmail,
+  isValidPhone,
+} from '@/lib/apiSecurity';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(req: Request) {
   try {
-    const body = await req.json();
-    const { name, email, whatsapp, interest, city, notes, source } = body;
+    if (!isAllowedOrigin(req)) {
+      return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+    }
 
-    if (!name || !email || !whatsapp || !city) {
+    if (isRateLimited(req, 5, 10 * 60 * 1000)) {
       return NextResponse.json(
-        { error: 'Please enter your name, email, WhatsApp/phone number, and city.' },
+        { error: 'Too many requests. Please try WhatsApp.' },
+        { status: 429 }
+      );
+    }
+
+    const body = await req.json();
+    const { name, email, whatsapp, interest, city, notes, source, company_website } = body;
+
+    // Honeypot check: bots fill hidden fields, humans don't
+    if (company_website && String(company_website).trim().length > 0) {
+      return NextResponse.json({ success: true, message: "Thanks! Your quote request has been sent." });
+    }
+
+    if (!name || String(name).trim().length < 2) {
+      return NextResponse.json(
+        { error: 'Please enter your full name.' },
+        { status: 400 }
+      );
+    }
+
+    if (!email || !isValidEmail(String(email))) {
+      return NextResponse.json(
+        { error: 'Please enter a valid email address.' },
+        { status: 400 }
+      );
+    }
+
+    if (!whatsapp || !isValidPhone(String(whatsapp))) {
+      return NextResponse.json(
+        { error: 'Please enter a valid WhatsApp / phone number.' },
+        { status: 400 }
+      );
+    }
+
+    if (!city || String(city).trim().length < 2) {
+      return NextResponse.json(
+        { error: 'Please enter your city.' },
         { status: 400 }
       );
     }
@@ -44,7 +87,7 @@ export async function POST(req: Request) {
             <h2 style="color: #0f172a; border-bottom: 2px solid #22d3ee; padding-bottom: 8px;">New Free Quote Request</h2>
             <p><strong>Name:</strong> ${name}</p>
             <p><strong>Email:</strong> <a href="mailto:${email}">${email}</a></p>
-            <p><strong>WhatsApp / Phone:</strong> <a href="https://wa.me/${whatsapp.replace(/[^0-9]/g, '')}">${whatsapp}</a></p>
+            <p><strong>WhatsApp / Phone:</strong> <a href="https://wa.me/${String(whatsapp).replace(/[^0-9]/g, '')}">${whatsapp}</a></p>
             <p><strong>Looking For:</strong> ${interest || 'Not specified'}</p>
             <p><strong>City:</strong> ${city}</p>
             <p><strong>Notes:</strong> ${notes || '—'}</p>

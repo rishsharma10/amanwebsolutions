@@ -1,10 +1,21 @@
 import { NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
+import { isAllowedOrigin, isRateLimited } from '@/lib/apiSecurity';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(req: Request) {
   try {
+    if (!isAllowedOrigin(req)) {
+      return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+    }
+    if (isRateLimited(req, 5, 10 * 60 * 1000)) {
+      return NextResponse.json(
+        { error: 'Too many requests. Please try WhatsApp.' },
+        { status: 429 }
+      );
+    }
+
     const body = await req.json();
     const {
       name,

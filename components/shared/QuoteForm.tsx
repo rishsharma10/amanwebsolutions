@@ -21,6 +21,7 @@ export default function QuoteForm({
   const [interest, setInterest] = useState(defaultInterest);
   const [city, setCity] = useState('');
   const [notes, setNotes] = useState('');
+  const [companyWebsite, setCompanyWebsite] = useState(''); // Honeypot
   const [loading, setLoading] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState('');
@@ -36,7 +37,16 @@ export default function QuoteForm({
       const res = await fetch('/api/quote', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, email, whatsapp, interest, city, notes, source }),
+        body: JSON.stringify({
+          name,
+          email,
+          whatsapp,
+          interest,
+          city,
+          notes,
+          source,
+          company_website: companyWebsite,
+        }),
       });
 
       const data = await res.json();
@@ -97,6 +107,17 @@ export default function QuoteForm({
       onSubmit={handleSubmit}
       className="p-6 sm:p-8 rounded-3xl bg-white/[0.04] border border-white/15 backdrop-blur-xl space-y-4 shadow-2xl"
     >
+      {/* Honeypot field (hidden from human users) */}
+      <input
+        type="text"
+        name="company_website"
+        value={companyWebsite}
+        onChange={(e) => setCompanyWebsite(e.target.value)}
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        className="hidden"
+      />
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div className="space-y-1.5">
           <label htmlFor="quote-name" className="text-xs font-semibold text-slate-300 block">
