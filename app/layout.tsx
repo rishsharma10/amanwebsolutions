@@ -88,9 +88,16 @@ export const metadata: Metadata = {
     }
   },
   icons: {
-    icon: '/favicon.png',
-    apple: '/favicon.png'
-  }
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/favicon.png', type: 'image/png' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+    ],
+    shortcut: '/favicon.ico',
+    apple: '/apple-touch-icon.png',
+  },
+  manifest: '/site.webmanifest',
 };
 
 export default function RootLayout({
@@ -101,6 +108,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`dark ${inter.variable} ${spaceGrotesk.variable} ${poppins.variable}`} style={{ colorScheme: 'dark' }}>
       <head>
+        <meta name="theme-color" content="#0b1226" />
         <GlobalSchema />
       </head>
       <body className="bg-brand-dark text-white font-sans antialiased selection:bg-brand-fuchsia/30">
