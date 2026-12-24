@@ -41,6 +41,7 @@ const companyLinks = [
   { label: 'Technologies', href: '/technologies' },
   { label: 'Blog', href: '/blog' },
   { label: 'Partner With Us', href: '/partner-with-us' },
+  { label: 'Company Brochure (PDF)', href: '/brochure' },
   { label: 'Contact', href: '/contact' },
   { label: 'Get a Free Quote', href: '/get-quote' },
 ];

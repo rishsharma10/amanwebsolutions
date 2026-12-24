@@ -106,6 +106,12 @@ export default function Hero() {
                 <CheckCircle2 size={14} className="text-emerald-400" />
                 You own your domain, website and data
               </span>
+              <Link
+                href="/brochure"
+                className="text-brand-cyan hover:underline font-semibold"
+              >
+                Company Brochure (PDF) →
+              </Link>
             </div>
           </div>
 

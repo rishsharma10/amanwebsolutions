@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/demos/healthcare',
     '/demos/skillytalk',
     '/about',
+    '/brochure',
     '/services',
     '/industries',
     '/case-studies',
