@@ -813,6 +813,93 @@ export const blogPosts: BlogPost[] = [
     relatedCaseStudies: [
       { slug: 'skillytalk-ai', title: 'SkillyTalk AI Platform' }
     ]
+  },
+  {
+    id: '23',
+    slug: 'maharashtra-clinical-establishments-bill-2026-website-requirements',
+    title: 'Maharashtra Clinical Establishments Bill 2026: What Clinics Must Display on Their Website',
+    excerpt: 'What clinics, polyclinics, and hospitals in Maharashtra must display online: published ₹ rate list, Patient Rights Charter, MMC doctor profiles, registration & grievance officer.',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    date: '2026-12-25',
+    updatedDate: '2026-12-25',
+    category: 'Software Engineering',
+    image: '/images/work/healthcare.jpg',
+    readTime: '5 min read',
+    tableOfContents: [
+      { id: 'core-pages', title: '1. Core Compliance Pages for Clinics' }
+    ],
+    content: [
+      'Clinics, polyclinics, dental/skin centres, and diagnostic labs across Pune, Mumbai, and Nashik need transparent ₹ rate lists (/rates), Patient Rights Charters (/patients-rights), registration details (/registration), and MMC doctor profiles.',
+      'Check your clinic with our Free Compliance Checker at https://healthcare.vidhyonix.com/compliance-checker or explore /clinic-website-maharashtra.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Clinic Website Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'skillytalk-ai', title: 'SkillyTalk AI Platform' }
+    ]
+  },
+  {
+    id: '24',
+    slug: 'clinic-website-cost-in-maharashtra',
+    title: 'Clinic Website Cost in Maharashtra (With Rate Card & WhatsApp Booking)',
+    excerpt: 'What determines clinic and hospital website cost in Maharashtra when you include a ₹ rate card editor, Marathi/Hindi/English toggle, MMC doctor profiles, and WhatsApp booking.',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    date: '2026-12-25',
+    updatedDate: '2026-12-25',
+    category: 'Software Engineering',
+    image: '/images/work/healthcare.jpg',
+    readTime: '4 min read',
+    tableOfContents: [
+      { id: 'scope-drivers', title: '1. What Drives Clinic Website Scope' }
+    ],
+    content: [
+      'Scope depends on doctor/branch count, interactive ₹ rate card admin editor (/admin), EN/HI/MR toggle, and WhatsApp OPD booking.',
+      'Run the Free Compliance Checker at https://healthcare.vidhyonix.com/compliance-checker or request a free written quote at /clinic-website-maharashtra.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Clinic Website Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'skillytalk-ai', title: 'SkillyTalk AI Platform' }
+    ]
+  },
+  {
+    id: '25',
+    slug: 'display-patient-rights-tariff-marathi-hindi-english-online',
+    title: 'How to Display Patient Rights & Tariff in Marathi, Hindi & English Online',
+    excerpt: 'Learn how Maharashtra clinics and hospitals publish searchable ₹ tariff lists, Patient Rights Charters, and registration details with an instant English, Hindi & Marathi toggle.',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    date: '2026-12-25',
+    updatedDate: '2026-12-25',
+    category: 'Software Engineering',
+    image: '/images/work/healthcare.jpg',
+    readTime: '4 min read',
+    tableOfContents: [
+      { id: 'multilingual-ux', title: '1. Multilingual Clinic Tariffs & Rights' }
+    ],
+    content: [
+      'Replace hard-to-read PDFs with a sitewide English + हिन्दी + मराठी toggle, searchable ₹ rate table with CSV/print, and /admin rate editor.',
+      'Test our Free Compliance Checker at https://healthcare.vidhyonix.com/compliance-checker or launch in 5–7 days at /clinic-website-maharashtra.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Clinic Website Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'skillytalk-ai', title: 'SkillyTalk AI Platform' }
+    ]
   }
 ];
 

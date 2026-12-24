@@ -40,9 +40,9 @@ const clientWork = [
     canEmbed: true,
   },
   {
-    name: 'Vidhyonix Health',
+    name: 'Vidhyonix Health Clinic Demo',
     desc: 'Maharashtra Bill 2026 ready clinic & hospital demo',
-    url: 'https://healthcare.vidhyonix.com',
+    url: 'https://healthcare.vidhyonix.com/?utm_source=vidhyonix_site&utm_medium=portfolio&utm_campaign=maharashtra_clinic',
     domain: 'healthcare.vidhyonix.com',
     image: '/images/work/healthcare.jpg',
     canEmbed: true,

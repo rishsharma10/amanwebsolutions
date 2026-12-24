@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/website-development-panchkula',
     '/small-business-website-mohali',
     '/ai-software-development-company',
+    '/clinic-website-maharashtra',
     '/healthcare-website-maharashtra',
     '/clinic-website-design-mumbai',
     '/clinic-website-design-pune',

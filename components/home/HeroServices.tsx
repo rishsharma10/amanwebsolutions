@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Globe, ShoppingCart, Cpu, ArrowRight } from 'lucide-react';
+import { Globe, ShoppingCart, Cpu, ArrowRight, Stethoscope } from 'lucide-react';
 import { trackEvent } from '@/lib/analytics';
 
 const offers = [
@@ -36,6 +36,16 @@ const offers = [
     accent: 'text-brand-fuchsia',
     bg: 'bg-brand-fuchsia/10',
   },
+  {
+    title: 'Healthcare & Clinic Websites (Maharashtra Bill 2026)',
+    price: '5–7 Days',
+    desc: 'Compliance-ready clinic & hospital websites with published ₹ rate list (/rates), EN/HI/MR toggle, MMC doctor profiles, and WhatsApp booking.',
+    cta: 'Explore Clinic Solution',
+    href: '/clinic-website-maharashtra',
+    icon: Stethoscope,
+    accent: 'text-cyan-300',
+    bg: 'bg-cyan-500/10',
+  },
 ];
 
 export default function HeroServices() {
@@ -51,7 +61,7 @@ export default function HeroServices() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 max-w-7xl mx-auto">
           {offers.map((offer) => {
             const Icon = offer.icon;
             return (
