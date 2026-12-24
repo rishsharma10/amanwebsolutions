@@ -209,12 +209,27 @@ export default function MaharashtraHealthcarePage() {
                 <ExternalLink size={12} />
               </a>
             </div>
-            <iframe
-              src="https://healthcare.vidhyonix.com/"
-              title="Maharashtra Healthcare Website Demo"
-              className="w-full h-[520px] sm:h-[600px] bg-white"
-              loading="lazy"
-            />
+            <div className="relative">
+              <img
+                src="/images/work/healthcare.jpg"
+                alt="Maharashtra Healthcare Website Demo Preview"
+                className="w-full h-auto object-cover"
+              />
+              <div className="p-4 bg-slate-900/95 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <span className="text-xs text-slate-300">
+                  Interactive Demo — Click to test live appointments, rate list &amp; WhatsApp booking
+                </span>
+                <a
+                  href="https://healthcare.vidhyonix.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-cyan text-brand-dark font-heading font-extrabold text-xs"
+                >
+                  <span>Open Live Healthcare Demo</span>
+                  <ExternalLink size={13} />
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>

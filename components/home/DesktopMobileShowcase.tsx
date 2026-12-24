@@ -41,11 +41,14 @@ export default function DesktopMobileShowcase() {
   const [previewSite, setPreviewSite] = useState<PreviewSite | null>(null);
 
   const active = showcaseItems.find((i) => i.id === activeId) || showcaseItems[0];
-  const previewSites: PreviewSite[] = showcaseItems.map(({ name, url, domain, subtitle }) => ({
+  const previewSites: PreviewSite[] = showcaseItems.map(({ id, name, url, domain, subtitle, desktopImg, mobileImg }) => ({
     name,
     url,
     domain,
     desc: subtitle,
+    noEmbed: id === 'healthcare',
+    fallbackImg: desktopImg,
+    fallbackMobileImg: mobileImg,
   }));
 
   return (
@@ -106,13 +109,29 @@ export default function DesktopMobileShowcase() {
             <div
               onClick={() => {
                 trackEvent('cta_click', { location: 'desktop_mobile_showcase', label: `${active.name} Desktop` });
-                setPreviewSite({ name: active.name, url: active.url, domain: active.domain, desc: active.subtitle });
+                setPreviewSite({
+                  name: active.name,
+                  url: active.url,
+                  domain: active.domain,
+                  desc: active.subtitle,
+                  noEmbed: active.id === 'healthcare',
+                  fallbackImg: active.desktopImg,
+                  fallbackMobileImg: active.mobileImg,
+                });
               }}
               role="button"
               tabIndex={0}
               onKeyDown={(e) =>
                 e.key === 'Enter' &&
-                setPreviewSite({ name: active.name, url: active.url, domain: active.domain, desc: active.subtitle })
+                setPreviewSite({
+                  name: active.name,
+                  url: active.url,
+                  domain: active.domain,
+                  desc: active.subtitle,
+                  noEmbed: active.id === 'healthcare',
+                  fallbackImg: active.desktopImg,
+                  fallbackMobileImg: active.mobileImg,
+                })
               }
               className="cursor-pointer rounded-2xl overflow-hidden border border-white/15 hover:border-brand-cyan/60 bg-slate-950 shadow-2xl group transition-all"
             >
@@ -149,13 +168,29 @@ export default function DesktopMobileShowcase() {
             <div
               onClick={() => {
                 trackEvent('cta_click', { location: 'desktop_mobile_showcase', label: `${active.name} Mobile` });
-                setPreviewSite({ name: active.name, url: active.url, domain: active.domain, desc: active.subtitle });
+                setPreviewSite({
+                  name: active.name,
+                  url: active.url,
+                  domain: active.domain,
+                  desc: active.subtitle,
+                  noEmbed: active.id === 'healthcare',
+                  fallbackImg: active.desktopImg,
+                  fallbackMobileImg: active.mobileImg,
+                });
               }}
               role="button"
               tabIndex={0}
               onKeyDown={(e) =>
                 e.key === 'Enter' &&
-                setPreviewSite({ name: active.name, url: active.url, domain: active.domain, desc: active.subtitle })
+                setPreviewSite({
+                  name: active.name,
+                  url: active.url,
+                  domain: active.domain,
+                  desc: active.subtitle,
+                  noEmbed: active.id === 'healthcare',
+                  fallbackImg: active.desktopImg,
+                  fallbackMobileImg: active.mobileImg,
+                })
               }
               className="cursor-pointer w-[240px] sm:w-[260px] rounded-[2.2rem] border-[6px] border-slate-800 hover:border-brand-cyan/70 bg-slate-950 overflow-hidden shadow-2xl group transition-all"
             >

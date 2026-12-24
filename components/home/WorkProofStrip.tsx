@@ -53,7 +53,15 @@ export default function WorkProofStrip() {
   const [previewSite, setPreviewSite] = useState<PreviewSite | null>(null);
   const embeddableSites: PreviewSite[] = clientWork
     .filter((c) => c.canEmbed)
-    .map(({ name, url, domain, desc }) => ({ name, url, domain, desc }));
+    .map(({ name, url, domain, desc, image }) => ({
+      name,
+      url,
+      domain,
+      desc,
+      noEmbed: domain === 'healthcare.vidhyonix.com',
+      fallbackImg: image,
+      fallbackMobileImg: domain === 'healthcare.vidhyonix.com' ? '/images/work/healthcare-mobile.jpg' : undefined,
+    }));
 
   return (
     <section id="work" className="py-20 bg-brand-dark border-t border-white/10 scroll-mt-24">
@@ -98,6 +106,12 @@ export default function WorkProofStrip() {
                         url: item.url,
                         domain: item.domain,
                         desc: item.desc,
+                        noEmbed: item.domain === 'healthcare.vidhyonix.com',
+                        fallbackImg: item.image,
+                        fallbackMobileImg:
+                          item.domain === 'healthcare.vidhyonix.com'
+                            ? '/images/work/healthcare-mobile.jpg'
+                            : undefined,
                       });
                     }}
                     className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-brand-cyan/15 hover:bg-brand-cyan text-brand-cyan hover:text-brand-dark text-xs font-heading font-bold transition-colors"

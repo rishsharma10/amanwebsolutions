@@ -174,12 +174,27 @@ export default function HealthcareDemoPage() {
               </div>
               <span className="text-emerald-400 font-bold">● Live Demo</span>
             </div>
-            <iframe
-              src="https://healthcare.vidhyonix.com/"
-              title="Vidhyonix Healthcare Live Demo"
-              className="w-full h-[540px] sm:h-[640px] bg-white"
-              loading="lazy"
-            />
+            <div className="relative group">
+              <img
+                src="/images/work/healthcare.jpg"
+                alt="Vidhyonix Healthcare Demo Desktop View"
+                className="w-full h-auto object-cover"
+              />
+              <div className="p-4 bg-slate-900/95 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <span className="text-xs text-slate-300">
+                  Maharashtra Clinical Establishments Bill 2026 Ready Demo
+                </span>
+                <a
+                  href="https://healthcare.vidhyonix.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-cyan text-brand-dark font-heading font-extrabold text-xs"
+                >
+                  <span>Launch Live Healthcare Demo</span>
+                  <ExternalLink size={13} />
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>

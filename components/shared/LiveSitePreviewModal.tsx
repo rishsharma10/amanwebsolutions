@@ -9,6 +9,9 @@ export interface PreviewSite {
   url: string;
   domain: string;
   desc?: string;
+  noEmbed?: boolean;
+  fallbackImg?: string;
+  fallbackMobileImg?: string;
 }
 
 interface LiveSitePreviewModalProps {
@@ -156,9 +159,9 @@ export default function LiveSitePreviewModal({
         </div>
       </div>
 
-      {/* Iframe Viewport */}
+      {/* Viewport: Live Iframe or Fallback Screenshot Preview */}
       <div className="flex-1 bg-slate-950 border-x border-b border-white/15 rounded-b-2xl relative overflow-hidden flex items-center justify-center p-2 sm:p-4">
-        {isLoading && (
+        {!site.noEmbed && isLoading && (
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-slate-950/90 z-10 pointer-events-none">
             <Loader2 size={28} className="text-brand-cyan animate-spin" />
             <p className="text-xs font-mono text-slate-300">
@@ -168,20 +171,41 @@ export default function LiveSitePreviewModal({
         )}
 
         <div
-          className={`h-full transition-all duration-300 bg-white overflow-hidden shadow-2xl ${
+          className={`h-full transition-all duration-300 bg-white overflow-hidden shadow-2xl relative ${
             device === 'mobile'
               ? 'w-[390px] max-w-full rounded-[2rem] border-[6px] border-slate-800'
               : 'w-full rounded-xl border border-white/10'
           }`}
         >
-          <iframe
-            key={site.url}
-            src={site.url}
-            title={`Live preview of ${site.name}`}
-            onLoad={() => setIsLoading(false)}
-            className="w-full h-full border-0 bg-white"
-            sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
-          />
+          {site.noEmbed && site.fallbackImg ? (
+            <div className="w-full h-full overflow-y-auto bg-slate-950 relative flex flex-col items-center">
+              <img
+                src={device === 'mobile' && site.fallbackMobileImg ? site.fallbackMobileImg : site.fallbackImg}
+                alt={`${site.name} ${device} preview`}
+                className="w-full h-auto object-contain"
+              />
+              <div className="sticky bottom-4 mt-4 mb-4 z-20">
+                <a
+                  href={site.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-brand-cyan text-brand-dark font-heading font-extrabold text-xs shadow-2xl hover:scale-105 transition-transform"
+                >
+                  <span>Open Interactive Live Site ({site.domain})</span>
+                  <ExternalLink size={14} />
+                </a>
+              </div>
+            </div>
+          ) : (
+            <iframe
+              key={site.url}
+              src={site.url}
+              title={`Live preview of ${site.name}`}
+              onLoad={() => setIsLoading(false)}
+              className="w-full h-full border-0 bg-white"
+              sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+            />
+          )}
         </div>
       </div>
 
