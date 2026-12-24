@@ -39,6 +39,14 @@ const clientWork = [
     image: '/images/work/skillytalk.jpg',
     canEmbed: true,
   },
+  {
+    name: 'Vidhyonix Health',
+    desc: 'Maharashtra Bill 2026 ready clinic & hospital demo',
+    url: 'https://healthcare.vidhyonix.com',
+    domain: 'healthcare.vidhyonix.com',
+    image: '/images/work/healthcare.jpg',
+    canEmbed: true,
+  },
 ];
 
 export default function WorkProofStrip() {
@@ -59,7 +67,7 @@ export default function WorkProofStrip() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
           {clientWork.map((item) => (
             <div
               key={item.name}

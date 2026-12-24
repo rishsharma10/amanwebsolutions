@@ -25,10 +25,19 @@ const showcaseItems = [
     desktopImg: '/images/work/nirakt.jpg',
     mobileImg: '/images/work/nirakt-mobile.jpg',
   },
+  {
+    id: 'healthcare',
+    name: 'Vidhyonix Health',
+    subtitle: 'Maharashtra Clinical Establishments Bill 2026 Ready Demo',
+    url: 'https://healthcare.vidhyonix.com',
+    domain: 'healthcare.vidhyonix.com',
+    desktopImg: '/images/work/healthcare.jpg',
+    mobileImg: '/images/work/healthcare-mobile.jpg',
+  },
 ];
 
 export default function DesktopMobileShowcase() {
-  const [activeId, setActiveId] = useState<'wickervibes' | 'nirakt'>('wickervibes');
+  const [activeId, setActiveId] = useState<'wickervibes' | 'nirakt' | 'healthcare'>('wickervibes');
   const [previewSite, setPreviewSite] = useState<PreviewSite | null>(null);
 
   const active = showcaseItems.find((i) => i.id === activeId) || showcaseItems[0];
@@ -56,13 +65,13 @@ export default function DesktopMobileShowcase() {
             </p>
           </div>
 
-          <div className="inline-flex items-center gap-1.5 p-1.5 rounded-2xl bg-brand-dark border border-white/15 self-start md:self-auto">
+          <div className="inline-flex flex-wrap items-center gap-1.5 p-1.5 rounded-2xl bg-brand-dark border border-white/15 self-start md:self-auto">
             {showcaseItems.map((item) => (
               <button
                 key={item.id}
                 type="button"
-                onClick={() => setActiveId(item.id as 'wickervibes' | 'nirakt')}
-                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-heading font-bold transition-all ${
+                onClick={() => setActiveId(item.id as 'wickervibes' | 'nirakt' | 'healthcare')}
+                className={`px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-heading font-bold transition-all whitespace-nowrap ${
                   activeId === item.id
                     ? 'bg-brand-cyan text-brand-dark shadow-lg'
                     : 'text-slate-300 hover:text-white'

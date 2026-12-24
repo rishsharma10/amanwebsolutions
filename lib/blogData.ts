@@ -319,7 +319,7 @@ export const blogPosts: BlogPost[] = [
       avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
     },
     category: 'Software Engineering',
-    image: '/images/work/wickervibes.jpg',
+    image: '/images/work/healthcare.jpg',
     readTime: '5 min read',
     tableOfContents: [
       { id: 'mohali-website-pricing', title: '1. Real Website Prices in Mohali (2026)' },
@@ -461,7 +461,7 @@ export const blogPosts: BlogPost[] = [
       avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
     },
     category: 'AI & Automation',
-    image: '/images/work/wickervibes.jpg',
+    image: '/images/work/healthcare.jpg',
     readTime: '4 min read',
     tableOfContents: [
       { id: 'google-searches', title: '1. Customers Search Google Before Visiting' },
@@ -703,7 +703,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-25',
     updatedDate: '2026-12-25',
     category: 'Software Engineering',
-    image: '/images/work/wickervibes.jpg',
+    image: '/images/work/healthcare.jpg',
     readTime: '5 min read',
     tableOfContents: [
       { id: 'checklist', title: '1. Essential Clinic & Hospital Website Checklist' },
@@ -736,7 +736,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-25',
     updatedDate: '2026-12-25',
     category: 'Software Engineering',
-    image: '/images/work/wickervibes.jpg',
+    image: '/images/work/healthcare.jpg',
     readTime: '5 min read',
     tableOfContents: [
       { id: 'must-have-features', title: '1. 7 Must-Have Clinic Website Features' },
@@ -767,7 +767,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-25',
     updatedDate: '2026-12-25',
     category: 'Software Engineering',
-    image: '/images/work/wickervibes.jpg',
+    image: '/images/work/healthcare.jpg',
     readTime: '5 min read',
     tableOfContents: [
       { id: 'patient-system', title: '1. 4-Step Patient Acquisition System' },
@@ -797,7 +797,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-25',
     updatedDate: '2026-12-25',
     category: 'Software Engineering',
-    image: '/images/work/wickervibes.jpg',
+    image: '/images/work/healthcare.jpg',
     readTime: '4 min read',
     tableOfContents: [
       { id: 'specialty-conversions', title: '1. What Converts Specialty Clinic Visitors' },
