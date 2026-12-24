@@ -113,7 +113,17 @@ function computeQuote(data: QualData): QuoteEstimate {
 
   let demoLabel: string | undefined;
   let demoHref: string | undefined;
-  if (lowerBiz.includes('cafe') || lowerBiz.includes('restaurant') || lowerBiz.includes('food')) {
+  if (
+    lowerBiz.includes('clinic') ||
+    lowerBiz.includes('hospital') ||
+    lowerBiz.includes('doctor') ||
+    lowerBiz.includes('health') ||
+    lowerBiz.includes('dental') ||
+    lowerBiz.includes('medical')
+  ) {
+    demoLabel = 'Try Healthcare Demo';
+    demoHref = '/demos/healthcare';
+  } else if (lowerBiz.includes('cafe') || lowerBiz.includes('restaurant') || lowerBiz.includes('food')) {
     demoLabel = 'Try Cafe Demo';
     demoHref = '/demos/cafe';
   } else if (lowerBiz.includes('staff') || lowerBiz.includes('hr') || lowerBiz.includes('recruit') || lowerNeed.includes('ai')) {
@@ -501,7 +511,7 @@ export default function AIChatbot() {
         {
           role: 'assistant',
           content:
-            'Try our 3 live demos:\n• Cafe QR Ordering: /demos/cafe\n• eCommerce Store: /demos/ecommerce\n• SkillyTalk Voice AI: /demos/skillytalk\n\nWant a quote for something similar?',
+            'Try our 4 live demos:\n• Healthcare / Clinic: /demos/healthcare (healthcare.vidhyonix.com)\n• Cafe QR Ordering: /demos/cafe\n• eCommerce Store: /demos/ecommerce\n• SkillyTalk Voice AI: /demos/skillytalk\n\nWant a quote for something similar?',
         },
       ]);
       return;

@@ -689,6 +689,130 @@ export const blogPosts: BlogPost[] = [
     relatedCaseStudies: [
       { slug: 'skillytalk-ai', title: 'SkillyTalk AI Platform' }
     ]
+  },
+  {
+    id: '19',
+    slug: 'maharashtra-clinic-hospital-website-guide',
+    title: 'Maharashtra Clinic & Hospital Website Checklist (2026 Live Demo)',
+    excerpt: 'Why clinics, nursing homes, and hospitals in Maharashtra need an official website, what details to include, and how to launch in 5–7 days with our live Healthcare Demo.',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    date: '2026-12-25',
+    updatedDate: '2026-12-25',
+    category: 'Software Engineering',
+    image: '/images/work/wickervibes.jpg',
+    readTime: '5 min read',
+    tableOfContents: [
+      { id: 'checklist', title: '1. Essential Clinic & Hospital Website Checklist' },
+      { id: 'launch-fast', title: '2. Launch in 5–7 Days Using Our Live Demo' },
+      { id: 'faq', title: '3. FAQs' }
+    ],
+    content: [
+      'Across Maharashtra—from Mumbai and Pune to Nagpur, Nashik, and Thane—clinics, nursing homes, and hospitals need a clear, accessible official website.',
+      'Include registration details, doctor degrees and OPD timings, department listings, Google Maps, and instant WhatsApp booking.',
+      'Test our live Healthcare Demo at https://healthcare.vidhyonix.com or explore /healthcare-website-maharashtra and request a free quote at /get-quote.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Healthcare Website Development' },
+      { slug: 'lead-generation', title: 'Patient Lead Funnels' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'skillytalk-ai', title: 'SkillyTalk AI Platform' }
+    ]
+  },
+  {
+    id: '20',
+    slug: 'clinic-website-design-cost-features-india',
+    title: 'What Should a Clinic or Hospital Website Include in 2026? (Patient-First Guide)',
+    excerpt: 'Complete guide for doctors, clinics, and hospitals in India: essential pages, patient trust elements, compliance details, WhatsApp booking, and how to get a custom website quote.',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    date: '2026-12-25',
+    updatedDate: '2026-12-25',
+    category: 'Software Engineering',
+    image: '/images/work/wickervibes.jpg',
+    readTime: '5 min read',
+    tableOfContents: [
+      { id: 'must-have-features', title: '1. 7 Must-Have Clinic Website Features' },
+      { id: 'demo-quote', title: '2. Test Live Demo & Get a Quote' },
+      { id: 'faq', title: '3. FAQs' }
+    ],
+    content: [
+      'A modern clinic website must build immediate medical trust, display compliance details clearly, and make booking effortless on mobile.',
+      'Include doctor profiles, department pages, OPD timings, 1-tap WhatsApp booking, and Google Maps. Test our live demo at https://healthcare.vidhyonix.com and request a free quote at /get-quote.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Healthcare Website Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'skillytalk-ai', title: 'SkillyTalk AI Platform' }
+    ]
+  },
+  {
+    id: '21',
+    slug: 'how-doctors-in-maharashtra-get-more-patients-online',
+    title: 'How Doctors & Clinics in Maharashtra Get More Patients From Google & WhatsApp',
+    excerpt: 'A practical 2026 playbook for clinics and hospitals in Mumbai, Pune, Nagpur, and Nashik to turn Google Search, Google Maps, and WhatsApp into daily patient appointments.',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    date: '2026-12-25',
+    updatedDate: '2026-12-25',
+    category: 'Software Engineering',
+    image: '/images/work/wickervibes.jpg',
+    readTime: '5 min read',
+    tableOfContents: [
+      { id: 'patient-system', title: '1. 4-Step Patient Acquisition System' },
+      { id: 'faq', title: '2. FAQs' }
+    ],
+    content: [
+      'Most new patients in Mumbai, Pune, Nagpur, Nashik, and Thane search Google before visiting a clinic. Combine an official website with Google Business Profile and 1-tap WhatsApp booking.',
+      'Test our live Healthcare Demo at https://healthcare.vidhyonix.com or explore /healthcare-website-maharashtra.'
+    ],
+    relatedServices: [
+      { slug: 'lead-generation', title: 'Patient Lead Funnels' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'skillytalk-ai', title: 'SkillyTalk AI Platform' }
+    ]
+  },
+  {
+    id: '22',
+    slug: 'dental-dermatology-clinic-website-guide',
+    title: 'Dental, Dermatology & Eye Clinic Website Guide: Turn Searches Into Bookings',
+    excerpt: 'How dental, skin/dermatology, eye, and physiotherapy clinics in Maharashtra and across India turn local Google searches into high-value consultation bookings.',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    date: '2026-12-25',
+    updatedDate: '2026-12-25',
+    category: 'Software Engineering',
+    image: '/images/work/wickervibes.jpg',
+    readTime: '4 min read',
+    tableOfContents: [
+      { id: 'specialty-conversions', title: '1. What Converts Specialty Clinic Visitors' },
+      { id: 'faq', title: '2. FAQs' }
+    ],
+    content: [
+      'Specialty practices—dental clinics, dermatology centres, eye hospitals, and physiotherapy clinics—convert best with procedure-wise pages and instant WhatsApp booking.',
+      'Test our live Healthcare Demo at https://healthcare.vidhyonix.com and request a free quote at /get-quote.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Clinic Website Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'skillytalk-ai', title: 'SkillyTalk AI Platform' }
+    ]
   }
 ];
 

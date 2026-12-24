@@ -1,4 +1,4 @@
-import { Coffee, ShoppingCart, Bot } from 'lucide-react';
+import { Coffee, ShoppingCart, Bot, Stethoscope } from 'lucide-react';
 
 export interface DemoPlatform {
   id: string;
@@ -19,7 +19,7 @@ export interface DemoPlatform {
   metrics: { label: string; value: string }[];
   keyFeatures: string[];
   techStack: string[];
-  previewType: 'cafe' | 'ecommerce' | 'ai';
+  previewType: 'cafe' | 'ecommerce' | 'ai' | 'healthcare';
   logoUrl?: string;
 }
 
@@ -119,5 +119,35 @@ export const demoPlatforms: DemoPlatform[] = [
     ],
     techStack: ['WebRTC', 'OpenAI Realtime', 'Next.js', 'NestJS', 'PostgreSQL'],
     previewType: 'ai'
+  },
+  {
+    id: 'healthcare',
+    name: 'Vidhyonix Healthcare',
+    category: 'Healthcare & Clinic Tech',
+    tagline: 'Compliant Clinic, Doctor & Hospital Website Platform',
+    demoUrl: 'https://healthcare.vidhyonix.com',
+    internalPath: '/demos/healthcare',
+    accentColor: 'text-cyan-400',
+    badgeBg: 'bg-cyan-500/10 border-cyan-500/30 text-cyan-300',
+    borderColor: 'border-cyan-500/20 hover:border-cyan-500/50',
+    gradientText: 'from-cyan-400 via-sky-400 to-emerald-400',
+    icon: Stethoscope,
+    statusText: 'Live Production Demo',
+    headline: 'Ready-to-launch website for clinics, doctors & hospitals (Maharashtra compliance ready).',
+    description: 'Built for clinics, nursing homes, and hospitals needing an official digital presence with doctor credentials, department pages, timings, WhatsApp appointment booking, and Google Maps.',
+    metrics: [
+      { label: 'Launch Speed', value: '5–7 Days' },
+      { label: 'Mobile Speed', value: '98/100' },
+      { label: 'Booking Flow', value: 'WhatsApp + Form' },
+      { label: 'Compliance Ready', value: 'Maharashtra' }
+    ],
+    keyFeatures: [
+      'Doctor profiles, qualifications, registration & OPD timings',
+      'Department & treatment pages optimised for Google local search',
+      'Instant WhatsApp & online appointment request flow',
+      'Mobile-first layout with Google Maps & emergency contact bar'
+    ],
+    techStack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Local SEO Schema'],
+    previewType: 'healthcare'
   }
 ];

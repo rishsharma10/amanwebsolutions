@@ -12,7 +12,7 @@ import { demoPlatforms } from '@/lib/demosData';
 
 export const metadata: Metadata = {
   title: 'Live Product Demos & Interactive Platforms | Vidhyonix',
-  description: 'Test live production demos built by Vidhyonix: Vidhyonix Cafe (QR dine-in ordering), Vidhyonix Ecommerce (sub-second Next.js storefront), and SkillyTalk AI (autonomous voice talent interviews).',
+  description: 'Test live production demos built by Vidhyonix: Vidhyonix Cafe (QR dine-in ordering), Vidhyonix Ecommerce (sub-second Next.js storefront), SkillyTalk AI (voice interviews), and Vidhyonix Healthcare (clinic & hospital platform).',
   keywords: [
     'Vidhyonix live demos',
     'cafe ordering demo',
@@ -43,7 +43,7 @@ export default function DemosPage() {
         '@id': 'https://vidhyonix.com/demos#itemlist',
         'name': 'Vidhyonix Live Production Demos',
         'description': 'A collection of live interactive web and AI platform demos engineered by Vidhyonix IT Solutions.',
-        'numberOfItems': 3,
+        'numberOfItems': 4,
         'itemListElement': [
           {
             '@type': 'ListItem',
@@ -79,6 +79,18 @@ export default function DemosPage() {
               'operatingSystem': 'Web Browser, Cloud',
               'url': 'https://skillytalk.com',
               'description': 'Autonomous conversational voice AI interview and talent evaluation engine.'
+            }
+          },
+          {
+            '@type': 'ListItem',
+            'position': 4,
+            'item': {
+              '@type': 'SoftwareApplication',
+              'name': 'Vidhyonix Healthcare',
+              'applicationCategory': 'MedicalApplication',
+              'operatingSystem': 'Web Browser, iOS, Android',
+              'url': 'https://healthcare.vidhyonix.com',
+              'description': 'Ready-to-launch clinic, doctor, and hospital website platform with appointment booking and Maharashtra compliance structure.'
             }
           }
         ]

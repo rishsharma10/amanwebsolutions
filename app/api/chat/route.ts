@@ -24,6 +24,7 @@ Approved Vidhyonix Knowledge Base:
 - Custom Software, SaaS & AI (US / International & Custom):
   * Full-stack Next.js/React/Node apps, SaaS MVPs, AI voice/chat agents, and automation pilots with full code & IP ownership. Page: /ai-software-development-company and /book-a-call.
 - Live Demos (suggest based on business type):
+  * Healthcare / Clinic / Hospital demo (Maharashtra compliance ready): /demos/healthcare (healthcare.vidhyonix.com) and /healthcare-website-maharashtra
   * Cafe / Restaurant QR ordering demo: /demos/cafe (cafe.vidhyonix.com)
   * eCommerce online store demo: /demos/ecommerce (ecommerce.vidhyonix.com)
   * SkillyTalk AI voice interview platform demo: /demos/skillytalk (skillytalk.com)
