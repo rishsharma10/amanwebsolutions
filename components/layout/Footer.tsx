@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { Phone, Mail, MapPin } from 'lucide-react';
+import { Phone, Mail, MapPin, Youtube } from 'lucide-react';
 import logo from '@/app/assets/logo/logobgtransparent.png';
 import { trackEvent } from '@/lib/analytics';
 
@@ -89,6 +89,16 @@ export default function Footer() {
               >
                 <Mail size={15} className="text-brand-cyan shrink-0" />
                 <span>vidhyonixitsolutions@gmail.com</span>
+              </a>
+              <a
+                href="https://www.youtube.com/@VidhyonixITSolutions"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackEvent('cta_click', { location: 'footer', label: 'YouTube' })}
+                className="inline-flex items-center gap-2 pt-1 text-slate-300 hover:text-rose-400 transition-colors"
+              >
+                <Youtube size={16} className="text-rose-500 shrink-0" />
+                <span>YouTube (@VidhyonixITSolutions)</span>
               </a>
             </div>
           </div>
