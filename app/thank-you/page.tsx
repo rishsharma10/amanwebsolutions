@@ -6,7 +6,7 @@ import Footer from '@/components/layout/Footer';
 import { CheckCircle2, ArrowRight, Phone, Mail } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Thank You for Reaching Out | Vidhyonix',
+  title: 'Thank You for Reaching Out',
   description: 'Thank you for contacting Vidhyonix. Our engineering team has received your message and will respond within 2 hours.',
   robots: {
     index: false,

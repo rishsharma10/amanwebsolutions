@@ -6,14 +6,14 @@ import Footer from '@/components/layout/Footer';
 import { Calendar, ArrowLeft, Clock, ArrowRight, ExternalLink } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Maharashtra Clinic & Hospital Website Guide (2026 Live Demo) | Vidhyonix',
+  title: 'Maharashtra Clinic & Hospital Website Guide (2026 Live Demo)',
   description:
     'Why clinics, nursing homes, and hospitals in Maharashtra need an official website in 2026, what information to include for patient trust and compliance, and how to launch fast using our live Healthcare Demo.',
   alternates: {
     canonical: 'https://vidhyonix.com/blog/maharashtra-clinic-hospital-website-guide',
   },
   openGraph: {
-    title: 'Maharashtra Clinic & Hospital Website Guide (2026 Live Demo) | Vidhyonix',
+    title: 'Maharashtra Clinic & Hospital Website Guide (2026 Live Demo)',
     description:
       'Checklist for Maharashtra clinics, doctors, and hospitals launching a compliant website. Test healthcare.vidhyonix.com live.',
     url: 'https://vidhyonix.com/blog/maharashtra-clinic-hospital-website-guide',

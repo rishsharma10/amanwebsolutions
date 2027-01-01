@@ -22,6 +22,211 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '26',
+    slug: 'website-development-cost-india-2027',
+    title: 'Website Development Cost in India in 2027 — What You Actually Pay For',
+    excerpt: 'What does website development cost in India in 2027? Cost by website type, what drives the price, yearly running costs, and how to get an exact written quote.',
+    date: '2027-01-01',
+    updatedDate: '2027-01-01',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'Software Engineering',
+    image: '/images/work/wickervibes.jpg',
+    readTime: '7 min read',
+    tableOfContents: [
+      { id: 's1', title: 'Quick answer: cost by website type' },
+      { id: 's2', title: 'What actually drives the price' },
+      { id: 's3', title: 'Yearly running costs nobody mentions' },
+      { id: 's4', title: 'How to compare quotes fairly' }
+    ],
+    content: [
+      'Ask five agencies in India for a website quote and you will hear five very different numbers. That does not always mean someone is cheating — a 5-page business website, an online store with payments, and a custom web application are three different products with three different price tags.',
+      'This guide explains what website development actually costs in India in 2027, what you get at each level, and the questions that separate an honest quote from a cheap template with charges hidden for later.',
+      'Basic business website (around 5 pages, WhatsApp button, Google Maps, contact form): the most affordable level, suited to local services, clinics, salons and consultants.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Website Development' },
+      { slug: 'ecommerce-development', title: 'eCommerce Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Headless Storefront' }
+    ],
+    faqs: [
+      { q: 'What is the cheapest way to get a business website in India?', a: 'A basic 5-page mobile-first website with WhatsApp, Google Maps and a contact form. Share your requirements on our get-quote page for a free exact price.' },
+      { q: 'Do I pay monthly for a website?', a: 'No. You pay once for building, plus domain and hosting yearly at actuals. Optional care plans exist but should never be forced.' },
+      { q: 'How long does a website take in 2027?', a: 'Starter websites typically take 5–7 days and online stores 7–14 days once your logo, photos and product details are ready.' },
+      { q: 'Will my website show on Google?', a: 'With proper SEO basics, service pages and a Google Business Profile, local businesses can rank for service + city searches. No honest agency guarantees a #1 rank.' }
+    ]
+  },
+  {
+    id: '27',
+    slug: 'online-store-launch-checklist-india-2027',
+    title: 'Launching an Online Store in India in 2027 — The Complete Checklist',
+    excerpt: 'A practical 2027 checklist for launching an online store in India: products, payments, shipping, WhatsApp ordering, Google visibility and trust signals.',
+    date: '2027-01-01',
+    updatedDate: '2027-01-01',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'Ecommerce Technology',
+    image: '/images/work/nirakt.jpg',
+    readTime: '6 min read',
+    tableOfContents: [
+      { id: 's1', title: '1. Products that are ready to sell' },
+      { id: 's2', title: '2. Payments customers trust' },
+      { id: 's3', title: '3. Delivery, returns and WhatsApp' },
+      { id: 's4', title: '4. Google and Instagram visibility' },
+      { id: 's5', title: '5. Trust signals' }
+    ],
+    content: [
+      'Most online stores do not fail because of technology. They fail because the launch was rushed: blurry product photos, no clear delivery policy, payment options customers do not trust, and no way for Google to find the store.',
+      'Use this checklist before you spend on ads. It is the same order we follow when building stores for Indian brands, from furniture and fashion to skincare.',
+      'Every product needs clear photos on a clean background, price, sizes/variants, and a short description that answers the questions customers ask on WhatsApp today.'
+    ],
+    relatedServices: [
+      { slug: 'ecommerce-development', title: 'eCommerce Development' },
+      { slug: 'shopify-development', title: 'Shopify Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Headless Storefront' }
+    ],
+    faqs: [
+      { q: 'How many products do I need to launch?', a: 'Start with your 20–30 best sellers, presented well. You can add the full catalogue after the first orders come in.' },
+      { q: 'Should I offer Cash on Delivery?', a: 'If your category and city expect it, yes — COD still converts many first-time buyers in India. Price delivery clearly either way.' },
+      { q: 'Marketplace or my own store?', a: 'Marketplaces bring traffic but take commission and own the customer. Your own store keeps margin and customer data; many brands run both.' },
+      { q: 'What does an online store cost?', a: 'It depends on product count and features. Our ecommerce website cost guide explains the ranges, and a free exact quote takes 24 hours.' }
+    ]
+  },
+  {
+    id: '28',
+    slug: 'ai-automation-for-small-business-india-2027',
+    title: 'AI Automation for Small Businesses in India in 2027 — Where to Start',
+    excerpt: 'Practical AI automation for Indian small businesses in 2027: WhatsApp replies, enquiry follow-ups, appointment reminders and review requests that save owner time.',
+    date: '2027-01-01',
+    updatedDate: '2027-01-01',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'AI & Automation',
+    image: '/images/work/skillytalk.jpg',
+    readTime: '6 min read',
+    tableOfContents: [
+      { id: 's1', title: 'Start with the enquiry you already get' },
+      { id: 's2', title: 'Follow-ups that never forget' },
+      { id: 's3', title: 'Appointments and reminders' },
+      { id: 's4', title: 'Reviews and repeat business' },
+      { id: 's5', title: 'What to avoid' }
+    ],
+    content: [
+      'For a small business owner, the scarcest resource is not money — it is attention. Enquiries arrive on WhatsApp at 10 pm, follow-ups get forgotten during a busy day, and appointment no-shows quietly eat the week.',
+      'AI automation in 2027 is useful exactly there: small, reliable systems that reply fast, follow up on time, and hand over to you the moment a human is needed. This guide shows where to start without overbuying.',
+      'The highest-return automation for most local businesses is instant first response: an AI assistant on your website and WhatsApp that answers price, timing and location questions, collects name and requirement, and alerts you with a summary.'
+    ],
+    relatedServices: [
+      { slug: 'ai-automation', title: 'AI Automation' },
+      { slug: 'ai-agents', title: 'AI Agent Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Headless Storefront' }
+    ],
+    faqs: [
+      { q: 'Is AI automation expensive for a small business?', a: 'A single workflow like WhatsApp enquiry handling is a small project, not a platform purchase. We scope one use case first and quote it exactly.' },
+      { q: 'Will customers dislike talking to AI?', a: 'Customers dislike waiting and repeating themselves. A fast, accurate assistant that hands over to you when needed is usually welcomed.' },
+      { q: 'Do I need a website first?', a: 'A website helps because it captures Google enquiries 24x7, but WhatsApp automation can start on its own.' },
+      { q: 'What should I automate first?', a: 'The task you repeat most: usually first replies, follow-ups or appointment reminders.' }
+    ]
+  },
+  {
+    id: '29',
+    slug: 'clinic-website-seo-google-maps-2027',
+    title: 'How Clinics Get Patients from Google in 2027 — Website SEO + Google Maps',
+    excerpt: 'A 2027 guide for clinics and doctors: Google Business Profile, treatment pages, reviews, rates and WhatsApp booking that turn searches into appointments.',
+    date: '2027-01-01',
+    updatedDate: '2027-01-01',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'Software Engineering',
+    image: '/images/work/healthcare.jpg',
+    readTime: '7 min read',
+    tableOfContents: [
+      { id: 's1', title: 'Google Business Profile: your digital signboard' },
+      { id: 's2', title: 'Treatment pages, not one services page' },
+      { id: 's3', title: 'Rates, rights and trust' },
+      { id: 's4', title: 'Reviews: ask at the right moment' },
+      { id: 's5', title: 'WhatsApp booking that reduces no-shows' }
+    ],
+    content: [
+      'When a patient searches \'dentist near me\' or \'skin clinic in Pune\', Google shows a map pack first and websites second. Clinics that appear in both get the calls; clinics that appear in neither depend entirely on walk-ins and word of mouth.',
+      'This guide covers the practical 2027 setup: Google Business Profile, treatment-wise website pages, reviews, transparent rates, and WhatsApp appointment booking.',
+      'Claim and complete your profile with correct category, timings, services, photos of the actual clinic, and the doctor\'s name and qualifications.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Clinic Website Development' },
+      { slug: 'seo', title: 'Local SEO' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Headless Storefront' }
+    ],
+    faqs: [
+      { q: 'Do clinics really need a website if Google Maps exists?', a: 'Maps gets you discovered; your website answers treatment, rate and doctor questions and takes bookings. Clinics with both consistently get more calls.' },
+      { q: 'How do we get more Google reviews?', a: 'Ask satisfied patients right after treatment with a direct review link, and reply to every review. Steady, genuine reviews beat any shortcut.' },
+      { q: 'Should we show treatment rates online?', a: 'Indicative rates build trust and reduce price-only calls. In Maharashtra, displaying rates is also part of upcoming compliance preparation.' },
+      { q: 'Can patients book on WhatsApp?', a: 'Yes. A WhatsApp booking flow with confirmation and reminders is simple for patients and reduces no-shows.' }
+    ]
+  },
+  {
+    id: '30',
+    slug: 'website-redesign-checklist-2027',
+    title: 'Website Redesign Checklist for 2027 — Fix What Loses Customers',
+    excerpt: 'A practical 2027 website redesign checklist: speed, mobile experience, Google rankings to protect, content, trust signals and conversion fixes before you rebuild.',
+    date: '2027-01-01',
+    updatedDate: '2027-01-01',
+    author: {
+      name: 'Rishabh Sharma',
+      role: 'Founder & Lead Architect, Vidhyonix',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
+    },
+    category: 'Software Engineering',
+    image: '/images/work/madamjan.jpg',
+    readTime: '6 min read',
+    tableOfContents: [
+      { id: 's1', title: '1. Mobile first, honestly' },
+      { id: 's2', title: '2. Speed is a feature' },
+      { id: 's3', title: '3. Protect your Google rankings' },
+      { id: 's4', title: '4. One clear action per page' },
+      { id: 's5', title: '5. Trust and freshness' },
+      { id: 's6', title: '6. Measure before and after' }
+    ],
+    content: [
+      'A redesign is not about looking modern. It is about fixing the specific reasons visitors leave without calling, messaging or buying. Businesses that redesign for looks alone often end up with a prettier website and the same enquiry count.',
+      'Run through this checklist before you rebuild. Half of these fixes are quick; the rest tell you exactly what your new website must include.',
+      'Open your website on a mid-range Android phone on mobile data — that is how most Indian customers see it. If text is tiny, buttons are hard to tap, or the WhatsApp button is buried, that is your redesign brief.'
+    ],
+    relatedServices: [
+      { slug: 'website-development', title: 'Website Development' },
+      { slug: 'web-development', title: 'Web Application Development' }
+    ],
+    relatedCaseStudies: [
+      { slug: 'vidhyonix-ecommerce', title: 'Vidhyonix Headless Storefront' }
+    ],
+    faqs: [
+      { q: 'How often should a business redesign its website?', a: 'Every 3–4 years, or sooner if it is slow, not mobile-friendly, or enquiries have dropped. Small yearly updates keep it fresh in between.' },
+      { q: 'Will a redesign hurt my Google ranking?', a: 'It can if URLs change without redirects. A careful redesign keeps ranked pages and usually improves visibility with better speed and structure.' },
+      { q: 'Redesign or build new?', a: 'If the platform is outdated or you do not own your domain/code, a fresh build in your name is usually cleaner and safer.' },
+      { q: 'What does a redesign cost?', a: 'It depends on pages and features, like a new website. A free audit and exact quote will tell you before you commit.' }
+    ]
+  },
+  {
     id: '1',
     slug: 'ai-agents-vs-chatbots-business-guide',
     title: 'AI Agents vs. Traditional Chatbots: What Business Leaders Must Know',
@@ -309,10 +514,10 @@ export const blogPosts: BlogPost[] = [
   {
     id: '8',
     slug: 'website-cost-in-mohali',
-    title: 'Website Cost in Mohali 2026 — Honest Price Guide',
-    excerpt: 'How much does a website cost in Mohali in 2026? Honest price ranges for business websites and online stores, what affects the cost, and hidden charges to watch for.',
+    title: 'Website Cost in Mohali 2027 — Honest Price Guide',
+    excerpt: 'How much does a website cost in Mohali in 2027? Honest price ranges for business websites and online stores, what affects the cost, and hidden charges to watch for.',
     date: '2026-12-23',
-    updatedDate: '2026-12-23',
+    updatedDate: '2027-01-01',
     author: {
       name: 'Rishabh Sharma',
       role: 'Founder & Lead Architect, Vidhyonix',
@@ -322,14 +527,14 @@ export const blogPosts: BlogPost[] = [
     image: '/images/work/healthcare.jpg',
     readTime: '5 min read',
     tableOfContents: [
-      { id: 'mohali-website-pricing', title: '1. Real Website Prices in Mohali (2026)' },
+      { id: 'mohali-website-pricing', title: '1. Real Website Prices in Mohali (2027)' },
       { id: 'starter-vs-growth', title: '2. Starter vs Growth Website Packages' },
       { id: 'hidden-costs', title: '3. Domain, Hosting & Hidden Costs to Avoid' },
       { id: 'get-quote', title: '4. How to Get a Written Quote in 24 Hours' }
     ],
     content: [
       'If you ask five agencies in Mohali how much a business website costs, you will hear everything from ₹3,000 to ₹1,50,000. That wide gap makes it hard for local business owners to budget honestly.',
-      'In 2026, a clean, mobile-first 5-page business website in Mohali (Home, About, Services, Gallery, Contact) with WhatsApp chat, Google Maps, and basic SEO takes 5–7 days. A Growth website (up to 10 service-wise SEO pages, Google Business Profile setup, speed optimization, and 30 days free support) takes 7–10 days.',
+      'In 2027, a clean, mobile-first 5-page business website in Mohali (Home, About, Services, Gallery, Contact) with WhatsApp chat, Google Maps, and basic SEO takes 5–7 days. A Growth website (up to 10 service-wise SEO pages, Google Business Profile setup, speed optimization, and 30 days free support) takes 7–10 days.',
       'If you want to sell products online with cart, UPI/card checkout, and initial product uploads, we offer Starter Store (up to 30 products) and Growth Store (up to 100 products, coupons, and WhatsApp reminders) packages—all quoted transparently after your query.',
       'Always insist on buying your domain and hosting in your own name at actuals—never let an agency lock your domain under their account. Ready to start? Explore our Mohali website development packages at /website-development-mohali or request an exact written quote at /get-quote.'
     ],
@@ -347,10 +552,10 @@ export const blogPosts: BlogPost[] = [
   {
     id: '9',
     slug: 'best-website-development-company-in-mohali',
-    title: 'Best Website Development Company in Mohali — How to Choose (2026)',
+    title: 'Best Website Development Company in Mohali — How to Choose (2027)',
     excerpt: 'Searching for the best website development company in Mohali? Here is how to choose: real portfolio, clear pricing, ownership, support — and questions to ask before you pay.',
     date: '2026-12-23',
-    updatedDate: '2026-12-23',
+    updatedDate: '2027-01-01',
     author: {
       name: 'Rishabh Sharma',
       role: 'Founder & Lead Architect, Vidhyonix',
@@ -382,10 +587,10 @@ export const blogPosts: BlogPost[] = [
   {
     id: '10',
     slug: 'website-cost-in-chandigarh-2026',
-    title: 'Website Cost in Chandigarh 2026',
-    excerpt: 'Complete 2026 guide for Chandigarh businesses: Starter websites, Growth SEO websites, and online stores — get a free custom quote.',
+    title: 'Website Cost in Chandigarh 2027',
+    excerpt: 'Complete 2027 guide for Chandigarh businesses: Starter websites, Growth SEO websites, and online stores — get a free custom quote.',
     date: '2026-12-23',
-    updatedDate: '2026-12-23',
+    updatedDate: '2027-01-01',
     author: {
       name: 'Rishabh Sharma',
       role: 'Founder & Lead Architect, Vidhyonix',
@@ -400,7 +605,7 @@ export const blogPosts: BlogPost[] = [
       { id: 'get-started', title: '3. Get Your Chandigarh Website Quote' }
     ],
     content: [
-      'For clinics, boutiques, coaching institutes, and service firms in Chandigarh (Sectors 17, 22, 34, IT Park), website pricing in 2026 depends on pages and lead-capture features.',
+      'For clinics, boutiques, coaching institutes, and service firms in Chandigarh (Sectors 17, 22, 34, IT Park), website pricing in 2027 depends on pages and lead-capture features.',
       'A Starter 5-page business website launches in 5–7 days. A Growth 10-page website with service-wise Google SEO pages and Google Business Profile optimization launches in 7–10 days.',
       'Online stores with UPI/card checkout launch in 7–14 days for 30 to 100+ products with coupons and WhatsApp cart reminders. Request your exact written quote at /get-quote.',
       'See full Chandigarh package details at /website-development-chandigarh or get a free written quote within 24 hours at /get-quote.'
@@ -416,10 +621,10 @@ export const blogPosts: BlogPost[] = [
   {
     id: '11',
     slug: 'ecommerce-website-cost-india-2026',
-    title: 'How Much Does an eCommerce Website Cost in India 2026',
+    title: 'How Much Does an eCommerce Website Cost in India 2027',
     excerpt: 'Compare Starter Store, Growth Store, and custom headless/Shopify builds in India—plus payment gateway and product upload details.',
     date: '2026-12-23',
-    updatedDate: '2026-12-23',
+    updatedDate: '2027-01-01',
     author: {
       name: 'Rishabh Sharma',
       role: 'Founder & Lead Architect, Vidhyonix',
@@ -434,7 +639,7 @@ export const blogPosts: BlogPost[] = [
       { id: 'launch-your-store', title: '3. Launch Your Store in 7–14 Days' }
     ],
     content: [
-      'Selling on Instagram DMs or paying 20–30% marketplace commissions quickly eats into your profit margins. Launching your own eCommerce website in India in 2026 is faster and more affordable than most founders think.',
+      'Selling on Instagram DMs or paying 20–30% marketplace commissions quickly eats into your profit margins. Launching your own eCommerce website in India in 2027 is faster and more affordable than most founders think.',
       'Our Starter Store package (7–10 days) includes up to 30 products uploaded, categories, search, cart, UPI/card checkout, WhatsApp order enquiries, and training to add products yourself.',
       'Our Growth Store package (10–14 days) includes up to 100 products, discount coupons, abandoned-cart WhatsApp reminders, Instagram selling setup, product SEO, and 30 days free support. Request a free quote at /get-quote.',
       'Check live store examples like nirakt.com, explore /ecommerce-website-development-mohali, or request a free quote at /get-quote.'
@@ -518,15 +723,15 @@ export const blogPosts: BlogPost[] = [
   {
     id: '14',
     slug: 'saas-mvp-cost-2026-us-founder-guide',
-    title: 'How Much Does It Cost to Build a SaaS MVP in 2026? (US Founder Guide)',
-    excerpt: 'Real SaaS MVP cost ranges for US founders in 2026: lean MVP ($5k-$15k), AI SaaS ($10k-$30k), and marketplace builds ($20k-$50k+), what drives price, timeline, and how to cut scope without cutting the product.',
+    title: 'How Much Does It Cost to Build a SaaS MVP in 2027? (US Founder Guide)',
+    excerpt: 'Real SaaS MVP cost ranges for US founders in 2027: lean MVP ($5k-$15k), AI SaaS ($10k-$30k), and marketplace builds ($20k-$50k+), what drives price, timeline, and how to cut scope without cutting the product.',
     author: {
       name: 'Rishabh Sharma',
       role: 'Founder & Lead Architect, Vidhyonix',
       avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
     },
     date: '2026-12-23',
-    updatedDate: '2026-12-23',
+    updatedDate: '2027-01-01',
     category: 'SaaS & Startups',
     image: '/images/work/skillytalk.jpg',
     readTime: '6 min read',
@@ -554,22 +759,22 @@ export const blogPosts: BlogPost[] = [
   {
     id: '15',
     slug: 'ai-agents-for-business-cost-use-cases-roi',
-    title: 'AI Agents for Business in 2026: Costs, Use Cases, and Real ROI',
-    excerpt: 'What AI agents actually cost in 2026, where they pay back fastest (support, sales, hiring, operations), and how US businesses pilot one in 2-4 weeks without rebuilding their stack.',
+    title: 'AI Agents for Business in 2027: Costs, Use Cases, and Real ROI',
+    excerpt: 'What AI agents actually cost in 2027, where they pay back fastest (support, sales, hiring, operations), and how US businesses pilot one in 2-4 weeks without rebuilding their stack.',
     author: {
       name: 'Rishabh Sharma',
       role: 'Founder & Lead Architect, Vidhyonix',
       avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
     },
     date: '2026-12-23',
-    updatedDate: '2026-12-23',
+    updatedDate: '2027-01-01',
     category: 'AI & Automation',
     image: '/images/work/skillytalk.jpg',
     readTime: '6 min read',
     tableOfContents: [
       { id: 'chatbot-vs-agent', title: '1. Chatbot vs AI Agent' },
       { id: 'payback-use-cases', title: '2. Where AI Agents Pay Back Fastest' },
-      { id: 'costs-2026', title: '3. What It Costs in 2026' },
+      { id: 'costs-2027', title: '3. What It Costs in 2027' },
       { id: 'pilot-plan', title: '4. How to Pilot in 2-4 Weeks' },
       { id: 'faq', title: '5. FAQs' }
     ],
@@ -726,7 +931,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: '20',
     slug: 'clinic-website-design-cost-features-india',
-    title: 'What Should a Clinic or Hospital Website Include in 2026? (Patient-First Guide)',
+    title: 'What Should a Clinic or Hospital Website Include in 2027? (Patient-First Guide)',
     excerpt: 'Complete guide for doctors, clinics, and hospitals in India: essential pages, patient trust elements, compliance details, WhatsApp booking, and how to get a custom website quote.',
     author: {
       name: 'Rishabh Sharma',
@@ -734,7 +939,7 @@ export const blogPosts: BlogPost[] = [
       avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop'
     },
     date: '2026-12-25',
-    updatedDate: '2026-12-25',
+    updatedDate: '2027-01-01',
     category: 'Software Engineering',
     image: '/images/work/healthcare.jpg',
     readTime: '5 min read',

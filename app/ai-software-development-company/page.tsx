@@ -11,14 +11,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'AI & Software Development Company for US Businesses | Vidhyonix',
+  title: 'AI & Software Development Company for US Businesses',
   description:
     'Vidhyonix builds AI products, SaaS platforms and eCommerce stores for US and international clients. React, Next.js, Node.js, LLM integrations. Book a free intro call.',
   alternates: {
     canonical: 'https://vidhyonix.com/ai-software-development-company',
   },
   openGraph: {
-    title: 'AI & Software Development Company for US Businesses | Vidhyonix',
+    title: 'AI & Software Development Company for US Businesses',
     description:
       'Vidhyonix builds AI products, SaaS platforms and eCommerce stores for US and international clients. React, Next.js, Node.js, LLM integrations. Book a free intro call.',
     url: 'https://vidhyonix.com/ai-software-development-company',
@@ -293,6 +293,7 @@ export default function InternationalLandingPage() {
             <Link href="/portfolio" className="text-brand-cyan hover:underline">→ Portfolio</Link>
             <Link href="/contact" className="text-slate-300 hover:text-brand-cyan">→ Contact Page</Link>
             <Link href="/case-studies/skillytalk-ai" className="text-slate-300 hover:text-brand-cyan">→ SkillyTalk Case Study</Link>
+          <Link href="/blog/ai-automation-for-small-business-india-2027" className="text-slate-300 hover:text-brand-cyan">→ AI Automation for Small Business 2027</Link>
           </div>
         </div>
       </section>

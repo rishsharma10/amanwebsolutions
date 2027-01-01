@@ -7,7 +7,7 @@ import Link from 'next/link';
 import { Users, Code, Cpu, ShieldCheck, ArrowRight, Sparkles } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Engineering & Leadership Team | Vidhyonix',
+  title: 'Engineering & Leadership Team',
   description: 'Meet the architects, engineers, and AI specialists behind Vidhyonix building enterprise software, SaaS platforms, and intelligent automation systems.',
   alternates: {
     canonical: 'https://vidhyonix.com/team',

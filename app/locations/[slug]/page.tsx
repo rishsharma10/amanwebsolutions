@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!location) {
     return {
-      title: 'Location Not Found | Vidhyonix',
+      title: 'Location Not Found',
       description: 'The requested local service region could not be found.',
     };
   }

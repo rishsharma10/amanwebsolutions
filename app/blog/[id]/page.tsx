@@ -26,12 +26,12 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = resolvePost(params.id);
-  if (!post) return { title: 'Article Not Found | Vidhyonix' };
+  if (!post) return { title: 'Article Not Found' };
 
   const canonicalUrl = `https://vidhyonix.com/blog/${post.slug}`;
 
   return {
-    title: `${post.title} | Vidhyonix Blog`,
+    title: post.title,
     description: post.excerpt,
     alternates: {
       canonical: canonicalUrl,

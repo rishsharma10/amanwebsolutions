@@ -6,20 +6,20 @@ import Footer from '@/components/layout/Footer';
 import { Calendar, ArrowLeft, Clock, ArrowRight, MessageCircle } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Best Website Development Company in Mohali 2026 | How to Choose — Vidhyonix',
+  title: 'Best Website Development Company in Mohali 2027 | How to Choose',
   description:
     'Searching for the best website development company in Mohali? Here is how to choose: real portfolio, clear pricing, ownership, support — and questions to ask before you pay.',
   alternates: {
     canonical: 'https://vidhyonix.com/blog/best-website-development-company-in-mohali',
   },
   openGraph: {
-    title: 'Best Website Development Company in Mohali 2026 | How to Choose — Vidhyonix',
+    title: 'Best Website Development Company in Mohali 2027 | How to Choose',
     description:
       'Searching for the best website development company in Mohali? Here is how to choose: real portfolio, clear pricing, ownership, support — and questions to ask before you pay.',
     url: 'https://vidhyonix.com/blog/best-website-development-company-in-mohali',
     type: 'article',
     publishedTime: '2026-12-23',
-    modifiedTime: '2026-12-23',
+    modifiedTime: '2027-01-01',
   },
 };
 
@@ -51,12 +51,12 @@ export default function BestWebsiteCompanyMohaliBlogPage() {
     '@graph': [
       {
         '@type': 'Article',
-        headline: 'Best Website Development Company in Mohali — How to Choose (2026)',
+        headline: 'Best Website Development Company in Mohali — How to Choose (2027)',
         description:
           'Searching for the best website development company in Mohali? Here is how to choose: real portfolio, clear pricing, ownership, support — and questions to ask before you pay.',
         image: 'https://vidhyonix.com/images/work/nirakt.jpg',
         datePublished: '2026-12-23',
-        dateModified: '2026-12-23',
+        dateModified: '2027-01-01',
         author: {
           '@type': 'Person',
           name: 'Rishabh Sharma',
@@ -113,7 +113,7 @@ export default function BestWebsiteCompanyMohaliBlogPage() {
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
-              <Calendar size={13} /> 23 Dec 2026
+              <Calendar size={13} /> 23 Dec 2026 · Updated Jan 2027
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
@@ -122,7 +122,7 @@ export default function BestWebsiteCompanyMohaliBlogPage() {
           </div>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-heading font-extrabold text-white tracking-tight leading-tight mb-6">
-            Best Website Development Company in Mohali — How to Choose (2026)
+            Best Website Development Company in Mohali — How to Choose (2027)
           </h1>
 
           <div className="flex items-center gap-3 pt-2">
@@ -206,7 +206,7 @@ export default function BestWebsiteCompanyMohaliBlogPage() {
             <p>
               Also ask what is NOT included: domain, hosting, content writing, product photography, payment gateway charges. Honest companies tell you upfront. Our own price guide is public:{' '}
               <Link href="/blog/website-cost-in-mohali" className="text-brand-cyan underline hover:text-white">
-                Website Cost in Mohali 2026
+                Website Cost in Mohali 2027
               </Link>
               .
             </p>

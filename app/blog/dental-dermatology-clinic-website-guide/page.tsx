@@ -6,7 +6,7 @@ import Footer from '@/components/layout/Footer';
 import { Calendar, ArrowLeft, Clock, ArrowRight, ExternalLink } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Dental, Dermatology & Eye Clinic Website Guide (2026) | Vidhyonix',
+  title: 'Dental, Dermatology & Eye Clinic Website Guide (2026)',
   description:
     'How dental, skin/dermatology, eye, and physiotherapy clinics in Maharashtra and across India turn local Google searches into high-value consultation bookings.',
   alternates: {

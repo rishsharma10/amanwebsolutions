@@ -4,7 +4,7 @@ import Script from 'next/script';
 import AdLandingClient from '@/components/quote/AdLandingClient';
 
 export const metadata: Metadata = {
-  title: 'Get a Free Website or Online Store Quote | Vidhyonix',
+  title: 'Get a Free Website or Online Store Quote',
   description:
     'Get a free, exact quote for your business website or online store. Mobile-first, WhatsApp-ready, delivered in 5–14 days across Mohali, Chandigarh & India.',
   alternates: {

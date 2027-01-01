@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import MoneyPageTemplate, { MoneyPageConfig } from '@/components/locations/MoneyPageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Website Development Company in Panchkula | Free Quote | Vidhyonix',
+  title: 'Website Development Company in Panchkula | Free Quote',
   description:
     'Mobile-first website development and online stores in Panchkula. Serving Sector 5, 11, 20, Pinjore & Tricity businesses in 5–14 days. Get a free quote.',
   alternates: {

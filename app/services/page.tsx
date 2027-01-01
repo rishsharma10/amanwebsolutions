@@ -8,7 +8,7 @@ import { servicesData } from '@/lib/servicesData';
 import SolutionFinder from '@/components/shared/SolutionFinder';
 
 export const metadata: Metadata = {
-  title: 'Engineering Services | AI, SaaS, Software & Ecommerce | Vidhyonix',
+  title: 'Engineering Services | AI, SaaS, Software & Ecommerce',
   description: 'Explore Vidhyonix’s full engineering services catalog across AI & Automation, Custom Software Engineering, SaaS & MVP Development, and Ecommerce Technology.',
   alternates: {
     canonical: 'https://vidhyonix.com/services',

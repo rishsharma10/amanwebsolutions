@@ -7,7 +7,7 @@ import QuoteForm from '@/components/shared/QuoteForm';
 import { Mail, Phone, MapPin, MessagesSquare, ShieldCheck, CheckCircle2 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Contact Us & Book a Consultation | Vidhyonix',
+  title: 'Contact Us & Book a Consultation',
   description: 'Book a free 30-minute discovery consultation with the Vidhyonix engineering team or request a detailed project scope assessment.',
   alternates: {
     canonical: 'https://vidhyonix.com/contact',

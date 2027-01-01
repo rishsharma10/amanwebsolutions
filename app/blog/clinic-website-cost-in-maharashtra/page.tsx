@@ -6,7 +6,7 @@ import Footer from '@/components/layout/Footer';
 import { Calendar, ArrowLeft, Clock, ArrowRight, ExternalLink } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Clinic Website Cost in Maharashtra (With Rate Card & WhatsApp Booking) | Vidhyonix',
+  title: 'Clinic Website Cost in Maharashtra (With Rate Card & WhatsApp Booking)',
   description:
     'What determines clinic and hospital website cost in Maharashtra when you include a ₹ rate card editor, Marathi/Hindi/English toggle, MMC doctor profiles, and WhatsApp booking.',
   alternates: {

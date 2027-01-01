@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import MoneyPageTemplate, { MoneyPageConfig } from '@/components/locations/MoneyPageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Small Business Website Design in Mohali | Free Quote | Vidhyonix',
+  title: 'Small Business Website Design in Mohali | Free Quote',
   description:
     'Affordable small business website in Mohali for shops, clinics, salons, gyms & coaching institutes. Mobile-friendly, WhatsApp-ready, live in 5–7 days. Get a free quote.',
   alternates: {

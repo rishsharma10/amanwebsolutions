@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   publisher: 'Vidhyonix IT Solutions',
   metadataBase: new URL('https://vidhyonix.com'),
   openGraph: {
-    title: 'Website & eCommerce Development Company in Mohali | Vidhyonix',
+    title: 'Website & eCommerce Development Company in Mohali',
     description: 'Vidhyonix builds fast, mobile-first business websites and online stores for growing businesses in Mohali, Chandigarh & across India.',
     url: 'https://vidhyonix.com',
     siteName: 'Vidhyonix IT Solutions',
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Website & eCommerce Development Company in Mohali | Vidhyonix',
+    title: 'Website & eCommerce Development Company in Mohali',
     description: 'Fast, mobile-first websites and online stores for growing businesses.',
     images: ['/og-vidhyonix.jpg'],
   },

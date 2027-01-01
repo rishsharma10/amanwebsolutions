@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     canonical: 'https://vidhyonix.com/blog/ai-automation-roi-calculator',
   },
   openGraph: {
-    title: 'AI Automation ROI Calculator: What Will AI Save Your Business? | Vidhyonix',
+    title: 'AI Automation ROI Calculator: What Will AI Save Your Business?',
     description:
       'Calculate AI automation ROI in minutes: hours saved, cost per task, payback period. Free framework with examples for support, sales, hiring, and operations.',
     url: 'https://vidhyonix.com/blog/ai-automation-roi-calculator',

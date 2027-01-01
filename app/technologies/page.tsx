@@ -7,7 +7,7 @@ import Footer from '@/components/layout/Footer';
 import { technologiesData } from '@/lib/technologiesData';
 
 export const metadata: Metadata = {
-  title: 'Technology Guides & Architecture Standards | Vidhyonix',
+  title: 'Technology Guides & Architecture Standards',
   description: 'Explore in-depth architectural guides for Next.js, TypeScript, React, Node.js, Python, and AWS written by the Vidhyonix engineering team.',
   alternates: {
     canonical: 'https://vidhyonix.com/technologies',

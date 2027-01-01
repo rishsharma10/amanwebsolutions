@@ -6,7 +6,7 @@ import ProjectEstimator from '@/components/shared/ProjectEstimator';
 import { LineChart, ArrowRight, CheckCircle2 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'SaaS MVP Cost & Timeline Estimator | Free Scoping Tool | Vidhyonix',
+  title: 'SaaS MVP Cost & Timeline Estimator | Free Scoping Tool',
   description: 'Plan your startup MVP scope, select components (authentication, multi-tenancy, Stripe billing, dashboards), and calculate realistic budget and delivery sprint schedules.',
   alternates: {
     canonical: 'https://vidhyonix.com/free-tools/saas-mvp-cost-calculator',

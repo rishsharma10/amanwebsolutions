@@ -9,16 +9,17 @@ import WorkProofStrip from '@/components/home/WorkProofStrip';
 import WhoWeHelp from '@/components/home/WhoWeHelp';
 import HeroServices from '@/components/home/HeroServices';
 import WhyProcessTestimonialsFAQ from '@/components/home/WhyProcessTestimonialsFAQ';
+import NewYear2027 from '@/components/home/NewYear2027';
 
 export const metadata: Metadata = {
-  title: 'Website & eCommerce Development Company in Mohali | Vidhyonix',
+  title: { absolute: 'Website & eCommerce Development Company in Mohali | Vidhyonix' },
   description:
     'Vidhyonix builds fast, mobile-first business websites and online stores for businesses in Mohali, Chandigarh & across India. WhatsApp-ready, delivered in 5–14 days. Get a free quote in 24 hours.',
   alternates: {
     canonical: 'https://vidhyonix.com',
   },
   openGraph: {
-    title: 'Website & eCommerce Development Company in Mohali | Vidhyonix',
+    title: 'Website & eCommerce Development Company in Mohali',
     description:
       'Vidhyonix builds fast, mobile-first business websites and online stores for businesses in Mohali, Chandigarh & across India. Get a free quote in 24 hours.',
     url: 'https://vidhyonix.com',
@@ -99,6 +100,7 @@ export default function Home() {
       <TopBanner />
       <Header bannerPresent={true} />
       <Hero />
+      <NewYear2027 />
       <DesktopMobileShowcase />
       <WorkProofStrip />
       <WhoWeHelp />

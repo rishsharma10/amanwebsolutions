@@ -6,7 +6,7 @@ import Footer from '@/components/layout/Footer';
 import { Calendar, ArrowLeft, Clock, ArrowRight, ExternalLink } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'How Doctors & Clinics in Maharashtra Get More Patients Online | Vidhyonix',
+  title: 'How Doctors & Clinics in Maharashtra Get More Patients Online',
   description:
     'A practical 2026 playbook for clinics and hospitals in Mumbai, Pune, Nagpur, and Nashik to turn Google Search, Google Maps, and WhatsApp into daily patient appointments.',
   alternates: {

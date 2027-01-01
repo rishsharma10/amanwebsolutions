@@ -12,14 +12,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Website Development Company in Mohali | Affordable Websites & Online Stores — Vidhyonix',
+  title: 'Website Development Company in Mohali | Affordable Websites & Online Stores',
   description:
     'Looking for a website development company in Mohali? Vidhyonix builds affordable, professional websites and online stores for local businesses. Real client work, WhatsApp support, free quote.',
   alternates: {
     canonical: 'https://vidhyonix.com/website-development-mohali',
   },
   openGraph: {
-    title: 'Website Development Company in Mohali | Affordable Websites & Online Stores — Vidhyonix',
+    title: 'Website Development Company in Mohali | Affordable Websites & Online Stores',
     description:
       'Vidhyonix builds affordable, professional websites and online stores for Mohali, Chandigarh and Panchkula businesses. Real client work, WhatsApp support, free quote.',
     url: 'https://vidhyonix.com/website-development-mohali',
@@ -375,7 +375,9 @@ export default function WebsiteDevelopmentMohaliPage() {
           <Link href="/get-quote" className="text-brand-cyan hover:underline">→ Get a Free Quote</Link>
           <Link href="/portfolio" className="text-slate-300 hover:text-brand-cyan">→ Portfolio</Link>
           <Link href="/services/website-development" className="text-slate-300 hover:text-brand-cyan">→ Website Development Service</Link>
-          <Link href="/blog/website-cost-in-mohali" className="text-slate-300 hover:text-brand-cyan">→ Website Cost in Mohali 2026</Link>
+          <Link href="/blog/website-cost-in-mohali" className="text-slate-300 hover:text-brand-cyan">→ Website Cost in Mohali 2027</Link>
+          <Link href="/blog/website-development-cost-india-2027" className="text-slate-300 hover:text-brand-cyan">→ Website Cost in India 2027</Link>
+          <Link href="/blog/website-redesign-checklist-2027" className="text-slate-300 hover:text-brand-cyan">→ Website Redesign Checklist 2027</Link>
         </div>
       </section>
 

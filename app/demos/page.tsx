@@ -11,7 +11,7 @@ import {
 import { demoPlatforms } from '@/lib/demosData';
 
 export const metadata: Metadata = {
-  title: 'Live Product Demos & Interactive Platforms | Vidhyonix',
+  title: 'Live Product Demos & Interactive Platforms',
   description: 'Test live production demos built by Vidhyonix: Vidhyonix Cafe (QR dine-in ordering), Vidhyonix Ecommerce (sub-second Next.js storefront), SkillyTalk AI (voice interviews), and Vidhyonix Healthcare (clinic & hospital platform).',
   keywords: [
     'Vidhyonix live demos',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     canonical: 'https://vidhyonix.com/demos',
   },
   openGraph: {
-    title: 'Live Product Demos & Interactive Platforms | Vidhyonix',
+    title: 'Live Product Demos & Interactive Platforms',
     description: 'Explore and interact with live demo applications built and engineered by Vidhyonix IT Solutions.',
     url: 'https://vidhyonix.com/demos',
     type: 'website'

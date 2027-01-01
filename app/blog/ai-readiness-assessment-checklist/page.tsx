@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     canonical: 'https://vidhyonix.com/blog/ai-readiness-assessment-checklist',
   },
   openGraph: {
-    title: 'AI Readiness Assessment: Is Your Business Ready for AI? Free Checklist | Vidhyonix',
+    title: 'AI Readiness Assessment: Is Your Business Ready for AI? Free Checklist',
     description:
       'Take this AI readiness check: data, processes, team, budget, and risk. Score your business in 10 minutes and see which AI pilot to run first.',
     url: 'https://vidhyonix.com/blog/ai-readiness-assessment-checklist',

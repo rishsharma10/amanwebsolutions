@@ -6,7 +6,7 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 
 export const metadata: Metadata = {
-  title: 'Free Engineering Tools & Assessments | Vidhyonix',
+  title: 'Free Engineering Tools & Assessments',
   description: 'Evaluate your technology readiness, estimate SaaS MVP development timelines, calculate automation ROI, and scope web projects with our free interactive tools.',
   alternates: {
     canonical: 'https://vidhyonix.com/free-tools',

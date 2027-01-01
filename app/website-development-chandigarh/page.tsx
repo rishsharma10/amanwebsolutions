@@ -12,14 +12,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Website Development Company in Chandigarh | Websites & Online Stores — Vidhyonix',
+  title: 'Website Development Company in Chandigarh | Websites & Online Stores',
   description:
     'Vidhyonix is a website development company serving Chandigarh businesses — affordable professional websites and online stores for boutiques, clinics, salons, gyms and retailers. Free quote on WhatsApp.',
   alternates: {
     canonical: 'https://vidhyonix.com/website-development-chandigarh',
   },
   openGraph: {
-    title: 'Website Development Company in Chandigarh | Websites & Online Stores — Vidhyonix',
+    title: 'Website Development Company in Chandigarh | Websites & Online Stores',
     description:
       'Vidhyonix is a website development company serving Chandigarh businesses — affordable professional websites and online stores.',
     url: 'https://vidhyonix.com/website-development-chandigarh',

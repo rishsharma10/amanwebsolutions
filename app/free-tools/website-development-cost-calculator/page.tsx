@@ -6,7 +6,7 @@ import WebCostCalculator from '@/components/shared/WebCostCalculator';
 import { Wrench } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Website Development Cost Calculator | Web & Commerce Scope | Vidhyonix',
+  title: 'Website Development Cost Calculator | Web & Commerce Scope',
   description: 'Calculate realistic development timelines, feature scopes, and engineering budgets for high-performance web platforms, Next.js apps, and headless ecommerce.',
   alternates: {
     canonical: 'https://vidhyonix.com/free-tools/website-development-cost-calculator',

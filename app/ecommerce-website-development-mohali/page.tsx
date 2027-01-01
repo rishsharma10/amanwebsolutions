@@ -12,14 +12,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'eCommerce Website Development in Mohali | Online Store for Your Business — Vidhyonix',
+  title: 'eCommerce Website Development in Mohali | Online Store for Your Business',
   description:
     'Start selling online with your own eCommerce website in Mohali. Product catalogue, UPI/card payments, WhatsApp order alerts, zero commission. Free quote from Vidhyonix.',
   alternates: {
     canonical: 'https://vidhyonix.com/ecommerce-website-development-mohali',
   },
   openGraph: {
-    title: 'eCommerce Website Development in Mohali | Online Store for Your Business — Vidhyonix',
+    title: 'eCommerce Website Development in Mohali | Online Store for Your Business',
     description:
       'Start selling online with your own eCommerce website in Mohali. Product catalogue, UPI/card payments, WhatsApp order alerts, zero commission.',
     url: 'https://vidhyonix.com/ecommerce-website-development-mohali',
@@ -382,6 +382,7 @@ export default function EcommerceMohaliPage() {
           <Link href="/website-development-mohali" className="text-slate-300 hover:text-brand-cyan">→ Website Development Mohali</Link>
           <Link href="/website-development-chandigarh" className="text-slate-300 hover:text-brand-cyan">→ Website Development Chandigarh</Link>
           <Link href="/portfolio" className="text-slate-300 hover:text-brand-cyan">→ Portfolio</Link>
+          <Link href="/blog/online-store-launch-checklist-india-2027" className="text-slate-300 hover:text-brand-cyan">→ Online Store Launch Checklist 2027</Link>
         </div>
       </section>
 

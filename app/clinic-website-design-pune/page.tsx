@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Clinic & Hospital Website Design in Pune | Live Healthcare Demo — Vidhyonix',
+  title: 'Clinic & Hospital Website Design in Pune | Live Healthcare Demo',
   description:
     'Launch a compliant, patient-ready clinic, doctor, or hospital website in Pune & PCMC in 5–7 days. Test our live Healthcare Demo (healthcare.vidhyonix.com) and get a free quote.',
   keywords: [

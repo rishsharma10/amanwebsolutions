@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Maharashtra Clinical Establishments Bill 2026 Clinic Website | Vidhyonix',
+  title: 'Maharashtra Clinical Establishments Bill 2026 Clinic Website',
   description:
     'Get a compliance-ready website for your clinic or hospital in Maharashtra in 5–7 days. Published ₹ rate list, English/Hindi/Marathi toggle, MMC doctor profiles, Patient Rights & WhatsApp booking.',
   keywords: [
@@ -299,6 +299,13 @@ export default function ClinicWebsiteMaharashtraPage() {
           <div className="lg:col-span-7">
             <MaharashtraClinicForm />
           </div>
+        </div>
+      </section>
+
+      <section className="py-10">
+        <div className="container mx-auto px-4 max-w-5xl flex flex-wrap items-center justify-center gap-5 text-xs font-mono">
+          <Link href="/blog/clinic-website-seo-google-maps-2027" className="text-slate-300 hover:text-brand-cyan">→ Clinic SEO &amp; Google Maps Guide 2027</Link>
+          <Link href="/demos/healthcare" className="text-slate-300 hover:text-brand-cyan">→ Healthcare Demo</Link>
         </div>
       </section>
 

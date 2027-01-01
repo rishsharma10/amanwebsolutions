@@ -17,14 +17,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Website Development Company in Chandigarh | Free Quote | Vidhyonix',
+  title: 'Website Development Company in Chandigarh | Free Quote',
   description:
     'Vidhyonix builds websites and online stores for Chandigarh businesses. Mobile-friendly, WhatsApp enquiries, Google Maps, real local work. Get a free quote today.',
   alternates: {
     canonical: 'https://vidhyonix.com/locations/chandigarh',
   },
   openGraph: {
-    title: 'Website Development Company in Chandigarh | Free Quote | Vidhyonix',
+    title: 'Website Development Company in Chandigarh | Free Quote',
     description:
       'Vidhyonix builds websites and online stores for Chandigarh businesses. Mobile-friendly, WhatsApp enquiries, Google Maps, real local work. Get a free quote today.',
     url: 'https://vidhyonix.com/locations/chandigarh',

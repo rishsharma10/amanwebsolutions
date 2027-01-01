@@ -6,7 +6,7 @@ import Footer from '@/components/layout/Footer';
 import { Calendar, ArrowLeft, Clock, ArrowRight, ExternalLink } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'What Should a Clinic or Hospital Website Include in 2026? | Vidhyonix',
+  title: 'What Should a Clinic or Hospital Website Include in 2027?',
   description:
     'Complete guide for doctors, clinics, and hospitals in India: essential pages, patient trust elements, compliance details, WhatsApp booking, and how to get a custom website quote.',
   alternates: {
@@ -35,11 +35,11 @@ export default function ClinicWebsiteFeaturesBlogPage() {
     '@graph': [
       {
         '@type': 'Article',
-        headline: 'What Should a Clinic or Hospital Website Include in 2026? (Patient-First Guide)',
+        headline: 'What Should a Clinic or Hospital Website Include in 2027? (Patient-First Guide)',
         description:
           'Essential pages, compliance elements, doctor profiles, and WhatsApp booking flows for clinics and hospitals in India.',
         datePublished: '2026-12-25',
-        dateModified: '2026-12-25',
+        dateModified: '2027-01-01',
         author: { '@type': 'Person', name: 'Rishabh Sharma' },
         publisher: { '@type': 'Organization', name: 'Vidhyonix IT Solutions' },
         mainEntityOfPage: {
@@ -81,7 +81,7 @@ export default function ClinicWebsiteFeaturesBlogPage() {
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
-              <Calendar size={13} /> 25 Dec 2026
+              <Calendar size={13} /> 25 Dec 2026 · Updated Jan 2027
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
@@ -90,7 +90,7 @@ export default function ClinicWebsiteFeaturesBlogPage() {
           </div>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-heading font-extrabold text-white tracking-tight leading-tight mb-6">
-            What Should a Clinic or Hospital Website Include in 2026? (Patient-First Guide)
+            What Should a Clinic or Hospital Website Include in 2027? (Patient-First Guide)
           </h1>
         </div>
       </section>

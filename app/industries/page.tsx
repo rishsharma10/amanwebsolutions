@@ -7,7 +7,7 @@ import Footer from '@/components/layout/Footer';
 import { industriesData } from '@/lib/industriesData';
 
 export const metadata: Metadata = {
-  title: 'Industry Solutions | Software, AI & Automation by Sector | Vidhyonix',
+  title: 'Industry Solutions | Software, AI & Automation by Sector',
   description: 'Discover how Vidhyonix engineers tailored AI systems, custom software platforms, and automated workflows across retail, healthcare, recruitment, restaurants, and more.',
   alternates: {
     canonical: 'https://vidhyonix.com/industries',

@@ -6,20 +6,20 @@ import Footer from '@/components/layout/Footer';
 import { Calendar, ArrowLeft, Clock, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'SaaS MVP Cost in 2026: $5k-$50k Breakdown & Timeline | Vidhyonix',
+  title: 'SaaS MVP Cost in 2027: $5k-$50k Breakdown & Timeline',
   description:
-    'Real SaaS MVP cost ranges for US founders in 2026: lean MVP, AI SaaS, and marketplace builds, what drives price, timeline, and how to cut scope without cutting the product.',
+    'Real SaaS MVP cost ranges for US founders in 2027: lean MVP, AI SaaS, and marketplace builds, what drives price, timeline, and how to cut scope without cutting the product.',
   alternates: {
     canonical: 'https://vidhyonix.com/blog/saas-mvp-cost-2026-us-founder-guide',
   },
   openGraph: {
-    title: 'SaaS MVP Cost in 2026: $5k-$50k Breakdown & Timeline | Vidhyonix',
+    title: 'SaaS MVP Cost in 2027: $5k-$50k Breakdown & Timeline',
     description:
-      'Real SaaS MVP cost ranges for US founders in 2026: lean MVP, AI SaaS, and marketplace builds, what drives price, timeline, and how to cut scope without cutting the product.',
+      'Real SaaS MVP cost ranges for US founders in 2027: lean MVP, AI SaaS, and marketplace builds, what drives price, timeline, and how to cut scope without cutting the product.',
     url: 'https://vidhyonix.com/blog/saas-mvp-cost-2026-us-founder-guide',
     type: 'article',
     publishedTime: '2026-12-23',
-    modifiedTime: '2026-12-23',
+    modifiedTime: '2027-01-01',
   },
 };
 
@@ -52,12 +52,12 @@ export default function SaasMvpCostUsGuidePage() {
     '@graph': [
       {
         '@type': 'Article',
-        headline: 'How Much Does It Cost to Build a SaaS MVP in 2026?',
+        headline: 'How Much Does It Cost to Build a SaaS MVP in 2027?',
         description:
-          'Real SaaS MVP cost ranges for US founders in 2026: lean MVP, AI SaaS, and marketplace builds, what drives price, timeline, and how to cut scope without cutting the product.',
+          'Real SaaS MVP cost ranges for US founders in 2027: lean MVP, AI SaaS, and marketplace builds, what drives price, timeline, and how to cut scope without cutting the product.',
         image: 'https://vidhyonix.com/images/work/skillytalk.jpg',
         datePublished: '2026-12-23',
-        dateModified: '2026-12-23',
+        dateModified: '2027-01-01',
         author: {
           '@type': 'Person',
           name: 'Rishabh Sharma',
@@ -114,7 +114,7 @@ export default function SaasMvpCostUsGuidePage() {
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
-              <Calendar size={13} /> 23 Dec 2026
+              <Calendar size={13} /> 23 Dec 2026 · Updated Jan 2027
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
@@ -123,7 +123,7 @@ export default function SaasMvpCostUsGuidePage() {
           </div>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-heading font-extrabold text-white tracking-tight leading-tight mb-6">
-            How Much Does It Cost to Build a SaaS MVP in 2026?
+            How Much Does It Cost to Build a SaaS MVP in 2027?
           </h1>
 
           <div className="flex items-center gap-3 pt-2">

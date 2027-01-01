@@ -6,7 +6,7 @@ import Footer from '@/components/layout/Footer';
 import { Calendar, ArrowLeft, Clock, ArrowRight, ExternalLink } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Maharashtra Clinical Establishments Bill 2026: Website Checklist | Vidhyonix',
+  title: 'Maharashtra Clinical Establishments Bill 2026: Website Checklist',
   description:
     'What clinics, polyclinics, and hospitals in Maharashtra must display online: published ₹ rate list, Patient Rights Charter, MMC doctor profiles, registration & grievance officer.',
   alternates: {

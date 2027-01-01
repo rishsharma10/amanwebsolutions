@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!service) {
     return {
-      title: 'Service Not Found | Vidhyonix',
+      title: 'Service Not Found',
       description: 'The requested service could not be found.',
     };
   }

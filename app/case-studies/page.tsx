@@ -7,7 +7,7 @@ import Footer from '@/components/layout/Footer';
 import { caseStudiesData } from '@/lib/caseStudiesData';
 
 export const metadata: Metadata = {
-  title: 'Case Studies | Real Client Engineering Work | Vidhyonix',
+  title: 'Case Studies | Real Client Engineering Work',
   description: 'Explore verified engineering case studies from Vidhyonix covering custom Shopify 3D storefronts, AI assessment SaaS platforms, and enterprise web applications.',
   alternates: {
     canonical: 'https://vidhyonix.com/case-studies',

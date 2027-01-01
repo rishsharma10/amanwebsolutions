@@ -6,7 +6,7 @@ import Footer from '@/components/layout/Footer';
 import { Calendar, ArrowLeft, Clock, ArrowRight, ExternalLink } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'How to Display Patient Rights & Tariff in Marathi, Hindi & English Online | Vidhyonix',
+  title: 'How to Display Patient Rights & Tariff in Marathi, Hindi & English Online',
   description:
     'Learn how Maharashtra clinics and hospitals publish searchable ₹ tariff lists, Patient Rights Charters, and registration details with an instant English, Hindi & Marathi toggle.',
   alternates: {

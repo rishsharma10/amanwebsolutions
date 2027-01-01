@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Clinic & Hospital Website Development in Maharashtra | Healthcare Demo — Vidhyonix',
+  title: 'Clinic & Hospital Website Development in Maharashtra | Healthcare Demo',
   description:
     'Launch a compliant, patient-ready clinic or hospital website in Maharashtra in 5–7 days. Test our live Healthcare Demo (healthcare.vidhyonix.com) with doctor profiles, OPD timings, WhatsApp booking & Google Maps. Get a free quote.',
   keywords: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     canonical: 'https://vidhyonix.com/healthcare-website-maharashtra',
   },
   openGraph: {
-    title: 'Clinic & Hospital Website Development in Maharashtra | Vidhyonix',
+    title: 'Clinic & Hospital Website Development in Maharashtra',
     description:
       'Ready-to-launch healthcare website demo (healthcare.vidhyonix.com) for clinics, nursing homes & hospitals across Mumbai, Pune, Nagpur, Nashik & Maharashtra.',
     url: 'https://vidhyonix.com/healthcare-website-maharashtra',

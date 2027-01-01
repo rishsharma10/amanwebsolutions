@@ -105,7 +105,7 @@ export default function Blog() {
                 <span>{blogPosts[0].category}</span>
               </div>
               <h2 className="text-3xl md:text-5xl font-heading font-bold text-white hover:text-brand-cyan transition-colors">
-                <Link href={`/blog/${blogPosts[0].id}`}>{blogPosts[0].title}</Link>
+                <Link href={`/blog/${blogPosts[0].slug}`}>{blogPosts[0].title}</Link>
               </h2>
               <p className="text-slate-400 text-lg leading-relaxed">
                 {blogPosts[0].excerpt}

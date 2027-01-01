@@ -17,7 +17,7 @@ export default function TopBanner() {
           onClick={() => trackEvent('whatsapp_click', { location: 'top_bar' })}
           className="inline-flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5 text-[11px] sm:text-sm font-medium text-slate-200 hover:text-brand-cyan transition-colors leading-snug"
         >
-          <span>Free website audit + exact quote in 24 hrs</span>
+          <span>🎉 Happy New Year 2027 — free website audit + exact quote in 24 hrs</span>
           <span className="font-bold text-brand-cyan whitespace-nowrap">
             → WhatsApp us
           </span>

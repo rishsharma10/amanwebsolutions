@@ -6,20 +6,20 @@ import Footer from '@/components/layout/Footer';
 import { Calendar, ArrowLeft, Clock, ArrowRight, MessageCircle } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Website Cost in Mohali 2026 | Honest Price Guide for Small Businesses — Vidhyonix',
+  title: 'Website Cost in Mohali 2027 | Honest Price Guide for Small Businesses',
   description:
-    'How much does a website cost in Mohali in 2026? Honest price ranges for business websites and online stores, what affects the cost, and hidden charges to watch for.',
+    'How much does a website cost in Mohali in 2027? Honest price ranges for business websites and online stores, what affects the cost, and hidden charges to watch for.',
   alternates: {
     canonical: 'https://vidhyonix.com/blog/website-cost-in-mohali',
   },
   openGraph: {
-    title: 'Website Cost in Mohali 2026 | Honest Price Guide for Small Businesses — Vidhyonix',
+    title: 'Website Cost in Mohali 2027 | Honest Price Guide for Small Businesses',
     description:
-      'How much does a website cost in Mohali in 2026? Honest price ranges for business websites and online stores, what affects the cost, and hidden charges to watch for.',
+      'How much does a website cost in Mohali in 2027? Honest price ranges for business websites and online stores, what affects the cost, and hidden charges to watch for.',
     url: 'https://vidhyonix.com/blog/website-cost-in-mohali',
     type: 'article',
     publishedTime: '2026-12-23',
-    modifiedTime: '2026-12-23',
+    modifiedTime: '2027-01-01',
   },
 };
 
@@ -51,12 +51,12 @@ export default function WebsiteCostInMohaliBlogPage() {
     '@graph': [
       {
         '@type': 'Article',
-        headline: 'Website Cost in Mohali 2026 — Honest Price Guide',
+        headline: 'Website Cost in Mohali 2027 — Honest Price Guide',
         description:
-          'How much does a website cost in Mohali in 2026? Honest price ranges for business websites and online stores, what affects the cost, and hidden charges to watch for.',
+          'How much does a website cost in Mohali in 2027? Honest price ranges for business websites and online stores, what affects the cost, and hidden charges to watch for.',
         image: 'https://vidhyonix.com/images/work/wickervibes.jpg',
         datePublished: '2026-12-23',
-        dateModified: '2026-12-23',
+        dateModified: '2027-01-01',
         author: {
           '@type': 'Person',
           name: 'Rishabh Sharma',
@@ -113,7 +113,7 @@ export default function WebsiteCostInMohaliBlogPage() {
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
-              <Calendar size={13} /> 23 Dec 2026
+              <Calendar size={13} /> 23 Dec 2026 · Updated Jan 2027
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
@@ -122,7 +122,7 @@ export default function WebsiteCostInMohaliBlogPage() {
           </div>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-heading font-extrabold text-white tracking-tight leading-tight mb-6">
-            Website Cost in Mohali 2026 — Honest Price Guide
+            Website Cost in Mohali 2027 — Honest Price Guide
           </h1>
 
           <div className="flex items-center gap-3 pt-2">
@@ -144,7 +144,7 @@ export default function WebsiteCostInMohaliBlogPage() {
             If you run a business in Mohali, Chandigarh or Panchkula and you have asked around for a website, you have probably heard everything from &ldquo;₹5,000 mein ban jayegi&rdquo; to quotes above ₹1 lakh. Both can be true — because &ldquo;a website&rdquo; can mean very different things.
           </p>
           <p>
-            This guide breaks down what websites actually cost in Mohali in 2026, what you get at each level, and the hidden charges nobody mentions upfront.
+            This guide breaks down what websites actually cost in Mohali in 2027, what you get at each level, and the hidden charges nobody mentions upfront.
           </p>
 
           <section className="space-y-4">
